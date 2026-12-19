@@ -1,0 +1,5064 @@
+[
+  {
+    "rank": 1,
+    "word": "彼",
+    "reading": "かれ",
+    "meaning_en": "he; him",
+    "meaning_ko": "그, 그 남자",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 2,
+    "word": "君",
+    "reading": "きみ",
+    "meaning_en": "you; buddy; pal",
+    "meaning_ko": "너, 자네",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 3,
+    "word": "君",
+    "reading": "くん",
+    "meaning_en": "Mr; master; boy",
+    "meaning_ko": "군(친근한 호칭)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 4,
+    "word": "くれる",
+    "reading": "くれる",
+    "meaning_en": "to give; to let (one) have",
+    "meaning_ko": "주다(나에게)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 5,
+    "word": "なさる",
+    "reading": "なさる",
+    "meaning_en": "to do",
+    "meaning_ko": "하시다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 6,
+    "word": "そんな",
+    "reading": "そんな",
+    "meaning_en": "such; that sort of; that kind of; like that",
+    "meaning_ko": "그런, 그러한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 7,
+    "word": "気",
+    "reading": "き",
+    "meaning_en": "spirit; mind; heart",
+    "meaning_ko": "기운, 마음",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 8,
+    "word": "必要",
+    "reading": "ひつよう",
+    "meaning_en": "necessary; needed; essential; indispensable",
+    "meaning_ko": "필요",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 9,
+    "word": "そう",
+    "reading": "そう",
+    "meaning_en": "appearing that; seeming that; looking like; having the appearance of",
+    "meaning_ko": "~할 것 같다, ~인 듯하다",
+    "translation_status": "source_review_required",
+    "review_note_ko": "원본 양태 표현 そう와 응답·지시어 용법을 구분."
+  },
+  {
+    "rank": 10,
+    "word": "止める",
+    "reading": "とめる",
+    "meaning_en": "to stop; to turn off",
+    "meaning_ko": "멈추다, 정지시키다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 11,
+    "word": "止める",
+    "reading": "やめる",
+    "meaning_en": "to stop (an activity); to cease; to discontinue; to end; to quit",
+    "meaning_ko": "그만두다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 12,
+    "word": "月",
+    "reading": "つき",
+    "meaning_en": "Moon",
+    "meaning_ko": "달",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 13,
+    "word": "いただく",
+    "reading": "いただく",
+    "meaning_en": "to get someone to do something; to receive; to get; to accept; to take; to buy",
+    "meaning_ko": "받다; ~해 주시다(겸양)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 14,
+    "word": "計画",
+    "reading": "けいかく",
+    "meaning_en": "plan; project; schedule; scheme; program; programme",
+    "meaning_ko": "계획",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 15,
+    "word": "付く",
+    "reading": "つく",
+    "meaning_en": "to be attached; to be connected with; to adhere; to stick; to cling",
+    "meaning_ko": "붙다, 달라붙다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 16,
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "meaning_en": "(United States of) America; United States; US; USA",
+    "meaning_ko": "미국",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 17,
+    "word": "うまい",
+    "reading": "うまい",
+    "meaning_en": "skillful; skilful; skilled; good; expert; clever (expression, trick, etc.); apt; appropriate; delicious; tasty; good; nice",
+    "meaning_ko": "능숙하다; 맛있다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 18,
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "meaning_en": "almost; nearly; mostly; practically; virtually; basically; just about; all but",
+    "meaning_ko": "거의, 대부분",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 19,
+    "word": "事故",
+    "reading": "じこ",
+    "meaning_en": "accident; incident; trouble",
+    "meaning_ko": "사고",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 20,
+    "word": "世界",
+    "reading": "せかい",
+    "meaning_en": "the world; society; the universe",
+    "meaning_ko": "세계",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 21,
+    "word": "子",
+    "reading": "こ",
+    "meaning_en": "child; kid; teenager; youngster; young (non-adult) person",
+    "meaning_ko": "아이",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 22,
+    "word": "だから",
+    "reading": "だから",
+    "meaning_en": "so; therefore; accordingly; consequently; on those grounds; that is why; for that reason",
+    "meaning_ko": "그러니까, 그래서",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 23,
+    "word": "もし",
+    "reading": "もし",
+    "meaning_en": "if; in case; supposing",
+    "meaning_ko": "만약",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 24,
+    "word": "すると",
+    "reading": "すると",
+    "meaning_en": "(and) then; and; thereupon; whereupon",
+    "meaning_ko": "그러자, 그러면",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 25,
+    "word": "生活",
+    "reading": "せいかつ",
+    "meaning_en": "life; living",
+    "meaning_ko": "생활",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 26,
+    "word": "心",
+    "reading": "こころ",
+    "meaning_en": "mind; heart; spirit",
+    "meaning_ko": "마음",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 27,
+    "word": "立てる",
+    "reading": "たてる",
+    "meaning_en": "to stand (something) up; to put upright; to set up; to erect; to raise; to turn up; to plant",
+    "meaning_ko": "세우다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 28,
+    "word": "建てる",
+    "reading": "たてる",
+    "meaning_en": "to build; to construct",
+    "meaning_ko": "짓다, 건설하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 29,
+    "word": "すごい",
+    "reading": "すごい",
+    "meaning_en": "amazing (e.g. of strength); great (e.g. of skills); wonderful; terrific; terrible; dreadful",
+    "meaning_ko": "대단하다, 굉장하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 30,
+    "word": "女性",
+    "reading": "じょせい",
+    "meaning_en": "woman; female",
+    "meaning_ko": "여성",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 31,
+    "word": "続ける",
+    "reading": "つづける",
+    "meaning_en": "to continue; to keep up; to keep on",
+    "meaning_ko": "계속하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 32,
+    "word": "ひどい",
+    "reading": "ひどい",
+    "meaning_en": "cruel; heartless; hard; harsh; severe; very bad; terrible; awful",
+    "meaning_ko": "심하다, 너무하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 33,
+    "word": "最近",
+    "reading": "さいきん",
+    "meaning_en": "recently; lately; these days; nowadays; right now",
+    "meaning_ko": "최근, 요즘",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 34,
+    "word": "意見",
+    "reading": "いけん",
+    "meaning_en": "opinion; view; comment",
+    "meaning_ko": "의견",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 35,
+    "word": "そんなに",
+    "reading": "そんなに",
+    "meaning_en": "so much; so; like that",
+    "meaning_ko": "그렇게, 그 정도로",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 36,
+    "word": "力",
+    "reading": "ちから",
+    "meaning_en": "force; strength; might; vigour; vigor; energy",
+    "meaning_ko": "힘",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 37,
+    "word": "泣く",
+    "reading": "なく",
+    "meaning_en": "to cry; to shed tears; to weep; to sob",
+    "meaning_ko": "울다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 38,
+    "word": "警察",
+    "reading": "けいさつ",
+    "meaning_en": "police",
+    "meaning_ko": "경찰",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 39,
+    "word": "テニス",
+    "reading": "テニス",
+    "meaning_en": "tennis",
+    "meaning_ko": "테니스",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 40,
+    "word": "驚く",
+    "reading": "おどろく",
+    "meaning_en": "to be surprised; to be taken aback; to be amazed; to be astonished; to be shocked",
+    "meaning_ko": "놀라다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 41,
+    "word": "非常に",
+    "reading": "ひじょうに",
+    "meaning_en": "very; extremely; exceedingly",
+    "meaning_ko": "매우, 대단히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 42,
+    "word": "試合",
+    "reading": "しあい",
+    "meaning_en": "match; game; bout; contest",
+    "meaning_ko": "시합, 경기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 43,
+    "word": "行う",
+    "reading": "おこなう",
+    "meaning_en": "to perform; to do; to conduct oneself; to carry out",
+    "meaning_ko": "행하다, 실시하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 44,
+    "word": "彼女",
+    "reading": "かのじょ",
+    "meaning_en": "she; her",
+    "meaning_ko": "그녀",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 45,
+    "word": "思う",
+    "reading": "おもう",
+    "meaning_en": "to think; to consider; to believe; to reckon",
+    "meaning_ko": "생각하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 46,
+    "word": "彼ら",
+    "reading": "かれら",
+    "meaning_en": "they; them",
+    "meaning_ko": "그들",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 47,
+    "word": "試験",
+    "reading": "しけん",
+    "meaning_en": "examination; exam; test",
+    "meaning_ko": "시험",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 48,
+    "word": "運転",
+    "reading": "うんてん",
+    "meaning_en": "driving (a vehicle); operation (of a machine); running; working",
+    "meaning_ko": "운전, 가동",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 49,
+    "word": "説明",
+    "reading": "せつめい",
+    "meaning_en": "explanation; exposition; description; account; caption; legend",
+    "meaning_ko": "설명",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 50,
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning_en": "dream",
+    "meaning_ko": "꿈",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 51,
+    "word": "関係",
+    "reading": "かんけい",
+    "meaning_en": "relation; relationship; connection",
+    "meaning_ko": "관계",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 52,
+    "word": "場所",
+    "reading": "ばしょ",
+    "meaning_en": "place; location; spot; position; area",
+    "meaning_ko": "장소",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 53,
+    "word": "予定",
+    "reading": "よてい",
+    "meaning_en": "plans; arrangement; schedule; program; programme; expectation; estimate",
+    "meaning_ko": "예정, 일정",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 54,
+    "word": "最も",
+    "reading": "もっとも",
+    "meaning_en": "most; extremely",
+    "meaning_ko": "가장, 제일",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 55,
+    "word": "自由",
+    "reading": "じゆう",
+    "meaning_en": "freedom; liberty",
+    "meaning_ko": "자유",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 56,
+    "word": "時代",
+    "reading": "じだい",
+    "meaning_en": "period; epoch; era; age; the times; those days",
+    "meaning_ko": "시대",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 57,
+    "word": "理由",
+    "reading": "りゆう",
+    "meaning_en": "reason; grounds; pretext; excuse; motive",
+    "meaning_ko": "이유",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 58,
+    "word": "妻",
+    "reading": "つま",
+    "meaning_en": "wife",
+    "meaning_ko": "아내",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 59,
+    "word": "最初",
+    "reading": "さいしょ",
+    "meaning_en": "beginning; outset; first; onset",
+    "meaning_ko": "처음, 최초",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 60,
+    "word": "反対",
+    "reading": "はんたい",
+    "meaning_en": "opposition; resistance; antagonism; hostility; objection; dissent",
+    "meaning_ko": "반대",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 61,
+    "word": "気持ち",
+    "reading": "きもち",
+    "meaning_en": "feeling; sensation; mood; state of mind",
+    "meaning_ko": "기분, 마음",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 62,
+    "word": "会議",
+    "reading": "かいぎ",
+    "meaning_en": "meeting; conference; session; assembly; council; convention; congress",
+    "meaning_ko": "회의",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 63,
+    "word": "日",
+    "reading": "ひ",
+    "meaning_en": "day; days",
+    "meaning_ko": "날, 해",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 64,
+    "word": "息子",
+    "reading": "むすこ",
+    "meaning_en": "son",
+    "meaning_ko": "아들",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 65,
+    "word": "変わる",
+    "reading": "かわる",
+    "meaning_en": "to change; to be transformed; to be altered; to vary",
+    "meaning_ko": "변하다, 바뀌다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 66,
+    "word": "必ず",
+    "reading": "かならず",
+    "meaning_en": "always; without exception; necessarily; certainly; without fail; positively; invariably",
+    "meaning_ko": "반드시, 꼭",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 67,
+    "word": "決して",
+    "reading": "けっして",
+    "meaning_en": "(not) ever; (not) by any means; (not) in the least; (not) in any way; (not) at all",
+    "meaning_ko": "결코(부정과 함께)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 68,
+    "word": "最後",
+    "reading": "さいご",
+    "meaning_en": "last; final; latest; most recent; end; conclusion",
+    "meaning_ko": "마지막",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 69,
+    "word": "戦争",
+    "reading": "せんそう",
+    "meaning_en": "war",
+    "meaning_ko": "전쟁",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 70,
+    "word": "政治",
+    "reading": "せいじ",
+    "meaning_en": "politics; government",
+    "meaning_ko": "정치",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 71,
+    "word": "客",
+    "reading": "きゃく",
+    "meaning_en": "customer; client; shopper; spectator; audience; tourist; sightseer; passenger; guest; visitor",
+    "meaning_ko": "손님, 고객",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 72,
+    "word": "研究",
+    "reading": "けんきゅう",
+    "meaning_en": "research; study; investigation",
+    "meaning_ko": "연구",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 73,
+    "word": "運動",
+    "reading": "うんどう",
+    "meaning_en": "exercise; physical training; workout; sports; athletics",
+    "meaning_ko": "운동",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 74,
+    "word": "注意",
+    "reading": "ちゅうい",
+    "meaning_en": "care; caution; precaution; looking out (for); watching out (for); attention; notice; heed",
+    "meaning_ko": "주의",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 75,
+    "word": "失敗",
+    "reading": "しっぱい",
+    "meaning_en": "failure; mistake; blunder",
+    "meaning_ko": "실패",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 76,
+    "word": "心配",
+    "reading": "しんぱい",
+    "meaning_en": "worry; concern; anxiety; uneasiness; fear",
+    "meaning_ko": "걱정",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 77,
+    "word": "生きる",
+    "reading": "いきる",
+    "meaning_en": "to live; to exist",
+    "meaning_ko": "살다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 78,
+    "word": "十分",
+    "reading": "じゅうぶん",
+    "meaning_en": "enough; sufficient; plenty; adequate; satisfactory",
+    "meaning_ko": "충분함, 충분히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 79,
+    "word": "嬉しい",
+    "reading": "うれしい",
+    "meaning_en": "happy; glad; pleased; delighted; overjoyed",
+    "meaning_ko": "기쁘다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 80,
+    "word": "開く",
+    "reading": "ひらく",
+    "meaning_en": "to open; to undo; to unseal; to unpack",
+    "meaning_ko": "열다, 펼치다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 81,
+    "word": "娘",
+    "reading": "むすめ",
+    "meaning_en": "daughter",
+    "meaning_ko": "딸",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 82,
+    "word": "音",
+    "reading": "おと",
+    "meaning_en": "sound; noise",
+    "meaning_ko": "소리",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 83,
+    "word": "危険",
+    "reading": "きけん",
+    "meaning_en": "danger; peril; hazard",
+    "meaning_ko": "위험",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 84,
+    "word": "簡単",
+    "reading": "かんたん",
+    "meaning_en": "simple; easy; uncomplicated",
+    "meaning_ko": "간단한, 쉬운",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 85,
+    "word": "選ぶ",
+    "reading": "えらぶ",
+    "meaning_en": "to choose; to select; to pick (out)",
+    "meaning_ko": "고르다, 선택하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 86,
+    "word": "昔",
+    "reading": "むかし",
+    "meaning_en": "the old days; the past; former times; a long time ago",
+    "meaning_ko": "옛날",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 87,
+    "word": "ちゃん",
+    "reading": "ちゃん",
+    "meaning_en": "suffix for familiar person",
+    "meaning_ko": "짱(친근한 호칭)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 88,
+    "word": "社会",
+    "reading": "しゃかい",
+    "meaning_en": "society; public; community; the world",
+    "meaning_ko": "사회",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 89,
+    "word": "経済",
+    "reading": "けいざい",
+    "meaning_en": "economy; economics",
+    "meaning_ko": "경제",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 90,
+    "word": "男性",
+    "reading": "だんせい",
+    "meaning_en": "man; male",
+    "meaning_ko": "남성",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 91,
+    "word": "夫",
+    "reading": "おっと",
+    "meaning_en": "husband",
+    "meaning_ko": "남편",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 92,
+    "word": "空港",
+    "reading": "くうこう",
+    "meaning_en": "airport",
+    "meaning_ko": "공항",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 93,
+    "word": "皆",
+    "reading": "みな",
+    "meaning_en": "everyone; everybody; all",
+    "meaning_ko": "모두, 여러분",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 94,
+    "word": "明日",
+    "reading": "あす",
+    "meaning_en": "tomorrow",
+    "meaning_ko": "내일",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 95,
+    "word": "間",
+    "reading": "あいだ",
+    "meaning_en": "space (between); gap; interval; distance; stretch",
+    "meaning_ko": "사이, 간격",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 96,
+    "word": "出発",
+    "reading": "しゅっぱつ",
+    "meaning_en": "departure; leaving; setting off",
+    "meaning_ko": "출발",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 97,
+    "word": "約束",
+    "reading": "やくそく",
+    "meaning_en": "promise; agreement; arrangement; one's word; contract; pact",
+    "meaning_ko": "약속",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 98,
+    "word": "教育",
+    "reading": "きょういく",
+    "meaning_en": "education; schooling; training; instruction; teaching; upbringing",
+    "meaning_ko": "교육",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 99,
+    "word": "高校",
+    "reading": "こうこう",
+    "meaning_en": "senior high school; high school",
+    "meaning_ko": "고등학교",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 100,
+    "word": "将来",
+    "reading": "しょうらい",
+    "meaning_en": "future; (future) prospects",
+    "meaning_ko": "장래, 미래",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 101,
+    "word": "歴史",
+    "reading": "れきし",
+    "meaning_en": "history",
+    "meaning_ko": "역사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 102,
+    "word": "送る",
+    "reading": "おくる",
+    "meaning_en": "to send; to dispatch; to forward; to transmit; to ship; to remit; to see (someone) off; to escort; to accompany; to take",
+    "meaning_ko": "보내다, 배웅하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 103,
+    "word": "小説",
+    "reading": "しょうせつ",
+    "meaning_en": "novel; story; (work of) fiction",
+    "meaning_ko": "소설",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 104,
+    "word": "食事",
+    "reading": "しょくじ",
+    "meaning_en": "meal (e.g. lunch, dinner)",
+    "meaning_ko": "식사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 105,
+    "word": "気分",
+    "reading": "きぶん",
+    "meaning_en": "feeling; mood",
+    "meaning_ko": "기분",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 106,
+    "word": "連絡",
+    "reading": "れんらく",
+    "meaning_en": "contacting; (making) contact; getting in touch; communication; correspondence; call; message",
+    "meaning_ko": "연락",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 107,
+    "word": "準備",
+    "reading": "じゅんび",
+    "meaning_en": "preparation; arrangements; getting ready; provision; setup; reserving",
+    "meaning_ko": "준비",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 108,
+    "word": "今度",
+    "reading": "こんど",
+    "meaning_en": "this time; now",
+    "meaning_ko": "이번, 이번에",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 109,
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning_en": "traffic; transportation",
+    "meaning_ko": "교통",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 110,
+    "word": "原因",
+    "reading": "げんいん",
+    "meaning_en": "cause; origin; source",
+    "meaning_ko": "원인",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 111,
+    "word": "形",
+    "reading": "かたち",
+    "meaning_en": "(physical) form; shape; figure",
+    "meaning_ko": "형태, 모양",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 112,
+    "word": "僕",
+    "reading": "ぼく",
+    "meaning_en": "I; me",
+    "meaning_ko": "나(주로 남성의 자칭)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 113,
+    "word": "工場",
+    "reading": "こうじょう",
+    "meaning_en": "factory; plant; mill; workshop",
+    "meaning_ko": "공장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 114,
+    "word": "安全",
+    "reading": "あんぜん",
+    "meaning_en": "safety; security",
+    "meaning_ko": "안전",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 115,
+    "word": "人口",
+    "reading": "じんこう",
+    "meaning_en": "population",
+    "meaning_ko": "인구",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 116,
+    "word": "こと",
+    "reading": "こと",
+    "meaning_en": "thing; matter",
+    "meaning_ko": "일, 것",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 117,
+    "word": "うち",
+    "reading": "うち",
+    "meaning_en": "inside; within",
+    "meaning_ko": "안, 내부",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 118,
+    "word": "美しい",
+    "reading": "うつくしい",
+    "meaning_en": "beautiful; pretty; lovely; sweet; pure (heart, friendship, etc.)",
+    "meaning_ko": "아름답다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 119,
+    "word": "船",
+    "reading": "ふね",
+    "meaning_en": "ship; boat; watercraft; vessel; seaplane",
+    "meaning_ko": "배, 선박",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 120,
+    "word": "興味",
+    "reading": "きょうみ",
+    "meaning_en": "interest (in something); curiosity (about something); zest (for)",
+    "meaning_ko": "흥미, 관심",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 121,
+    "word": "普通",
+    "reading": "ふつう",
+    "meaning_en": "normal; ordinary; regular; usual; common; average",
+    "meaning_ko": "보통, 일반적",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 122,
+    "word": "科学",
+    "reading": "かがく",
+    "meaning_en": "science",
+    "meaning_ko": "과학",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 123,
+    "word": "利用",
+    "reading": "りよう",
+    "meaning_en": "use; utilization; utilisation; application",
+    "meaning_ko": "이용",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 124,
+    "word": "経験",
+    "reading": "けいけん",
+    "meaning_en": "experience",
+    "meaning_ko": "경험",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 125,
+    "word": "親",
+    "reading": "おや",
+    "meaning_en": "parent; parents; mother and father",
+    "meaning_ko": "부모",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 126,
+    "word": "火",
+    "reading": "ひ",
+    "meaning_en": "fire; flame; blaze",
+    "meaning_ko": "불",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 127,
+    "word": "途中",
+    "reading": "とちゅう",
+    "meaning_en": "on the way; en route",
+    "meaning_ko": "도중, 가는 길",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 128,
+    "word": "光",
+    "reading": "ひかり",
+    "meaning_en": "light",
+    "meaning_ko": "빛",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 129,
+    "word": "事務所",
+    "reading": "じむしょ",
+    "meaning_en": "office",
+    "meaning_ko": "사무소",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 130,
+    "word": "特に",
+    "reading": "とくに",
+    "meaning_en": "particularly; especially; in particular; expressly",
+    "meaning_ko": "특히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 131,
+    "word": "為",
+    "reading": "ため",
+    "meaning_en": "good; advantage; benefit; welfare",
+    "meaning_ko": "이익, ~을 위하여",
+    "translation_status": "source_review_required",
+    "review_note_ko": "원본은 이익·혜택 뜻. 목적·이유 표현은 문법에서 구분."
+  },
+  {
+    "rank": 132,
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "meaning_en": "cake",
+    "meaning_ko": "케이크",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 133,
+    "word": "それに",
+    "reading": "それに",
+    "meaning_en": "besides; in addition; also; moreover",
+    "meaning_ko": "게다가",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 134,
+    "word": "ビル",
+    "reading": "ビル",
+    "meaning_en": "multi-floor building; multi-storey building",
+    "meaning_ko": "빌딩",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 135,
+    "word": "出席",
+    "reading": "しゅっせき",
+    "meaning_en": "attendance; presence; appearance",
+    "meaning_ko": "출석",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 136,
+    "word": "遠く",
+    "reading": "とおく",
+    "meaning_en": "far away; distant place; a (great) distance; a long way off; afar",
+    "meaning_ko": "멀리, 먼 곳",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 137,
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "meaning_en": "piano (instrument)",
+    "meaning_ko": "피아노",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 138,
+    "word": "別",
+    "reading": "べつ",
+    "meaning_en": "separate; different; another; extra; distinction; difference; discrimination",
+    "meaning_ko": "별개, 따로",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 139,
+    "word": "きっと",
+    "reading": "きっと",
+    "meaning_en": "surely; undoubtedly; almost certainly; most likely (e.g. 90 percent)",
+    "meaning_ko": "틀림없이, 분명히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 140,
+    "word": "伝える",
+    "reading": "つたえる",
+    "meaning_en": "to convey; to report; to transmit; to communicate; to tell; to impart; to propagate; to teach; to bequeath",
+    "meaning_ko": "전하다, 전달하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 141,
+    "word": "こう",
+    "reading": "こう",
+    "meaning_en": "in this way; like this; so; thus",
+    "meaning_ko": "이렇게",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 142,
+    "word": "おかげ",
+    "reading": "おかげ",
+    "meaning_en": "grace (of God); benevolence (of Buddha); blessing",
+    "meaning_ko": "덕분, 은혜",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 143,
+    "word": "それで",
+    "reading": "それで",
+    "meaning_en": "so; therefore; and; (and) then",
+    "meaning_ko": "그래서, 그러고 나서",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 144,
+    "word": "国際",
+    "reading": "こくさい",
+    "meaning_en": "international",
+    "meaning_ko": "국제",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 145,
+    "word": "社長",
+    "reading": "しゃちょう",
+    "meaning_en": "company president; manager; director",
+    "meaning_ko": "사장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 146,
+    "word": "文化",
+    "reading": "ぶんか",
+    "meaning_en": "culture; civilization; civilisation",
+    "meaning_ko": "문화",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 147,
+    "word": "考える",
+    "reading": "かんがえる",
+    "meaning_en": "to think (about, of); to think over; to ponder; to contemplate; to reflect (on); to meditate (on)",
+    "meaning_ko": "생각하다, 숙고하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 148,
+    "word": "点",
+    "reading": "てん",
+    "meaning_en": "point; aspect; matter; detail; part; respect; way; viewpoint; mark (in an exam, etc.); grade; score; points",
+    "meaning_ko": "점, 측면, 점수",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 149,
+    "word": "確か",
+    "reading": "たしか",
+    "meaning_en": "sure; certain; positive; definite",
+    "meaning_ko": "확실한, 확실히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 150,
+    "word": "地震",
+    "reading": "じしん",
+    "meaning_en": "earthquake",
+    "meaning_ko": "지진",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 151,
+    "word": "森",
+    "reading": "もり",
+    "meaning_en": "forest",
+    "meaning_ko": "숲",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 152,
+    "word": "壁",
+    "reading": "かべ",
+    "meaning_en": "wall; partition",
+    "meaning_ko": "벽",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 153,
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "meaning_en": "technique; skill; technology; engineering",
+    "meaning_ko": "기술",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 154,
+    "word": "特別",
+    "reading": "とくべつ",
+    "meaning_en": "special; particular; extraordinary; exceptional; especial",
+    "meaning_ko": "특별한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 155,
+    "word": "以上",
+    "reading": "いじょう",
+    "meaning_en": "not less than ...; ... and over; ... and above; ... and upwards; ... or more; since ...; seeing that ...; now that ...; once ...",
+    "meaning_ko": "이상; ~인 이상",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 156,
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "meaning_en": "very hard; with utmost effort; as hard as one can; with all one's might; for dear life; eagerly; desperately",
+    "meaning_ko": "열심히, 힘껏",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 157,
+    "word": "席",
+    "reading": "せき",
+    "meaning_en": "seat",
+    "meaning_ko": "자리, 좌석",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 158,
+    "word": "残念",
+    "reading": "ざんねん",
+    "meaning_en": "regrettable; unfortunate; disappointing; vexing",
+    "meaning_ko": "유감, 아쉬움",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 159,
+    "word": "法律",
+    "reading": "ほうりつ",
+    "meaning_en": "law; legislation; act",
+    "meaning_ko": "법률",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 160,
+    "word": "機会",
+    "reading": "きかい",
+    "meaning_en": "chance; opportunity; occasion",
+    "meaning_ko": "기회",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 161,
+    "word": "島",
+    "reading": "しま",
+    "meaning_en": "island",
+    "meaning_ko": "섬",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 162,
+    "word": "番組",
+    "reading": "ばんぐみ",
+    "meaning_en": "program (e.g. TV); programme",
+    "meaning_ko": "프로그램, 방송",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 163,
+    "word": "生産",
+    "reading": "せいさん",
+    "meaning_en": "production; manufacture",
+    "meaning_ko": "생산",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 164,
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "meaning_en": "(foreign) trade; (international) commerce; importing and exporting",
+    "meaning_ko": "무역",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 165,
+    "word": "一杯",
+    "reading": "いっぱい",
+    "meaning_en": "full; filled (with); brimming (with); crowded; packed; one cup (of); one glass (of); one bowl (of); cupful; glassful; bowlful; spoonful",
+    "meaning_ko": "가득; 한 잔",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 166,
+    "word": "親切",
+    "reading": "しんせつ",
+    "meaning_en": "kind; gentle; considerate; generous; friendly; nice",
+    "meaning_ko": "친절한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 167,
+    "word": "代わり",
+    "reading": "かわり",
+    "meaning_en": "substitute; replacement; substituting; replacing",
+    "meaning_ko": "대신, 대체",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 168,
+    "word": "急",
+    "reading": "きゅう",
+    "meaning_en": "sudden; abrupt; unexpected",
+    "meaning_ko": "급작스러움, 갑자기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 169,
+    "word": "空気",
+    "reading": "くうき",
+    "meaning_en": "air; atmosphere",
+    "meaning_ko": "공기, 분위기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 170,
+    "word": "産業",
+    "reading": "さんぎょう",
+    "meaning_en": "industry",
+    "meaning_ko": "산업",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 171,
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "meaning_en": "import; importation; introduction",
+    "meaning_ko": "수입(물품)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 172,
+    "word": "見える",
+    "reading": "みえる",
+    "meaning_en": "to be seen; to be visible; to be in sight",
+    "meaning_ko": "보이다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 173,
+    "word": "受ける",
+    "reading": "うける",
+    "meaning_en": "to undergo (e.g. surgery); to take (a test); to accept (a challenge); to receive; to get",
+    "meaning_ko": "받다, (시험 등을) 치르다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 174,
+    "word": "探す",
+    "reading": "さがす",
+    "meaning_en": "to search for; to look for; to hunt for; to seek",
+    "meaning_ko": "찾다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 175,
+    "word": "合う",
+    "reading": "あう",
+    "meaning_en": "to come together; to merge; to unite; to meet; to fit; to match; to suit; to agree with; to be correct",
+    "meaning_ko": "맞다, 어울리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 176,
+    "word": "あんな",
+    "reading": "あんな",
+    "meaning_en": "that sort of; that kind of; like that; such; so",
+    "meaning_ko": "저런, 저러한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 177,
+    "word": "空く",
+    "reading": "すく",
+    "meaning_en": "to become less crowded; to thin out; to get empty",
+    "meaning_ko": "비다, 한산해지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 178,
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "meaning_en": "anticipation; looking forward to; something to look forward to; enjoyment; pleasure; amusement; delight; joy; fun; diversion; hobby",
+    "meaning_ko": "기대, 즐거움",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 179,
+    "word": "コンピュータ",
+    "reading": "コンピュータ",
+    "meaning_en": "computer",
+    "meaning_ko": "컴퓨터",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 180,
+    "word": "市",
+    "reading": "し",
+    "meaning_en": "city",
+    "meaning_ko": "시(도시)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 181,
+    "word": "よろしい",
+    "reading": "よろしい",
+    "meaning_en": "good; OK; all right; fine; very well; will do; may; can",
+    "meaning_ko": "좋다, 괜찮다(공손)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 182,
+    "word": "続く",
+    "reading": "つづく",
+    "meaning_en": "to continue; to last; to go on",
+    "meaning_ko": "계속되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 183,
+    "word": "まず",
+    "reading": "まず",
+    "meaning_en": "first (of all); firstly; to begin with; before anything else",
+    "meaning_ko": "먼저, 우선",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 184,
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "meaning_en": "present; gift",
+    "meaning_ko": "선물",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 185,
+    "word": "けが",
+    "reading": "けが",
+    "meaning_en": "injury; wound",
+    "meaning_ko": "부상, 상처",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 186,
+    "word": "始める",
+    "reading": "はじめる",
+    "meaning_en": "to start; to begin; to commence; to initiate; to originate",
+    "meaning_ko": "시작하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 187,
+    "word": "くださる",
+    "reading": "くださる",
+    "meaning_en": "to give; to confer; to bestow",
+    "meaning_ko": "주시다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 188,
+    "word": "髪",
+    "reading": "かみ",
+    "meaning_en": "hair (on the head)",
+    "meaning_ko": "머리카락",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 189,
+    "word": "首",
+    "reading": "くび",
+    "meaning_en": "neck",
+    "meaning_ko": "목",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 190,
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "meaning_en": "address (of a home, business, etc.); residence; domicile",
+    "meaning_ko": "주소",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 191,
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "meaning_en": "graduation; completion (of a course)",
+    "meaning_ko": "졸업",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 192,
+    "word": "味",
+    "reading": "あじ",
+    "meaning_en": "flavor; flavour; taste",
+    "meaning_ko": "맛",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 193,
+    "word": "比べる",
+    "reading": "くらべる",
+    "meaning_en": "to compare; to make a comparison (between)",
+    "meaning_ko": "비교하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 194,
+    "word": "怒る",
+    "reading": "おこる",
+    "meaning_en": "to get angry; to get mad; to lose one's temper",
+    "meaning_ko": "화내다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 195,
+    "word": "落ちる",
+    "reading": "おちる",
+    "meaning_en": "to fall; to drop; to come down; to crash; to collapse; to cave in; to give way",
+    "meaning_ko": "떨어지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 196,
+    "word": "世話",
+    "reading": "せわ",
+    "meaning_en": "care; looking after; help; assistance; aid",
+    "meaning_ko": "보살핌, 돌봄",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 197,
+    "word": "腕",
+    "reading": "うで",
+    "meaning_en": "arm",
+    "meaning_ko": "팔",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 198,
+    "word": "答え",
+    "reading": "こたえ",
+    "meaning_en": "answer; reply; response",
+    "meaning_ko": "답, 대답",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 199,
+    "word": "値段",
+    "reading": "ねだん",
+    "meaning_en": "price; cost",
+    "meaning_ko": "가격",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 200,
+    "word": "放送",
+    "reading": "ほうそう",
+    "meaning_en": "broadcasting; broadcast; program; announcement",
+    "meaning_ko": "방송",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 201,
+    "word": "訳",
+    "reading": "わけ",
+    "meaning_en": "reason; cause; grounds",
+    "meaning_ko": "이유, 사정",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 202,
+    "word": "嘘",
+    "reading": "うそ",
+    "meaning_en": "lie; fib; falsehood; untruth",
+    "meaning_ko": "거짓말",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 203,
+    "word": "笑う",
+    "reading": "わらう",
+    "meaning_en": "to laugh",
+    "meaning_ko": "웃다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 204,
+    "word": "市民",
+    "reading": "しみん",
+    "meaning_en": "citizen (of a country); citizenry",
+    "meaning_ko": "시민",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 205,
+    "word": "輸出",
+    "reading": "ゆしゅつ",
+    "meaning_en": "export; exportation",
+    "meaning_ko": "수출",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 206,
+    "word": "だめ",
+    "reading": "だめ",
+    "meaning_en": "no good; not serving its purpose; useless; broken",
+    "meaning_ko": "안 됨, 소용없음",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 207,
+    "word": "打つ",
+    "reading": "うつ",
+    "meaning_en": "to hit; to strike; to knock; to beat; to punch; to slap; to tap; to bang; to clap; to pound",
+    "meaning_ko": "치다, 때리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 208,
+    "word": "赤ちゃん",
+    "reading": "あかちゃん",
+    "meaning_en": "baby; infant",
+    "meaning_ko": "아기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 209,
+    "word": "訪ねる",
+    "reading": "たずねる",
+    "meaning_en": "to visit; to call on; to pay a visit to",
+    "meaning_ko": "방문하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 210,
+    "word": "相談",
+    "reading": "そうだん",
+    "meaning_en": "consultation; discussion; discussing; asking (someone) for advice",
+    "meaning_ko": "상담, 상의",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 211,
+    "word": "競争",
+    "reading": "きょうそう",
+    "meaning_en": "competition; contest; rivalry; race",
+    "meaning_ko": "경쟁",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 212,
+    "word": "亡くなる",
+    "reading": "なくなる",
+    "meaning_en": "to die; to pass away",
+    "meaning_ko": "돌아가시다, 사망하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 213,
+    "word": "動く",
+    "reading": "うごく",
+    "meaning_en": "to move; to stir; to shift; to shake; to swing",
+    "meaning_ko": "움직이다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 214,
+    "word": "用",
+    "reading": "よう",
+    "meaning_en": "business; task; errand; engagement",
+    "meaning_ko": "용무, 볼일",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 215,
+    "word": "はっきり",
+    "reading": "はっきり",
+    "meaning_en": "clearly; plainly; distinctly",
+    "meaning_ko": "확실히, 명확히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 216,
+    "word": "無理",
+    "reading": "むり",
+    "meaning_en": "to work too hard; to try too hard; impossible",
+    "meaning_ko": "무리, 불가능",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 217,
+    "word": "コンサート",
+    "reading": "コンサート",
+    "meaning_en": "concert",
+    "meaning_ko": "콘서트",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 218,
+    "word": "しばらく",
+    "reading": "しばらく",
+    "meaning_en": "for a while; for some time; it's been a long time; long time no see",
+    "meaning_ko": "잠시, 한동안",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 219,
+    "word": "無くなる",
+    "reading": "なくなる",
+    "meaning_en": "to disappear (e.g. pain); to be lost (e.g. a dream, confidence); to be lost (e.g. luggage); to be missing",
+    "meaning_ko": "없어지다, 사라지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 220,
+    "word": "やっと",
+    "reading": "やっと",
+    "meaning_en": "at last; finally",
+    "meaning_ko": "드디어, 겨우",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 221,
+    "word": "招待",
+    "reading": "しょうたい",
+    "meaning_en": "invitation",
+    "meaning_ko": "초대",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 222,
+    "word": "パソコン",
+    "reading": "パソコン",
+    "meaning_en": "personal computer; PC",
+    "meaning_ko": "개인용 컴퓨터",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 223,
+    "word": "あっ",
+    "reading": "あっ",
+    "meaning_en": "ah; oh",
+    "meaning_ko": "앗, 아",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 224,
+    "word": "ほど",
+    "reading": "ほど",
+    "meaning_en": "extent; degree; measure",
+    "meaning_ko": "정도, 만큼",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 225,
+    "word": "金持ち",
+    "reading": "かねもち",
+    "meaning_en": "rich person; wealthy person",
+    "meaning_ko": "부자",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 226,
+    "word": "場合",
+    "reading": "ばあい",
+    "meaning_en": "case; occasion; situation; circumstances",
+    "meaning_ko": "경우, 상황",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 227,
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "meaning_en": "to steal",
+    "meaning_ko": "훔치다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 228,
+    "word": "線",
+    "reading": "せん",
+    "meaning_en": "line; stripe; stria",
+    "meaning_ko": "선, 줄",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 229,
+    "word": "文学",
+    "reading": "ぶんがく",
+    "meaning_en": "literature",
+    "meaning_ko": "문학",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 230,
+    "word": "思い出す",
+    "reading": "おもいだす",
+    "meaning_en": "to recall; to remember; to recollect",
+    "meaning_ko": "떠올리다, 생각해 내다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 231,
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "meaning_en": "to be delighted; to be glad; to be pleased; to rejoice",
+    "meaning_ko": "기뻐하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 232,
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "meaning_en": "to carry; to transport; to move; to convey",
+    "meaning_ko": "나르다, 운반하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 233,
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "meaning_en": "habit",
+    "meaning_ko": "습관",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 234,
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "meaning_en": "translation",
+    "meaning_ko": "번역",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 235,
+    "word": "予約",
+    "reading": "よやく",
+    "meaning_en": "reservation; appointment; booking; advance order",
+    "meaning_ko": "예약",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 236,
+    "word": "規則",
+    "reading": "きそく",
+    "meaning_en": "rule; regulation",
+    "meaning_ko": "규칙",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 237,
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaning_en": "hobby; pastime",
+    "meaning_ko": "취미",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 238,
+    "word": "教会",
+    "reading": "きょうかい",
+    "meaning_en": "church; congregation",
+    "meaning_ko": "교회",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 239,
+    "word": "星",
+    "reading": "ほし",
+    "meaning_en": "star (usu. excluding the Sun); planet (usu. excluding Earth); heavenly body",
+    "meaning_ko": "별",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 240,
+    "word": "紹介",
+    "reading": "しょうかい",
+    "meaning_en": "introduction; presentation; referral; showcase (of a product)",
+    "meaning_ko": "소개",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 241,
+    "word": "血",
+    "reading": "ち",
+    "meaning_en": "blood",
+    "meaning_ko": "피",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 242,
+    "word": "以内",
+    "reading": "いない",
+    "meaning_en": "within; inside of; less than",
+    "meaning_ko": "이내",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 243,
+    "word": "すばらしい",
+    "reading": "すばらしい",
+    "meaning_en": "wonderful; splendid; magnificent; amazing; superb",
+    "meaning_ko": "훌륭하다, 멋지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 244,
+    "word": "返事",
+    "reading": "へんじ",
+    "meaning_en": "reply; answer; response",
+    "meaning_ko": "대답, 답장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 245,
+    "word": "格好",
+    "reading": "かっこう",
+    "meaning_en": "shape; form; figure; posture; pose",
+    "meaning_ko": "모습, 차림, 자세",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 246,
+    "word": "仕方",
+    "reading": "しかた",
+    "meaning_en": "way; method; means; resource; course",
+    "meaning_ko": "방법, 수단",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 247,
+    "word": "部長",
+    "reading": "ぶちょう",
+    "meaning_en": "head (chief, director) of a section or department",
+    "meaning_ko": "부장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 248,
+    "word": "過ぎる",
+    "reading": "すぎる",
+    "meaning_en": "to be excessive; to be too much; to be too ...; to pass (of time); to elapse",
+    "meaning_ko": "지나치다, 지나가다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 249,
+    "word": "例えば",
+    "reading": "たとえば",
+    "meaning_en": "for example; for instance; e.g.",
+    "meaning_ko": "예를 들어",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 250,
+    "word": "つもり",
+    "reading": "つもり",
+    "meaning_en": "intention; plan; purpose; expectation",
+    "meaning_ko": "의도, 작정, 계획",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 251,
+    "word": "周り",
+    "reading": "まわり",
+    "meaning_en": "surroundings; neighbourhood; neighborhood; vicinity; people surrounding oneself; surrounding circumstances",
+    "meaning_ko": "주변, 주위",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 252,
+    "word": "熱",
+    "reading": "ねつ",
+    "meaning_en": "fever; temperature; heat",
+    "meaning_ko": "열, 발열",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 253,
+    "word": "終わり",
+    "reading": "おわり",
+    "meaning_en": "end; ending; close; conclusion",
+    "meaning_ko": "끝",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 254,
+    "word": "今夜",
+    "reading": "こんや",
+    "meaning_en": "this evening; tonight",
+    "meaning_ko": "오늘 밤",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 255,
+    "word": "数学",
+    "reading": "すうがく",
+    "meaning_en": "mathematics",
+    "meaning_ko": "수학",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 256,
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning_en": "to come; to go; to be (somewhere)",
+    "meaning_ko": "오시다, 가시다, 계시다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 257,
+    "word": "すっかり",
+    "reading": "すっかり",
+    "meaning_en": "all; completely; totally; entirely; thoroughly",
+    "meaning_ko": "완전히, 모두",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 258,
+    "word": "ああ",
+    "reading": "ああ",
+    "meaning_en": "like that; so",
+    "meaning_ko": "저렇게, 그렇게",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 259,
+    "word": "なかなか",
+    "reading": "なかなか",
+    "meaning_en": "very; considerably; easily; readily; fairly; quite; highly; rather",
+    "meaning_ko": "꽤, 상당히",
+    "translation_status": "source_review_required",
+    "review_note_ko": "부정형과 결합하면 쉽게 ~하지 않는다는 용법도 있음."
+  },
+  {
+    "rank": 260,
+    "word": "もちろん",
+    "reading": "もちろん",
+    "meaning_en": "of course; certainly; naturally",
+    "meaning_ko": "물론",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 261,
+    "word": "台風",
+    "reading": "たいふう",
+    "meaning_en": "typhoon; hurricane",
+    "meaning_ko": "태풍",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 262,
+    "word": "入院",
+    "reading": "にゅういん",
+    "meaning_en": "hospitalization; hospitalisation",
+    "meaning_ko": "입원",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 263,
+    "word": "見つける",
+    "reading": "みつける",
+    "meaning_en": "to find; to discover; to come across; to spot; to catch (someone doing)",
+    "meaning_ko": "찾아내다, 발견하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 264,
+    "word": "済む",
+    "reading": "すむ",
+    "meaning_en": "to finish; to end; to be completed; to be resolved",
+    "meaning_ko": "끝나다, 해결되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 265,
+    "word": "怖い",
+    "reading": "こわい",
+    "meaning_en": "scary; frightening; eerie; dreadful",
+    "meaning_ko": "무섭다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 266,
+    "word": "寺",
+    "reading": "てら",
+    "meaning_en": "temple (Buddhist)",
+    "meaning_ko": "절, 사찰",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 267,
+    "word": "湖",
+    "reading": "みずうみ",
+    "meaning_en": "lake",
+    "meaning_ko": "호수",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 268,
+    "word": "故障",
+    "reading": "こしょう",
+    "meaning_en": "fault; trouble; breakdown; failure; being out of order",
+    "meaning_ko": "고장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 269,
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaning_en": "certainly; without fail",
+    "meaning_ko": "꼭, 반드시",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 270,
+    "word": "熱心",
+    "reading": "ねっしん",
+    "meaning_en": "zealous; enthusiastic; ardent; fervent; keen; eager",
+    "meaning_ko": "열심인, 열성적인",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 271,
+    "word": "会話",
+    "reading": "かいわ",
+    "meaning_en": "conversation; talk; chat",
+    "meaning_ko": "회화, 대화",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 272,
+    "word": "医学",
+    "reading": "いがく",
+    "meaning_en": "medicine; medical science",
+    "meaning_ko": "의학",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 273,
+    "word": "もらう",
+    "reading": "もらう",
+    "meaning_en": "to get someone to do something; to receive; to take; to accept",
+    "meaning_ko": "받다; ~해 달라고 하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 274,
+    "word": "払う",
+    "reading": "はらう",
+    "meaning_en": "to pay (e.g. money, bill)",
+    "meaning_ko": "지불하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 275,
+    "word": "優しい",
+    "reading": "やさしい",
+    "meaning_en": "tender; kind; gentle; graceful; affectionate; amiable",
+    "meaning_ko": "상냥하다, 친절하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 276,
+    "word": "戻る",
+    "reading": "もどる",
+    "meaning_en": "to turn back (e.g. half-way)",
+    "meaning_ko": "돌아오다, 되돌아가다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 277,
+    "word": "決める",
+    "reading": "きめる",
+    "meaning_en": "to decide; to choose; to determine; to make up one's mind; to resolve; to set one's heart on; to settle; to arrange; to set; to appoint; to fix",
+    "meaning_ko": "정하다, 결정하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 278,
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "meaning_en": "to hurry; to rush; to hasten; to make something happen sooner",
+    "meaning_ko": "서두르다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 279,
+    "word": "おかしい",
+    "reading": "おかしい",
+    "meaning_en": "strange; odd; funny; peculiar; weird; wrong; unusual; eccentric; funny; amusing; comical; laughable; ridiculous",
+    "meaning_ko": "이상하다; 우습다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 280,
+    "word": "用意",
+    "reading": "ようい",
+    "meaning_en": "preparation; arrangements; provision; getting ready; laying out (e.g. a meal)",
+    "meaning_ko": "준비",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 281,
+    "word": "人形",
+    "reading": "にんぎょう",
+    "meaning_en": "doll; puppet; marionette",
+    "meaning_ko": "인형",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 282,
+    "word": "手伝う",
+    "reading": "てつだう",
+    "meaning_en": "to help; to assist; to aid",
+    "meaning_ko": "돕다, 거들다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 283,
+    "word": "深い",
+    "reading": "ふかい",
+    "meaning_en": "deep",
+    "meaning_ko": "깊다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 284,
+    "word": "遅れる",
+    "reading": "おくれる",
+    "meaning_en": "to be late; to be delayed; to fall behind schedule; to be overdue",
+    "meaning_ko": "늦다, 지연되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 285,
+    "word": "正しい",
+    "reading": "ただしい",
+    "meaning_en": "right; correct",
+    "meaning_ko": "옳다, 정확하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 286,
+    "word": "楽しむ",
+    "reading": "たのしむ",
+    "meaning_en": "to enjoy; to take pleasure in; to have a good time; to have fun; to amuse oneself",
+    "meaning_ko": "즐기다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 287,
+    "word": "連れる",
+    "reading": "つれる",
+    "meaning_en": "to take (someone) with one; to bring along; to go with; to be accompanied by",
+    "meaning_ko": "데리고 가다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 288,
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "meaning_en": "(not) at all; (not) in the slightest",
+    "meaning_ko": "전혀(부정과 함께)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 289,
+    "word": "ガラス",
+    "reading": "ガラス",
+    "meaning_en": "glass; pane",
+    "meaning_ko": "유리",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 290,
+    "word": "びっくり",
+    "reading": "びっくり",
+    "meaning_en": "to be surprised; to be amazed; to be frightened; to be astonished; to get startled; to jump",
+    "meaning_ko": "깜짝 놀라다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 291,
+    "word": "うん",
+    "reading": "うん",
+    "meaning_en": "yes; yeah; uh huh",
+    "meaning_ko": "응, 그래",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 292,
+    "word": "石",
+    "reading": "いし",
+    "meaning_en": "stone; rock; pebble",
+    "meaning_ko": "돌",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 293,
+    "word": "二階建て",
+    "reading": "にかいだて",
+    "meaning_en": "two-storied building",
+    "meaning_ko": "2층 건물",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 294,
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "meaning_en": "to be heard; to be audible; to reach one's ears",
+    "meaning_ko": "들리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 295,
+    "word": "起こす",
+    "reading": "おこす",
+    "meaning_en": "to raise; to raise up; to set up; to pick up; to stand (something) up",
+    "meaning_ko": "일으키다, 깨우다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 296,
+    "word": "上がる",
+    "reading": "あがる",
+    "meaning_en": "to rise; to go up; to come up; to ascend; to be raised",
+    "meaning_ko": "오르다, 올라가다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 297,
+    "word": "倍",
+    "reading": "ばい",
+    "meaning_en": "double; twice (as much)",
+    "meaning_ko": "배, 두 배",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 298,
+    "word": "近所",
+    "reading": "きんじょ",
+    "meaning_en": "neighbourhood; neighborhood; vicinity",
+    "meaning_ko": "근처, 이웃",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 299,
+    "word": "雲",
+    "reading": "くも",
+    "meaning_en": "cloud",
+    "meaning_ko": "구름",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 300,
+    "word": "指",
+    "reading": "ゆび",
+    "meaning_en": "finger; toe; digit",
+    "meaning_ko": "손가락, 발가락",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 301,
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "meaning_en": "complex; complicated; intricate; mixed (feelings)",
+    "meaning_ko": "복잡한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 302,
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "meaning_en": "senior high school student",
+    "meaning_ko": "고등학생",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 303,
+    "word": "見つかる",
+    "reading": "みつかる",
+    "meaning_en": "to be found; to be discovered",
+    "meaning_ko": "발견되다, 찾게 되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 304,
+    "word": "勝つ",
+    "reading": "かつ",
+    "meaning_en": "to win; to gain victory",
+    "meaning_ko": "이기다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 305,
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "meaning_en": "baby; infant",
+    "meaning_ko": "아기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 306,
+    "word": "案内",
+    "reading": "あんない",
+    "meaning_en": "guidance; leading (the way); showing around",
+    "meaning_ko": "안내",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 307,
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "meaning_en": "driver; chauffeur",
+    "meaning_ko": "운전기사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 308,
+    "word": "季節",
+    "reading": "きせつ",
+    "meaning_en": "season; time of year",
+    "meaning_ko": "계절",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 309,
+    "word": "入学",
+    "reading": "にゅうがく",
+    "meaning_en": "admission (to a school or university); entrance; enrolment; enrollment; matriculation",
+    "meaning_ko": "입학",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 310,
+    "word": "間に合う",
+    "reading": "まにあう",
+    "meaning_en": "to be in time (for)",
+    "meaning_ko": "시간에 맞다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 311,
+    "word": "火事",
+    "reading": "かじ",
+    "meaning_en": "fire; conflagration",
+    "meaning_ko": "화재",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 312,
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaning_en": "(female) nurse",
+    "meaning_ko": "간호사(여성, 구식 호칭)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 313,
+    "word": "葉",
+    "reading": "は",
+    "meaning_en": "leaf; blade (of grass); (pine) needle; frond; foliage",
+    "meaning_ko": "잎",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 314,
+    "word": "会場",
+    "reading": "かいじょう",
+    "meaning_en": "assembly hall; meeting place; venue; site; grounds",
+    "meaning_ko": "회장, 행사장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 315,
+    "word": "田舎",
+    "reading": "いなか",
+    "meaning_en": "rural area; countryside; the sticks",
+    "meaning_ko": "시골",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 316,
+    "word": "祖父",
+    "reading": "そふ",
+    "meaning_en": "grandfather",
+    "meaning_ko": "할아버지",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 317,
+    "word": "具合",
+    "reading": "ぐあい",
+    "meaning_en": "condition; state",
+    "meaning_ko": "상태, 형편",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 318,
+    "word": "集める",
+    "reading": "あつめる",
+    "meaning_en": "to collect; to assemble; to gather",
+    "meaning_ko": "모으다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 319,
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "meaning_en": "art museum; art gallery",
+    "meaning_ko": "미술관",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 320,
+    "word": "大事",
+    "reading": "だいじ",
+    "meaning_en": "important; serious; crucial",
+    "meaning_ko": "소중함, 중요함",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 321,
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "meaning_en": "soon; shortly; before long; nearly; almost",
+    "meaning_ko": "곧, 머지않아",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 322,
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "meaning_en": "soon; before long; any time now; momentarily",
+    "meaning_ko": "슬슬, 곧",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 323,
+    "word": "止む",
+    "reading": "やむ",
+    "meaning_en": "to cease; to stop; to be over",
+    "meaning_ko": "그치다, 멎다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 324,
+    "word": "しっかり",
+    "reading": "しっかり",
+    "meaning_en": "tightly (holding on); firmly; securely",
+    "meaning_ko": "단단히, 확실히",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 325,
+    "word": "踊る",
+    "reading": "おどる",
+    "meaning_en": "to dance (orig. a hopping dance)",
+    "meaning_ko": "춤추다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 326,
+    "word": "工業",
+    "reading": "こうぎょう",
+    "meaning_en": "(manufacturing) industry",
+    "meaning_ko": "공업",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 327,
+    "word": "海岸",
+    "reading": "かいがん",
+    "meaning_en": "seashore; coast; seaside; waterfront; beach",
+    "meaning_ko": "해안",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 328,
+    "word": "留守",
+    "reading": "るす",
+    "meaning_en": "absence; being away from home",
+    "meaning_ko": "부재, 집을 비움",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 329,
+    "word": "鏡",
+    "reading": "かがみ",
+    "meaning_en": "mirror; looking-glass",
+    "meaning_ko": "거울",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 330,
+    "word": "変える",
+    "reading": "かえる",
+    "meaning_en": "to change; to alter; to transform; to convert; to turn; to vary",
+    "meaning_ko": "바꾸다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 331,
+    "word": "課長",
+    "reading": "かちょう",
+    "meaning_en": "section manager; section chief",
+    "meaning_ko": "과장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 332,
+    "word": "向かう",
+    "reading": "むかう",
+    "meaning_en": "to face",
+    "meaning_ko": "향하다, 마주하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 333,
+    "word": "かまう",
+    "reading": "かまう",
+    "meaning_en": "to be an issue; to matter; to create inconvenience; to mind; to care about; to be concerned about; to have a regard for",
+    "meaning_ko": "상관하다, 신경 쓰다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 334,
+    "word": "都合",
+    "reading": "つごう",
+    "meaning_en": "circumstances; condition; convenience",
+    "meaning_ko": "사정, 형편",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 335,
+    "word": "進む",
+    "reading": "すすむ",
+    "meaning_en": "to make progress; to move ahead (e.g. of work); to continue; to progress; to advance; to get on (with); to advance (spatially); to go forward; to move forward",
+    "meaning_ko": "나아가다, 진행되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 336,
+    "word": "残る",
+    "reading": "のこる",
+    "meaning_en": "to remain; to be left",
+    "meaning_ko": "남다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 337,
+    "word": "校長",
+    "reading": "こうちょう",
+    "meaning_en": "principal; head teacher; headmaster; headmistress",
+    "meaning_ko": "교장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 338,
+    "word": "変",
+    "reading": "へん",
+    "meaning_en": "strange; odd; peculiar; weird; curious; eccentric; funny; suspicious; fishy",
+    "meaning_ko": "이상한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 339,
+    "word": "逃げる",
+    "reading": "にげる",
+    "meaning_en": "to run away; to flee; to get away (e.g. from danger); to escape; to break out; to leave (e.g. one's spouse); to take cover",
+    "meaning_ko": "도망치다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 340,
+    "word": "遊び",
+    "reading": "あそび",
+    "meaning_en": "play; playing; game",
+    "meaning_ko": "놀이",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 341,
+    "word": "両方",
+    "reading": "りょうほう",
+    "meaning_en": "both; both sides; both parties",
+    "meaning_ko": "양쪽, 둘 다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 342,
+    "word": "眠る",
+    "reading": "ねむる",
+    "meaning_en": "to sleep",
+    "meaning_ko": "잠들다, 자다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 343,
+    "word": "漫画",
+    "reading": "まんが",
+    "meaning_en": "cartoon; comic; comic strip; manga",
+    "meaning_ko": "만화",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 344,
+    "word": "以下",
+    "reading": "いか",
+    "meaning_en": "the following; the below-mentioned; the rest; followed by ...; not exceeding ...; not more than ...; ... and under; ... and below; ... or fewer",
+    "meaning_ko": "이하, 아래",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 345,
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "meaning_en": "to ask; to enquire; to inquire",
+    "meaning_ko": "묻다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 346,
+    "word": "育てる",
+    "reading": "そだてる",
+    "meaning_en": "to raise; to rear; to bring up",
+    "meaning_ko": "키우다, 기르다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 347,
+    "word": "やはり",
+    "reading": "やはり",
+    "meaning_en": "as expected; sure enough; just as one thought",
+    "meaning_ko": "역시",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 348,
+    "word": "やっぱり",
+    "reading": "やっぱり",
+    "meaning_en": "as expected; sure enough; just as one thought",
+    "meaning_ko": "역시(구어체)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 349,
+    "word": "小学校",
+    "reading": "しょうがっこう",
+    "meaning_en": "primary school; elementary school; grade school",
+    "meaning_ko": "초등학교",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 350,
+    "word": "林",
+    "reading": "はやし",
+    "meaning_en": "wood; woods; forest; grove; copse; thicket",
+    "meaning_ko": "숲",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 351,
+    "word": "はず",
+    "reading": "はず",
+    "meaning_en": "should (be); bound (to be); expected (to be); must (be)",
+    "meaning_ko": "~할 것이다, ~임에 틀림없다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 352,
+    "word": "通る",
+    "reading": "とおる",
+    "meaning_en": "to go by; to go past; to go along; to travel along; to pass through; to use (a road); to take (a route); to go via; to go by way of",
+    "meaning_ko": "지나가다, 통과하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 353,
+    "word": "水泳",
+    "reading": "すいえい",
+    "meaning_en": "swimming",
+    "meaning_ko": "수영",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 354,
+    "word": "虫",
+    "reading": "むし",
+    "meaning_en": "insect; bug; cricket; moth",
+    "meaning_ko": "벌레",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 355,
+    "word": "似る",
+    "reading": "にる",
+    "meaning_en": "to resemble; to look like; to be like; to be alike; to be similar; to take after",
+    "meaning_ko": "닮다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 356,
+    "word": "港",
+    "reading": "みなと",
+    "meaning_en": "harbour; harbor; port",
+    "meaning_ko": "항구",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 357,
+    "word": "裏",
+    "reading": "うら",
+    "meaning_en": "rear; back; behind; opposite side; bottom; other side; side hidden from view; undersurface; reverse side",
+    "meaning_ko": "뒤, 뒷면",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 358,
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "meaning_en": "as much as one can; as much as possible; if at all possible",
+    "meaning_ko": "가능한 한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 359,
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "meaning_en": "thief; burglar; robber",
+    "meaning_ko": "도둑",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 360,
+    "word": "草",
+    "reading": "くさ",
+    "meaning_en": "grass; weed; herb; thatch",
+    "meaning_ko": "풀",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 361,
+    "word": "安心",
+    "reading": "あんしん",
+    "meaning_en": "peace of mind; relief; (sense of) security; safety; assurance; confidence",
+    "meaning_ko": "안심",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 362,
+    "word": "致す",
+    "reading": "いたす",
+    "meaning_en": "to do",
+    "meaning_ko": "하다(겸양어)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 363,
+    "word": "郊外",
+    "reading": "こうがい",
+    "meaning_en": "suburb; residential area on the outskirt of a city; commuter belt",
+    "meaning_ko": "교외",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 364,
+    "word": "邪魔",
+    "reading": "じゃま",
+    "meaning_en": "hindrance; obstacle; nuisance; disturbance; interruption; interference",
+    "meaning_ko": "방해, 귀찮음",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 365,
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "meaning_en": "zoo; zoological gardens",
+    "meaning_ko": "동물원",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 366,
+    "word": "日記",
+    "reading": "にっき",
+    "meaning_en": "diary; journal",
+    "meaning_ko": "일기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 367,
+    "word": "焼く",
+    "reading": "やく",
+    "meaning_en": "to roast; to broil; to grill; to bake; to toast; to barbecue; to burn",
+    "meaning_ko": "굽다, 태우다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 368,
+    "word": "噛む",
+    "reading": "かむ",
+    "meaning_en": "to bite",
+    "meaning_ko": "깨물다, 씹다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 369,
+    "word": "祖母",
+    "reading": "そぼ",
+    "meaning_en": "grandmother",
+    "meaning_ko": "할머니",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 370,
+    "word": "これから",
+    "reading": "これから",
+    "meaning_en": "from now on; after this; in the future; in future",
+    "meaning_ko": "이제부터, 앞으로",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 371,
+    "word": "レポート",
+    "reading": "レポート",
+    "meaning_en": "report; paper",
+    "meaning_ko": "리포트, 보고서",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 372,
+    "word": "タイプ",
+    "reading": "タイプ",
+    "meaning_en": "type; kind; sort; style",
+    "meaning_ko": "타입, 유형",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 373,
+    "word": "直る",
+    "reading": "なおる",
+    "meaning_en": "to get mended; to be repaired; to be fixed",
+    "meaning_ko": "고쳐지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 374,
+    "word": "落とす",
+    "reading": "おとす",
+    "meaning_en": "to drop; to lose; to let fall; to shed (light); to cast (one's gaze); to pour in (liquid); to leave behind",
+    "meaning_ko": "떨어뜨리다, 잃어버리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 375,
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "meaning_en": "a long time (since the last time); first in a long time",
+    "meaning_ko": "오랜만",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 376,
+    "word": "帰り",
+    "reading": "かえり",
+    "meaning_en": "return; coming back",
+    "meaning_ko": "돌아감, 귀가",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 377,
+    "word": "表",
+    "reading": "おもて",
+    "meaning_en": "face (i.e. the visible side of an object); front (of a building, etc.); obverse side (i.e. \"head\") of a coin",
+    "meaning_ko": "겉, 앞면",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 378,
+    "word": "包む",
+    "reading": "つつむ",
+    "meaning_en": "to wrap up; to pack; to bundle; to do up",
+    "meaning_ko": "싸다, 포장하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 379,
+    "word": "倒れる",
+    "reading": "たおれる",
+    "meaning_en": "to fall (over, down); to collapse; to take a fall; to topple; to be confined to bed (with an illness); to come down with; to break down (e.g. from overwork)",
+    "meaning_ko": "쓰러지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 380,
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning_en": "rate; ratio; percentage; proportion",
+    "meaning_ko": "비율",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 381,
+    "word": "決まる",
+    "reading": "きまる",
+    "meaning_en": "to be decided; to be settled; to be fixed; to be arranged",
+    "meaning_ko": "결정되다, 정해지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 382,
+    "word": "背中",
+    "reading": "せなか",
+    "meaning_en": "back (of the body)",
+    "meaning_ko": "등",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 383,
+    "word": "たいてい",
+    "reading": "たいてい",
+    "meaning_en": "mostly; ordinarily; usually; generally",
+    "meaning_ko": "대개, 보통",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 384,
+    "word": "迎える",
+    "reading": "むかえる",
+    "meaning_en": "to go out to meet; to receive; to welcome; to greet; to salute; to hail",
+    "meaning_ko": "맞이하다, 마중하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 385,
+    "word": "通う",
+    "reading": "かよう",
+    "meaning_en": "to go to (school, work, etc.); to attend; to commute; to frequent; to go to and from (a place); to go back and forth between; to run between (e.g. bus, train, etc.); to ply between",
+    "meaning_ko": "다니다, 통근·통학하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 386,
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning_en": "parking lot; car park; carpark; parking garage",
+    "meaning_ko": "주차장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 387,
+    "word": "枝",
+    "reading": "えだ",
+    "meaning_en": "branch; bough; limb; twig; sprig; spray",
+    "meaning_ko": "가지",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 388,
+    "word": "米",
+    "reading": "こめ",
+    "meaning_en": "(husked grains of) rice",
+    "meaning_ko": "쌀",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 389,
+    "word": "壊れる",
+    "reading": "こわれる",
+    "meaning_en": "to be broken; to break; to fall apart; to collapse; to be destroyed; to be damaged",
+    "meaning_ko": "고장 나다, 부서지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 390,
+    "word": "厳しい",
+    "reading": "きびしい",
+    "meaning_en": "severe; strict; rigid; unsparing; relentless",
+    "meaning_ko": "엄격하다, 혹독하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 391,
+    "word": "道具",
+    "reading": "どうぐ",
+    "meaning_en": "tool; implement; instrument; utensil; apparatus; device",
+    "meaning_ko": "도구",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 392,
+    "word": "以外",
+    "reading": "いがい",
+    "meaning_en": "excluding; except (for); apart from; other than; besides; in addition to",
+    "meaning_ko": "이외, 제외하고",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 393,
+    "word": "湯",
+    "reading": "ゆ",
+    "meaning_en": "hot water",
+    "meaning_ko": "뜨거운 물",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 394,
+    "word": "砂",
+    "reading": "すな",
+    "meaning_en": "sand; grit; fine gravel",
+    "meaning_ko": "모래",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 395,
+    "word": "講義",
+    "reading": "こうぎ",
+    "meaning_en": "lecture",
+    "meaning_ko": "강의",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 396,
+    "word": "一度",
+    "reading": "いちど",
+    "meaning_en": "once; one time; on one occasion",
+    "meaning_ko": "한 번",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 397,
+    "word": "下げる",
+    "reading": "さげる",
+    "meaning_en": "to lower; to reduce; to bring down; to hang; to suspend; to wear (e.g. decoration)",
+    "meaning_ko": "내리다, 낮추다, 매달다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 398,
+    "word": "とうとう",
+    "reading": "とうとう",
+    "meaning_en": "finally; at last; in the end; ultimately",
+    "meaning_ko": "마침내, 결국",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 399,
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "meaning_en": "suitcase",
+    "meaning_ko": "여행 가방",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 400,
+    "word": "毛",
+    "reading": "け",
+    "meaning_en": "hair; fur; wool",
+    "meaning_ko": "털",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 401,
+    "word": "神社",
+    "reading": "じんじゃ",
+    "meaning_en": "Shinto shrine",
+    "meaning_ko": "신사(일본 신토 사원)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 402,
+    "word": "増える",
+    "reading": "ふえる",
+    "meaning_en": "to increase; to multiply",
+    "meaning_ko": "늘다, 증가하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 403,
+    "word": "適当",
+    "reading": "てきとう",
+    "meaning_en": "suitable; proper; appropriate; adequate; fit; fair",
+    "meaning_ko": "적당한, 적절한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 404,
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "meaning_en": "present; gift",
+    "meaning_ko": "선물",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 405,
+    "word": "棚",
+    "reading": "たな",
+    "meaning_en": "shelf; ledge; rack",
+    "meaning_ko": "선반",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 406,
+    "word": "間違える",
+    "reading": "まちがえる",
+    "meaning_en": "to make a mistake (in); to commit an error; to get wrong; to do incorrectly",
+    "meaning_ko": "틀리다, 실수하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 407,
+    "word": "先輩",
+    "reading": "せんぱい",
+    "meaning_en": "senior (at school, work, etc.); superior; elder; older person; predecessor",
+    "meaning_ko": "선배",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 408,
+    "word": "店員",
+    "reading": "てんいん",
+    "meaning_en": "employee (of a store); shop assistant; clerk; salesperson",
+    "meaning_ko": "점원",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 409,
+    "word": "中学校",
+    "reading": "ちゅうがっこう",
+    "meaning_en": "junior high school; middle school; lower secondary school",
+    "meaning_ko": "중학교",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 410,
+    "word": "調べる",
+    "reading": "しらべる",
+    "meaning_en": "to examine; to look up; to investigate; to check up; to sense; to study; to inquire; to search",
+    "meaning_ko": "조사하다, 알아보다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 411,
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "meaning_en": "embarrassing; embarrassed; ashamed; humiliated; shy",
+    "meaning_ko": "부끄럽다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 412,
+    "word": "スーツ",
+    "reading": "スーツ",
+    "meaning_en": "suit (clothing)",
+    "meaning_ko": "정장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 413,
+    "word": "壊す",
+    "reading": "こわす",
+    "meaning_en": "to break; to destroy; to demolish",
+    "meaning_ko": "부수다, 망가뜨리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 414,
+    "word": "慣れる",
+    "reading": "なれる",
+    "meaning_en": "to get used to; to grow accustomed to; to become familiar with",
+    "meaning_ko": "익숙해지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 415,
+    "word": "負ける",
+    "reading": "まける",
+    "meaning_en": "to lose; to be defeated; to be beaten; to be inferior (to); to be second (to); to be outdone (by)",
+    "meaning_ko": "지다, 패배하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 416,
+    "word": "泊まる",
+    "reading": "とまる",
+    "meaning_en": "to stay at (e.g. hotel)",
+    "meaning_ko": "묵다, 숙박하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 417,
+    "word": "匂い",
+    "reading": "におい",
+    "meaning_en": "smell; scent; odour; odor; stench",
+    "meaning_ko": "냄새, 향기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 418,
+    "word": "水道",
+    "reading": "すいどう",
+    "meaning_en": "water supply; water service; waterworks; tap water",
+    "meaning_ko": "수도(상수도)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 419,
+    "word": "悲しい",
+    "reading": "かなしい",
+    "meaning_en": "sad; miserable; unhappy; sorrowful",
+    "meaning_ko": "슬프다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 420,
+    "word": "糸",
+    "reading": "いと",
+    "meaning_en": "thread; yarn; string",
+    "meaning_ko": "실",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 421,
+    "word": "盛ん",
+    "reading": "さかん",
+    "meaning_en": "popular; widespread; prosperous; flourishing; thriving; successful",
+    "meaning_ko": "활발한, 번성한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 422,
+    "word": "真ん中",
+    "reading": "まんなか",
+    "meaning_en": "middle; centre; center; midpoint; heart",
+    "meaning_ko": "한가운데",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 423,
+    "word": "集まる",
+    "reading": "あつまる",
+    "meaning_en": "to gather; to collect; to assemble",
+    "meaning_ko": "모이다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 424,
+    "word": "売り場",
+    "reading": "うりば",
+    "meaning_en": "selling area; counter; section; department; sales floor",
+    "meaning_ko": "매장, 판매대",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 425,
+    "word": "直す",
+    "reading": "なおす",
+    "meaning_en": "to repair; to mend; to fix; to correct (a mistake, bad habit, etc.); to put right; to restore; to straighten (e.g. a tie); to tidy up (one's hair, make-up, etc.); to revive (one's spirits)",
+    "meaning_ko": "고치다, 수리하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 426,
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "meaning_en": "newspaper company",
+    "meaning_ko": "신문사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 427,
+    "word": "ベル",
+    "reading": "ベル",
+    "meaning_en": "bell",
+    "meaning_ko": "벨, 종",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 428,
+    "word": "たまに",
+    "reading": "たまに",
+    "meaning_en": "occasionally; once in a while; now and then",
+    "meaning_ko": "가끔",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 429,
+    "word": "乾く",
+    "reading": "かわく",
+    "meaning_en": "to get dry",
+    "meaning_ko": "마르다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 430,
+    "word": "景色",
+    "reading": "けしき",
+    "meaning_en": "scenery; scene; landscape",
+    "meaning_ko": "경치",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 431,
+    "word": "ガス",
+    "reading": "ガス",
+    "meaning_en": "gas (as a fuel)",
+    "meaning_ko": "가스",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 432,
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "meaning_en": "sandwich",
+    "meaning_ko": "샌드위치",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 433,
+    "word": "チェック",
+    "reading": "チェック",
+    "meaning_en": "check; inspection; examination; looking over; scrutinizing; check (pattern); plaid",
+    "meaning_ko": "확인, 검사; 체크무늬",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 434,
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaning_en": "polite; courteous; civil",
+    "meaning_ko": "정중한, 공손한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 435,
+    "word": "鳴る",
+    "reading": "なる",
+    "meaning_en": "to sound; to ring; to resound; to echo; to roar; to rumble",
+    "meaning_ko": "울리다, 소리 나다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 436,
+    "word": "細かい",
+    "reading": "こまかい",
+    "meaning_en": "small",
+    "meaning_ko": "잘다, 세밀하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 437,
+    "word": "着物",
+    "reading": "きもの",
+    "meaning_en": "kimono; Japanese traditional clothing (esp. full-length)",
+    "meaning_ko": "기모노, 일본 전통 의복",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 438,
+    "word": "ずいぶん",
+    "reading": "ずいぶん",
+    "meaning_en": "very; extremely; surprisingly; fairly; quite; considerably; awfully; terribly",
+    "meaning_ko": "상당히, 꽤",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 439,
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "meaning_en": "to move (house); to change residence",
+    "meaning_ko": "이사하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 440,
+    "word": "喧嘩",
+    "reading": "けんか",
+    "meaning_en": "quarrel; brawl; fight; squabble; scuffle; argument",
+    "meaning_ko": "다툼, 싸움",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 441,
+    "word": "謝る",
+    "reading": "あやまる",
+    "meaning_en": "to apologize (apologise)",
+    "meaning_ko": "사과하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 442,
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "meaning_en": "(finger) ring",
+    "meaning_ko": "반지",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 443,
+    "word": "昼間",
+    "reading": "ひるま",
+    "meaning_en": "daytime; during the day; time from sunrise until sunset; diurnal period",
+    "meaning_ko": "낮 동안, 한낮",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 444,
+    "word": "字",
+    "reading": "じ",
+    "meaning_en": "handwriting; penmanship; character (esp. kanji); letter; written text",
+    "meaning_ko": "글자, 글씨",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 445,
+    "word": "暮れる",
+    "reading": "くれる",
+    "meaning_en": "to get dark; to grow dark",
+    "meaning_ko": "해가 지다, 저물다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 446,
+    "word": "役に立つ",
+    "reading": "やくにたつ",
+    "meaning_en": "to be helpful; to be useful",
+    "meaning_ko": "도움이 되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 447,
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "meaning_en": "judo",
+    "meaning_ko": "유도",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 448,
+    "word": "公務員",
+    "reading": "こうむいん",
+    "meaning_en": "public employee; government employee; public-sector worker; public servant; civil servant",
+    "meaning_ko": "공무원",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 449,
+    "word": "大分",
+    "reading": "だいぶ",
+    "meaning_en": "considerably; greatly; a lot",
+    "meaning_ko": "상당히, 많이",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 450,
+    "word": "大体",
+    "reading": "だいたい",
+    "meaning_en": "generally; on the whole; mostly; almost; nearly; approximately; roughly; about",
+    "meaning_ko": "대체로, 대략",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 451,
+    "word": "発音",
+    "reading": "はつおん",
+    "meaning_en": "pronunciation",
+    "meaning_ko": "발음",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 452,
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "meaning_en": "toy",
+    "meaning_ko": "장난감",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 453,
+    "word": "塗る",
+    "reading": "ぬる",
+    "meaning_en": "to paint; to spread; to plaster; to apply (cream, lotion); to smear; to lacquer; to varnish; to put up (wallpaper)",
+    "meaning_ko": "칠하다, 바르다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 454,
+    "word": "西洋",
+    "reading": "せいよう",
+    "meaning_en": "the West; the Occident; Western countries",
+    "meaning_ko": "서양",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 455,
+    "word": "申し上げる",
+    "reading": "もうしあげる",
+    "meaning_en": "to say; to tell; to state; to express; to offer; to extend (greetings, congratulations, etc.)",
+    "meaning_ko": "말씀드리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 456,
+    "word": "のど",
+    "reading": "のど",
+    "meaning_en": "throat",
+    "meaning_ko": "목구멍",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 457,
+    "word": "割れる",
+    "reading": "われる",
+    "meaning_en": "to break; to be smashed",
+    "meaning_ko": "깨지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 458,
+    "word": "さっき",
+    "reading": "さっき",
+    "meaning_en": "a short while ago; a moment ago; just now; some time ago",
+    "meaning_ko": "아까, 조금 전",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 459,
+    "word": "踊り",
+    "reading": "おどり",
+    "meaning_en": "dancing; dance",
+    "meaning_ko": "춤",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 460,
+    "word": "治る",
+    "reading": "なおる",
+    "meaning_en": "to get better; to get well; to recover (from an illness); to be cured; to be restored; to heal",
+    "meaning_ko": "낫다, 회복되다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 461,
+    "word": "挨拶",
+    "reading": "あいさつ",
+    "meaning_en": "greeting; greetings; salutation; salute; polite set phrase used when meeting or parting from someone",
+    "meaning_ko": "인사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 462,
+    "word": "承知",
+    "reading": "しょうち",
+    "meaning_en": "acceptance; consent; assent; agreement; compliance; acknowledgment; acknowledgement; knowledge; awareness",
+    "meaning_ko": "승낙, 이해",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 463,
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meaning_en": "drawer",
+    "meaning_ko": "서랍",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 464,
+    "word": "遠慮",
+    "reading": "えんりょ",
+    "meaning_en": "reserve; constraint; restraint; modesty; diffidence; hesitation; holding back; discretion; tact; thoughtfulness",
+    "meaning_ko": "사양, 삼감",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 465,
+    "word": "眠い",
+    "reading": "ねむい",
+    "meaning_en": "sleepy; drowsy; somnolent",
+    "meaning_ko": "졸리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 466,
+    "word": "別れる",
+    "reading": "わかれる",
+    "meaning_en": "to separate (of a couple); to break up; to divorce; to part (usu. of people); to part from; to part with; to be apart from",
+    "meaning_ko": "헤어지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 467,
+    "word": "飾る",
+    "reading": "かざる",
+    "meaning_en": "to decorate; to ornament; to adorn",
+    "meaning_ko": "장식하다, 꾸미다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 468,
+    "word": "隅",
+    "reading": "すみ",
+    "meaning_en": "corner; nook; recess",
+    "meaning_ko": "구석",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 469,
+    "word": "捕まえる",
+    "reading": "つかまえる",
+    "meaning_en": "to catch; to capture; to arrest; to seize; to restrain",
+    "meaning_ko": "붙잡다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 470,
+    "word": "品物",
+    "reading": "しなもの",
+    "meaning_en": "article; item; thing; goods; wares",
+    "meaning_ko": "물건, 물품",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 471,
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meaning_en": "exhibition",
+    "meaning_ko": "전람회, 전시회",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 472,
+    "word": "下がる",
+    "reading": "さがる",
+    "meaning_en": "to come down; to go down; to fall; to drop; to sink; to get lower",
+    "meaning_ko": "내려가다, 낮아지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 473,
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "meaning_en": "foodstuff; groceries",
+    "meaning_ko": "식료품",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 474,
+    "word": "カーテン",
+    "reading": "カーテン",
+    "meaning_en": "curtain; curtains",
+    "meaning_ko": "커튼",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 475,
+    "word": "アフリカ",
+    "reading": "アフリカ",
+    "meaning_en": "Africa",
+    "meaning_ko": "아프리카",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 476,
+    "word": "どんどん",
+    "reading": "どんどん",
+    "meaning_en": "drumming (noise); beating; pounding; banging; booming; stamping",
+    "meaning_ko": "쿵쿵, 둥둥; 척척, 계속해서",
+    "translation_status": "source_review_required",
+    "review_note_ko": "원본은 두드리는 소리만 제시; 계속해서, 척척이라는 일상 용법도 표시."
+  },
+  {
+    "rank": 477,
+    "word": "痩せる",
+    "reading": "やせる",
+    "meaning_en": "to become thin; to lose weight; to slim",
+    "meaning_ko": "살이 빠지다, 야위다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 478,
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "meaning_en": "university student; college student",
+    "meaning_ko": "대학생",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 479,
+    "word": "地理",
+    "reading": "ちり",
+    "meaning_en": "geography",
+    "meaning_ko": "지리",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 480,
+    "word": "見物",
+    "reading": "けんぶつ",
+    "meaning_en": "sightseeing; watching; viewing",
+    "meaning_ko": "구경, 관람",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 481,
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "meaning_en": "conference room; council room",
+    "meaning_ko": "회의실",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 482,
+    "word": "文法",
+    "reading": "ぶんぽう",
+    "meaning_en": "grammar",
+    "meaning_ko": "문법",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 483,
+    "word": "太る",
+    "reading": "ふとる",
+    "meaning_en": "to put on weight; to gain weight; to grow fat; to get stout",
+    "meaning_ko": "살이 찌다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 484,
+    "word": "支度",
+    "reading": "したく",
+    "meaning_en": "preparation; arrangements",
+    "meaning_ko": "준비, 채비",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 485,
+    "word": "受付",
+    "reading": "うけつけ",
+    "meaning_en": "reception (desk); information desk; receptionist; information clerk",
+    "meaning_ko": "접수, 접수처",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 486,
+    "word": "苦い",
+    "reading": "にがい",
+    "meaning_en": "bitter (taste)",
+    "meaning_ko": "쓰다(맛)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 487,
+    "word": "布団",
+    "reading": "ふとん",
+    "meaning_en": "futon; Japanese bedding consisting of a mattress and a duvet",
+    "meaning_ko": "이불, 일본식 침구",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 488,
+    "word": "捨てる",
+    "reading": "すてる",
+    "meaning_en": "to throw away; to cast away; to dump; to discard",
+    "meaning_ko": "버리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 489,
+    "word": "回る",
+    "reading": "まわる",
+    "meaning_en": "to turn; to rotate; to revolve; to spin; to go around; to circle; to revolve around; to orbit",
+    "meaning_ko": "돌다, 회전하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 490,
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "meaning_en": "to make noise; to make racket; to be noisy",
+    "meaning_ko": "떠들다, 소란 피우다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 491,
+    "word": "汽車",
+    "reading": "きしゃ",
+    "meaning_en": "steam locomotive; steam train",
+    "meaning_ko": "기차, 증기기관차",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 492,
+    "word": "それほど",
+    "reading": "それほど",
+    "meaning_en": "to that degree; to that extent; that much",
+    "meaning_ko": "그 정도로",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 493,
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "meaning_en": "gasoline; petrol",
+    "meaning_ko": "휘발유",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 494,
+    "word": "この間",
+    "reading": "このあいだ",
+    "meaning_en": "the other day; lately; recently; during this period",
+    "meaning_ko": "요전에, 얼마 전",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 495,
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "meaning_en": "injection; jab; shot",
+    "meaning_ko": "주사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 496,
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "meaning_en": "knowing; being aware (of)",
+    "meaning_ko": "알고 계심",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 497,
+    "word": "足りる",
+    "reading": "たりる",
+    "meaning_en": "to be sufficient; to be enough",
+    "meaning_ko": "충분하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 498,
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaning_en": "lonely (e.g. person, feeling); lonesome; forlorn",
+    "meaning_ko": "외롭다, 쓸쓸하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 499,
+    "word": "片付ける",
+    "reading": "かたづける",
+    "meaning_en": "to put in order; to tidy up; to clean up; to put away; to clear away",
+    "meaning_ko": "정리하다, 치우다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 500,
+    "word": "坂",
+    "reading": "さか",
+    "meaning_en": "slope; incline; hill",
+    "meaning_ko": "비탈길",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 501,
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "meaning_en": "glove; mitten; mitt",
+    "meaning_ko": "장갑",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 502,
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "meaning_en": "laboratory",
+    "meaning_ko": "연구실",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 503,
+    "word": "お金持ち",
+    "reading": "おかねもち",
+    "meaning_en": "rich person; wealthy person",
+    "meaning_ko": "부자",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 504,
+    "word": "アジア",
+    "reading": "アジア",
+    "meaning_en": "Asia",
+    "meaning_ko": "아시아",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 505,
+    "word": "お宅",
+    "reading": "おたく",
+    "meaning_en": "your house; your home; your family",
+    "meaning_ko": "댁, 상대방의 집",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 506,
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "meaning_en": "to shake; to sway; to rock; to swing; to tremble; to jolt; to pitch; to roll; to flicker",
+    "meaning_ko": "흔들리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 507,
+    "word": "旅館",
+    "reading": "りょかん",
+    "meaning_en": "ryokan; traditional Japanese inn",
+    "meaning_ko": "일본식 여관",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 508,
+    "word": "辞典",
+    "reading": "じてん",
+    "meaning_en": "dictionary; lexicon",
+    "meaning_ko": "사전",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 509,
+    "word": "または",
+    "reading": "または",
+    "meaning_en": "or; either ... or ...",
+    "meaning_ko": "또는, 혹은",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 510,
+    "word": "硬い",
+    "reading": "かたい",
+    "meaning_en": "hard; solid; tough",
+    "meaning_ko": "단단하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 511,
+    "word": "電報",
+    "reading": "でんぽう",
+    "meaning_en": "telegram",
+    "meaning_ko": "전보",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 512,
+    "word": "踏む",
+    "reading": "ふむ",
+    "meaning_en": "to step on; to tread on; to trample on",
+    "meaning_ko": "밟다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 513,
+    "word": "屋上",
+    "reading": "おくじょう",
+    "meaning_en": "rooftop",
+    "meaning_ko": "옥상",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 514,
+    "word": "褒める",
+    "reading": "ほめる",
+    "meaning_en": "to praise; to commend; to compliment; to speak well of; to speak highly of",
+    "meaning_ko": "칭찬하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 515,
+    "word": "講堂",
+    "reading": "こうどう",
+    "meaning_en": "auditorium; lecture hall",
+    "meaning_ko": "강당",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 516,
+    "word": "天気予報",
+    "reading": "てんきよほう",
+    "meaning_en": "weather forecast; weather report",
+    "meaning_ko": "일기예보",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 517,
+    "word": "サラダ",
+    "reading": "サラダ",
+    "meaning_en": "salad",
+    "meaning_ko": "샐러드",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 518,
+    "word": "アルコール",
+    "reading": "アルコール",
+    "meaning_en": "alcoholic drink; alcohol; alcohol",
+    "meaning_ko": "알코올",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 519,
+    "word": "なるほど",
+    "reading": "なるほど",
+    "meaning_en": "I see; that's right; indeed",
+    "meaning_ko": "그렇군요, 과연",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 520,
+    "word": "折れる",
+    "reading": "おれる",
+    "meaning_en": "to break; to be broken; to snap; to fracture",
+    "meaning_ko": "부러지다, 꺾이다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 521,
+    "word": "絹",
+    "reading": "きぬ",
+    "meaning_en": "silk",
+    "meaning_ko": "비단, 견",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 522,
+    "word": "下着",
+    "reading": "したぎ",
+    "meaning_en": "underwear; undergarment; underclothes; lingerie",
+    "meaning_ko": "속옷",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 523,
+    "word": "触る",
+    "reading": "さわる",
+    "meaning_en": "to touch; to feel; to handle",
+    "meaning_ko": "만지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 524,
+    "word": "小鳥",
+    "reading": "ことり",
+    "meaning_en": "small bird; little bird",
+    "meaning_ko": "작은 새",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 525,
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaning_en": "(indoor) heating",
+    "meaning_ko": "난방",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 526,
+    "word": "ひげ",
+    "reading": "ひげ",
+    "meaning_en": "moustache; mustache; beard; whiskers; sideburns; facial hair",
+    "meaning_ko": "수염",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 527,
+    "word": "退院",
+    "reading": "たいいん",
+    "meaning_en": "leaving hospital; discharge from hospital",
+    "meaning_ko": "퇴원",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 528,
+    "word": "伺う",
+    "reading": "うかがう",
+    "meaning_en": "to call on someone; to call at a place; to pay a visit; to wait on someone; to ask; to inquire",
+    "meaning_ko": "찾아뵙다, 여쭙다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 529,
+    "word": "特急",
+    "reading": "とっきゅう",
+    "meaning_en": "limited express (train for which a limited-express ticket is required)",
+    "meaning_ko": "특급 열차",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 530,
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "meaning_en": "eraser; rubber",
+    "meaning_ko": "지우개",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 531,
+    "word": "冷える",
+    "reading": "ひえる",
+    "meaning_en": "to grow cold; to get chilly; to cool down",
+    "meaning_ko": "차가워지다, 식다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 532,
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "meaning_en": "soft; tender; supple; flexible; limber; limp",
+    "meaning_ko": "부드럽다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 533,
+    "word": "折る",
+    "reading": "おる",
+    "meaning_en": "to break; to fracture; to break off; to snap off; to pick (e.g. flowers)",
+    "meaning_ko": "꺾다, 부러뜨리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 534,
+    "word": "ステーキ",
+    "reading": "ステーキ",
+    "meaning_en": "steak",
+    "meaning_ko": "스테이크",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 535,
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "meaning_en": "(not) at all; (not) a bit; (not) in the least; (not) in the slightest",
+    "meaning_ko": "조금도(부정과 함께)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 536,
+    "word": "汚れる",
+    "reading": "よごれる",
+    "meaning_en": "to get dirty; to become dirty",
+    "meaning_ko": "더러워지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 537,
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "meaning_en": "to get wet",
+    "meaning_ko": "젖다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 538,
+    "word": "花見",
+    "reading": "はなみ",
+    "meaning_en": "cherry blossom viewing; flower viewing",
+    "meaning_ko": "꽃구경, 벚꽃 구경",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 539,
+    "word": "畳",
+    "reading": "たたみ",
+    "meaning_en": "tatami mat; Japanese straw floor coverings",
+    "meaning_ko": "다다미",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 540,
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "meaning_en": "dentist",
+    "meaning_ko": "치과의사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 541,
+    "word": "滑る",
+    "reading": "すべる",
+    "meaning_en": "to slide; to glide; to skate; to ski",
+    "meaning_ko": "미끄러지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 542,
+    "word": "参る",
+    "reading": "まいる",
+    "meaning_en": "to go; to come",
+    "meaning_ko": "가다, 오다(겸양어)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 543,
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "meaning_en": "rare; uncommon; unusual; curious",
+    "meaning_ko": "드물다, 신기하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 544,
+    "word": "冷房",
+    "reading": "れいぼう",
+    "meaning_en": "air conditioning; air cooling",
+    "meaning_ko": "냉방",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 545,
+    "word": "ソフト",
+    "reading": "ソフト",
+    "meaning_en": "soft",
+    "meaning_ko": "부드러움, 소프트",
+    "translation_status": "source_review_required",
+    "review_note_ko": "원본은 soft 뜻만 제시. 소프트웨어 등의 동음어와 구분."
+  },
+  {
+    "rank": 546,
+    "word": "飛行場",
+    "reading": "ひこうじょう",
+    "meaning_en": "airfield; airport; aerodrome",
+    "meaning_ko": "비행장, 공항",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 547,
+    "word": "ごみ",
+    "reading": "ごみ",
+    "meaning_en": "rubbish; trash; garbage; refuse; litter",
+    "meaning_ko": "쓰레기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 548,
+    "word": "乗り換える",
+    "reading": "のりかえる",
+    "meaning_en": "to transfer (trains); to change (bus, train)",
+    "meaning_ko": "갈아타다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 549,
+    "word": "申す",
+    "reading": "もうす",
+    "meaning_en": "to say; to be called",
+    "meaning_ko": "말하다, 칭하다(겸양어)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 550,
+    "word": "投げる",
+    "reading": "なげる",
+    "meaning_en": "to throw; to hurl; to fling; to toss; to cast",
+    "meaning_ko": "던지다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 551,
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "meaning_en": "to say; to speak; to tell",
+    "meaning_ko": "말씀하시다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 552,
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "meaning_en": "sleeping in late; oversleeping",
+    "meaning_ko": "늦잠",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 553,
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "meaning_en": "word processor",
+    "meaning_ko": "워드프로세서",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 554,
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meaning_en": "express (train)",
+    "meaning_ko": "급행 열차",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 555,
+    "word": "お礼",
+    "reading": "おれい",
+    "meaning_en": "thanks; gratitude",
+    "meaning_ko": "감사, 답례",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 556,
+    "word": "電灯",
+    "reading": "でんとう",
+    "meaning_en": "electric light",
+    "meaning_ko": "전등",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 557,
+    "word": "焼ける",
+    "reading": "やける",
+    "meaning_en": "to burn; to burn down; to go down in flames",
+    "meaning_ko": "타다, 불타다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 558,
+    "word": "この頃",
+    "reading": "このごろ",
+    "meaning_en": "these days; nowadays; now; at present; recently; lately",
+    "meaning_ko": "요즘, 최근",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 559,
+    "word": "いじめる",
+    "reading": "いじめる",
+    "meaning_en": "to ill-treat; to bully; to torment; to pick on; to tease; to be cruel to; to persecute",
+    "meaning_ko": "괴롭히다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 560,
+    "word": "届ける",
+    "reading": "とどける",
+    "meaning_en": "to deliver; to forward; to send",
+    "meaning_ko": "전달하다, 배달하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 561,
+    "word": "下宿",
+    "reading": "げしゅく",
+    "meaning_en": "boarding; lodging; board and lodging; room and board",
+    "meaning_ko": "하숙",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 562,
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "meaning_en": "to eat; to drink",
+    "meaning_ko": "드시다(높임말)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 563,
+    "word": "漬ける",
+    "reading": "つける",
+    "meaning_en": "to soak (in); to steep; to dip; to dunk",
+    "meaning_ko": "담그다, 절이다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 564,
+    "word": "祈る",
+    "reading": "いのる",
+    "meaning_en": "to pray; to say a prayer; to say grace; to wish; to hope",
+    "meaning_ko": "빌다, 기도하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 565,
+    "word": "億",
+    "reading": "おく",
+    "meaning_en": "hundred million; 100,000,000; 10^8",
+    "meaning_ko": "억(1억)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 566,
+    "word": "高等学校",
+    "reading": "こうとうがっこう",
+    "meaning_en": "senior high school; high school",
+    "meaning_ko": "고등학교",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 567,
+    "word": "まじめ",
+    "reading": "まじめ",
+    "meaning_en": "serious; earnest; sober; grave",
+    "meaning_ko": "성실한, 진지한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 568,
+    "word": "寄る",
+    "reading": "よる",
+    "meaning_en": "to stop by (while on one's way to another place); to drop by; to make a short visit; to approach; to draw near; to come near; to be close to",
+    "meaning_ko": "들르다, 가까이 가다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 569,
+    "word": "ジャム",
+    "reading": "ジャム",
+    "meaning_en": "jam",
+    "meaning_ko": "잼",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 570,
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "meaning_en": "part-time job; side job",
+    "meaning_ko": "아르바이트",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 571,
+    "word": "なるべく",
+    "reading": "なるべく",
+    "meaning_en": "as (much) as possible; as (much) as one can; wherever practicable; if possible",
+    "meaning_ko": "되도록, 가능한 한",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 572,
+    "word": "ハンドバッグ",
+    "reading": "ハンドバッグ",
+    "meaning_en": "handbag; purse",
+    "meaning_ko": "핸드백",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 573,
+    "word": "ぶどう",
+    "reading": "ぶどう",
+    "meaning_en": "grape; grapevine",
+    "meaning_ko": "포도",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 574,
+    "word": "拾う",
+    "reading": "ひろう",
+    "meaning_en": "to pick up; to gather",
+    "meaning_ko": "줍다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 575,
+    "word": "取り替える",
+    "reading": "とりかえる",
+    "meaning_en": "to exchange; to swap; to barter; to trade",
+    "meaning_ko": "교체하다, 바꾸다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 576,
+    "word": "光る",
+    "reading": "ひかる",
+    "meaning_en": "to shine; to glitter; to be bright",
+    "meaning_ko": "빛나다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 577,
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "meaning_en": "to give; to present; to offer",
+    "meaning_ko": "드리다(겸양어)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 578,
+    "word": "用事",
+    "reading": "ようじ",
+    "meaning_en": "business; things to do; engagement; errand; affairs",
+    "meaning_ko": "볼일, 용무",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 579,
+    "word": "乗り物",
+    "reading": "のりもの",
+    "meaning_en": "vehicle; conveyance; (means of) transport",
+    "meaning_ko": "탈것, 교통수단",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 580,
+    "word": "家内",
+    "reading": "かない",
+    "meaning_en": "(my) wife",
+    "meaning_ko": "제 아내",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 581,
+    "word": "引き出す",
+    "reading": "ひきだす",
+    "meaning_en": "to pull out; to take out; to draw out; to withdraw (money); to draw",
+    "meaning_ko": "꺼내다, 인출하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 582,
+    "word": "お祝い",
+    "reading": "おいわい",
+    "meaning_en": "congratulation; congratulations; celebration; festival",
+    "meaning_ko": "축하",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 583,
+    "word": "お土産",
+    "reading": "おみやげ",
+    "meaning_en": "local specialty or souvenir bought as a gift while traveling (travelling)",
+    "meaning_ko": "여행 기념 선물",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 584,
+    "word": "釣る",
+    "reading": "つる",
+    "meaning_en": "to fish; to angle; to catch",
+    "meaning_ko": "낚다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 585,
+    "word": "不便",
+    "reading": "ふべん",
+    "meaning_en": "inconvenience; inexpediency; unhandiness",
+    "meaning_ko": "불편",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 586,
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "meaning_en": "lunch break; noon recess; noon rest period",
+    "meaning_ko": "점심시간, 점심 휴식",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 587,
+    "word": "写す",
+    "reading": "うつす",
+    "meaning_en": "to copy; to duplicate; to reproduce; to trace; to transcribe",
+    "meaning_ko": "베끼다, 복사하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 588,
+    "word": "沸く",
+    "reading": "わく",
+    "meaning_en": "to grow hot (e.g. water); to boil",
+    "meaning_ko": "끓다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 589,
+    "word": "移る",
+    "reading": "うつる",
+    "meaning_en": "to move (to another place or state); to change (e.g. of state, affiliation, scenery, etc.); to be transferred",
+    "meaning_ko": "옮겨가다, 이동하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 590,
+    "word": "植える",
+    "reading": "うえる",
+    "meaning_en": "to plant; to grow; to raise",
+    "meaning_ko": "심다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 591,
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "meaning_en": "motorcycle; motorbike",
+    "meaning_ko": "오토바이",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 592,
+    "word": "お嬢さん",
+    "reading": "おじょうさん",
+    "meaning_en": "(another's) daughter; young lady",
+    "meaning_ko": "따님, 아가씨",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 593,
+    "word": "知らせる",
+    "reading": "しらせる",
+    "meaning_en": "to notify; to advise; to inform",
+    "meaning_ko": "알리다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 594,
+    "word": "テキスト",
+    "reading": "テキスト",
+    "meaning_en": "textbook; text",
+    "meaning_ko": "교재, 텍스트",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 595,
+    "word": "木綿",
+    "reading": "もめん",
+    "meaning_en": "cotton (material)",
+    "meaning_ko": "무명, 면직물",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 596,
+    "word": "けれど",
+    "reading": "けれど",
+    "meaning_en": "but; however; although",
+    "meaning_ko": "하지만, 그러나",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 597,
+    "word": "沸かす",
+    "reading": "わかす",
+    "meaning_en": "to boil; to heat (a liquid); to prepare (a bath, hot drink)",
+    "meaning_ko": "끓이다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 598,
+    "word": "足す",
+    "reading": "たす",
+    "meaning_en": "to add (numbers)",
+    "meaning_ko": "더하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 599,
+    "word": "拝見",
+    "reading": "はいけん",
+    "meaning_en": "seeing; looking at",
+    "meaning_ko": "뵙다, 보다(겸양)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 600,
+    "word": "味噌",
+    "reading": "みそ",
+    "meaning_en": "miso; fermented condiment usu. made from soybeans",
+    "meaning_ko": "미소, 일본 된장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 601,
+    "word": "ファックス",
+    "reading": "ファックス",
+    "meaning_en": "fax; facsimile",
+    "meaning_ko": "팩스",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 602,
+    "word": "ガソリンスタンド",
+    "reading": "ガソリンスタンド",
+    "meaning_en": "gas station; petrol station; filling station",
+    "meaning_ko": "주유소",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 603,
+    "word": "パート",
+    "reading": "パート",
+    "meaning_en": "part-time (work); part-timer",
+    "meaning_ko": "시간제 근무, 파트타임",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 604,
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "meaning_en": "lost article; thing left behind",
+    "meaning_ko": "분실물, 두고 온 물건",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 605,
+    "word": "お見舞い",
+    "reading": "おみまい",
+    "meaning_en": "visit (to someone affected by illness or misfortune); call; inquiry (about someone's health); expression of sympathy",
+    "meaning_ko": "문병, 위문",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 606,
+    "word": "都",
+    "reading": "と",
+    "meaning_en": "Metropolis (of Tokyo); (Tokyo) Metropolitan District; metropolitan prefecture",
+    "meaning_ko": "도(도쿄도 등)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 607,
+    "word": "すり",
+    "reading": "すり",
+    "meaning_en": "pickpocket",
+    "meaning_ko": "소매치기",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 608,
+    "word": "泳ぎ方",
+    "reading": "およぎかた",
+    "meaning_en": "way of swimming",
+    "meaning_ko": "수영 방법",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 609,
+    "word": "お祭り",
+    "reading": "おまつり",
+    "meaning_en": "festival; feast; carnival; matsuri",
+    "meaning_ko": "축제",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 610,
+    "word": "浅い",
+    "reading": "あさい",
+    "meaning_en": "shallow; superficial",
+    "meaning_ko": "얕다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 611,
+    "word": "レジ",
+    "reading": "レジ",
+    "meaning_en": "checkout (counter); cashier; (cash) register",
+    "meaning_ko": "계산대",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 612,
+    "word": "予習",
+    "reading": "よしゅう",
+    "meaning_en": "preparation for a lesson",
+    "meaning_ko": "예습",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 613,
+    "word": "ご馳走",
+    "reading": "ごちそう",
+    "meaning_en": "treat (esp. food and drink); entertainment; treating someone (to a meal); taking someone to dinner",
+    "meaning_ko": "대접, 맛있는 음식",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 614,
+    "word": "床屋",
+    "reading": "とこや",
+    "meaning_en": "barbershop; barber shop; barber",
+    "meaning_ko": "이발소, 이발사",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 615,
+    "word": "アナウンサー",
+    "reading": "アナウンサー",
+    "meaning_en": "announcer; presenter; broadcaster; reporter",
+    "meaning_ko": "아나운서",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 616,
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "meaning_en": "stereo (sound)",
+    "meaning_ko": "스테레오",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 617,
+    "word": "込む",
+    "reading": "こむ",
+    "meaning_en": "to be crowded; to be packed; to be congested; to be thronged (with)",
+    "meaning_ko": "붐비다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 618,
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "meaning_en": "review (of learned material); revision",
+    "meaning_ko": "복습",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 619,
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "meaning_en": "closet (built into the wall, usu. with sliding doors); (built-in) wardrobe",
+    "meaning_ko": "벽장",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 620,
+    "word": "降り出す",
+    "reading": "ふりだす",
+    "meaning_en": "to begin to rain; to begin to snow",
+    "meaning_ko": "비나 눈이 내리기 시작하다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 621,
+    "word": "おつり",
+    "reading": "おつり",
+    "meaning_en": "change (for a purchase)",
+    "meaning_ko": "거스름돈",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 622,
+    "word": "しかる",
+    "reading": "しかる",
+    "meaning_en": "to scold; to chide; to rebuke; to reprimand",
+    "meaning_ko": "꾸짖다",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 623,
+    "word": "おいでになる",
+    "reading": "おいでになる",
+    "meaning_en": "to be",
+    "meaning_ko": "계시다, 오시다, 가시다(높임말)",
+    "translation_status": "source_review_required",
+    "review_note_ko": "원본은 be만 제시; 높임말로 오다·가다 의미도 표시."
+  },
+  {
+    "rank": 624,
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "meaning_en": "accessory (fashion); jewelry",
+    "meaning_ko": "액세서리",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 625,
+    "word": "サンダル",
+    "reading": "サンダル",
+    "meaning_en": "sandal",
+    "meaning_ko": "샌들",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 626,
+    "word": "すっと",
+    "reading": "すっと",
+    "meaning_en": "straight; quickly; directly; all of a sudden",
+    "meaning_ko": "쑥, 곧바로",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 627,
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "meaning_en": "escalator",
+    "meaning_ko": "에스컬레이터",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 628,
+    "word": "スクリーン",
+    "reading": "スクリーン",
+    "meaning_en": "screen",
+    "meaning_ko": "스크린",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 629,
+    "word": "再来週",
+    "reading": "さらいしゅう",
+    "meaning_en": "week after next",
+    "meaning_ko": "다다음 주",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 630,
+    "word": "再来月",
+    "reading": "さらいげつ",
+    "meaning_en": "month after next",
+    "meaning_ko": "다다음 달",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 631,
+    "word": "御主人",
+    "reading": "ごしゅじん",
+    "meaning_en": "your husband; her husband",
+    "meaning_ko": "남편(상대방의 남편 높임)",
+    "translation_status": "editorial_translation"
+  },
+  {
+    "rank": 632,
+    "word": "ごらんになる",
+    "reading": "ごらんになる",
+    "meaning_en": "to see; to look; to watch",
+    "meaning_ko": "보시다",
+    "translation_status": "editorial_translation"
+  }
+]

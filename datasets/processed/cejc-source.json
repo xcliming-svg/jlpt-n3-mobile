@@ -1,0 +1,18 @@
+{
+  "source": "CEJC short-unit word frequency list, 202209 (public GitHub mirror; official source fetch failed)",
+  "official_url": "https://www2.ninjal.ac.jp/conversation/cejc/cejc-wc.html",
+  "mirror_url": "https://github.com/forsakeninfinity/CEJC_yomichan_freq_dict/blob/main/2_cejc_frequencylist_suw_token.tsv",
+  "mirror_blob_sha": "1301f760a4d0181ac81867ef5fe704b74f552f5b",
+  "rows": 29534,
+  "columns": [
+    "rank",
+    "reading",
+    "lemma",
+    "pos",
+    "sublemma",
+    "word_type",
+    "frequency",
+    "pmw"
+  ],
+  "note": "Extracted first eight fields; not a byte-identical official archive. Frequency refers to short-unit lemma/POS, not each sense or inflection. Equal frequencies share original rank. Ambiguous candidate ranks are excluded from frequency_order. Unmatched does not mean zero occurrence."
+}

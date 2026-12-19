@@ -1,0 +1,314 @@
+{
+  "method": "NFKC normalized exact word + reading; no deletions",
+  "overlap": [],
+  "sameWordDiffReading": [
+    [
+      {
+        "level": "N3",
+        "rank": 3,
+        "word": "中",
+        "reading": "ちゅう"
+      },
+      {
+        "level": "N5",
+        "rank": 20,
+        "word": "中",
+        "reading": "なか"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 4,
+        "word": "日",
+        "reading": "にち"
+      },
+      {
+        "level": "N4",
+        "rank": 63,
+        "word": "日",
+        "reading": "ひ"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 11,
+        "word": "後",
+        "reading": "のち"
+      },
+      {
+        "level": "N5",
+        "rank": 47,
+        "word": "後",
+        "reading": "あと"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 12,
+        "word": "間",
+        "reading": "ま"
+      },
+      {
+        "level": "N4",
+        "rank": 95,
+        "word": "間",
+        "reading": "あいだ"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 16,
+        "word": "上",
+        "reading": "じょう"
+      },
+      {
+        "level": "N5",
+        "rank": 50,
+        "word": "上",
+        "reading": "うえ"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 31,
+        "word": "訳",
+        "reading": "やく"
+      },
+      {
+        "level": "N4",
+        "rank": 201,
+        "word": "訳",
+        "reading": "わけ"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 66,
+        "word": "打つ",
+        "reading": "ぶつ"
+      },
+      {
+        "level": "N4",
+        "rank": 207,
+        "word": "打つ",
+        "reading": "うつ"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 71,
+        "word": "市",
+        "reading": "いち"
+      },
+      {
+        "level": "N4",
+        "rank": 180,
+        "word": "市",
+        "reading": "し"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 106,
+        "word": "今日",
+        "reading": "こんにち"
+      },
+      {
+        "level": "N5",
+        "rank": 54,
+        "word": "今日",
+        "reading": "きょう"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 107,
+        "word": "本当",
+        "reading": "ほんと"
+      },
+      {
+        "level": "N5",
+        "rank": 56,
+        "word": "本当",
+        "reading": "ほんとう"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 110,
+        "word": "夜",
+        "reading": "よ"
+      },
+      {
+        "level": "N5",
+        "rank": 114,
+        "word": "夜",
+        "reading": "よる"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 145,
+        "word": "工場",
+        "reading": "こうば"
+      },
+      {
+        "level": "N4",
+        "rank": 113,
+        "word": "工場",
+        "reading": "こうじょう"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 164,
+        "word": "魚",
+        "reading": "うお"
+      },
+      {
+        "level": "N5",
+        "rank": 197,
+        "word": "魚",
+        "reading": "さかな"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 166,
+        "word": "空",
+        "reading": "から"
+      },
+      {
+        "level": "N5",
+        "rank": 280,
+        "word": "空",
+        "reading": "そら"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 246,
+        "word": "辛い",
+        "reading": "つらい"
+      },
+      {
+        "level": "N5",
+        "rank": 521,
+        "word": "辛い",
+        "reading": "からい"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 400,
+        "word": "背",
+        "reading": "せい"
+      },
+      {
+        "level": "N5",
+        "rank": 272,
+        "word": "背",
+        "reading": "せ"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 670,
+        "word": "居る",
+        "reading": "おる"
+      },
+      {
+        "level": "N5",
+        "rank": 2,
+        "word": "居る",
+        "reading": "いる"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 774,
+        "word": "表",
+        "reading": "ひょう"
+      },
+      {
+        "level": "N4",
+        "rank": 377,
+        "word": "表",
+        "reading": "おもて"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 1220,
+        "word": "都",
+        "reading": "みやこ"
+      },
+      {
+        "level": "N4",
+        "rank": 606,
+        "word": "都",
+        "reading": "と"
+      }
+    ],
+    [
+      {
+        "level": "N3",
+        "rank": 1371,
+        "word": "明後日",
+        "reading": "みょうごにち"
+      },
+      {
+        "level": "N5",
+        "rank": 629,
+        "word": "明後日",
+        "reading": "あさって"
+      }
+    ],
+    [
+      {
+        "level": "N4",
+        "rank": 80,
+        "word": "開く",
+        "reading": "ひらく"
+      },
+      {
+        "level": "N5",
+        "rank": 232,
+        "word": "開く",
+        "reading": "あく"
+      }
+    ],
+    [
+      {
+        "level": "N4",
+        "rank": 94,
+        "word": "明日",
+        "reading": "あす"
+      },
+      {
+        "level": "N5",
+        "rank": 119,
+        "word": "明日",
+        "reading": "あした"
+      }
+    ]
+  ]
+}

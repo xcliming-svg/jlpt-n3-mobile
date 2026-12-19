@@ -1,0 +1,2749 @@
+[
+  {
+    "character": "々",
+    "traditional": null,
+    "candidates": [],
+    "status": "iteration_mark",
+    "display": []
+  },
+  {
+    "character": "与",
+    "traditional": "與",
+    "candidates": [
+      {
+        "reading_ko": "여",
+        "meaning_ko": "너울너울할 여, 더불어 여, 같을 여, 미칠 여"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "더불어 여"
+    ]
+  },
+  {
+    "character": "両",
+    "traditional": "兩",
+    "candidates": [
+      {
+        "reading_ko": "량",
+        "meaning_ko": "두 량, 둘 량"
+      },
+      {
+        "reading_ko": "양",
+        "meaning_ko": "두 량, 둘 양"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "두 량"
+    ]
+  },
+  {
+    "character": "乗",
+    "traditional": "乘",
+    "candidates": [
+      {
+        "reading_ko": "승",
+        "meaning_ko": "오를 승, 곱할 승, 셈하는 단위 승, 같은 물건 네 개 승, 탈 승"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "탈 승"
+    ]
+  },
+  {
+    "character": "乱",
+    "traditional": "亂",
+    "candidates": [
+      {
+        "reading_ko": "난",
+        "meaning_ko": "어지러울 난"
+      },
+      {
+        "reading_ko": "란",
+        "meaning_ko": "어지러울 란"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "어지러울 란"
+    ]
+  },
+  {
+    "character": "争",
+    "traditional": "爭",
+    "candidates": [
+      {
+        "reading_ko": "쟁",
+        "meaning_ko": "다툴 쟁, 다스릴 쟁, 분별할 쟁"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "다툴 쟁"
+    ]
+  },
+  {
+    "character": "仏",
+    "traditional": "佛",
+    "candidates": [
+      {
+        "reading_ko": "불",
+        "meaning_ko": "부처 불"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "부처 불"
+    ]
+  },
+  {
+    "character": "会",
+    "traditional": "會",
+    "candidates": [
+      {
+        "reading_ko": "회",
+        "meaning_ko": "모일 회, 모을 회"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "모일 회"
+    ]
+  },
+  {
+    "character": "伝",
+    "traditional": "傳",
+    "candidates": [
+      {
+        "reading_ko": "전",
+        "meaning_ko": "전할 전, 펼 전, 이을 전, 주막 전, 책 전"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "전할 전"
+    ]
+  },
+  {
+    "character": "価",
+    "traditional": "價",
+    "candidates": [
+      {
+        "reading_ko": "가",
+        "meaning_ko": "값 가"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "값 가"
+    ]
+  },
+  {
+    "character": "働",
+    "traditional": null,
+    "candidates": [],
+    "status": "supplementary_selection",
+    "display": [
+      "일할 동"
+    ],
+    "source": "japanese_learning_reference",
+    "source_url": "https://www.pagodabook.com/resources/pupload/qrcode/skusku_event/skusku_character_booklet.pdf",
+    "note_ko": "일본에서 만든 글자로, 일본어 학습용 훈음이다."
+  },
+  {
+    "character": "内",
+    "traditional": "內",
+    "candidates": [
+      {
+        "reading_ko": "내",
+        "meaning_ko": "안 내"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "안 내"
+    ]
+  },
+  {
+    "character": "写",
+    "traditional": "寫",
+    "candidates": [
+      {
+        "reading_ko": "사",
+        "meaning_ko": "베낄 사"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "베낄 사"
+    ]
+  },
+  {
+    "character": "処",
+    "traditional": "處",
+    "candidates": [
+      {
+        "reading_ko": "처",
+        "meaning_ko": "살 처, 곳 처"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "곳 처"
+    ]
+  },
+  {
+    "character": "剣",
+    "traditional": "劍",
+    "candidates": [
+      {
+        "reading_ko": "검",
+        "meaning_ko": "칼 검, 칼로 찔러 죽일 검, 칼 쓰는법 검"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "칼 검"
+    ]
+  },
+  {
+    "character": "労",
+    "traditional": "勞",
+    "candidates": [
+      {
+        "reading_ko": "노",
+        "meaning_ko": "수고할 노, 일할 노"
+      },
+      {
+        "reading_ko": "로",
+        "meaning_ko": "일할 로"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "일할 로"
+    ]
+  },
+  {
+    "character": "効",
+    "traditional": "效",
+    "candidates": [
+      {
+        "reading_ko": "효",
+        "meaning_ko": "본받을 효"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "본받을 효"
+    ]
+  },
+  {
+    "character": "勧",
+    "traditional": "勸",
+    "candidates": [
+      {
+        "reading_ko": "권",
+        "meaning_ko": "권할 권"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "권할 권"
+    ]
+  },
+  {
+    "character": "区",
+    "traditional": "區",
+    "candidates": [
+      {
+        "reading_ko": "구",
+        "meaning_ko": "감출 구, 지경 구"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "지경 구"
+    ]
+  },
+  {
+    "character": "医",
+    "traditional": "醫",
+    "candidates": [
+      {
+        "reading_ko": "의",
+        "meaning_ko": "의원 의, 병 고칠 의"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "의원 의"
+    ]
+  },
+  {
+    "character": "単",
+    "traditional": "單",
+    "candidates": [
+      {
+        "reading_ko": "단",
+        "meaning_ko": "홀로 단"
+      },
+      {
+        "reading_ko": "선",
+        "meaning_ko": "고을이름 선"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "홀로 단"
+    ]
+  },
+  {
+    "character": "厳",
+    "traditional": "嚴",
+    "candidates": [
+      {
+        "reading_ko": "엄",
+        "meaning_ko": "굳셀 엄, 공경할 엄, 엄할 엄"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "엄할 엄"
+    ]
+  },
+  {
+    "character": "参",
+    "traditional": "參",
+    "candidates": [
+      {
+        "reading_ko": "삼",
+        "meaning_ko": "석 삼"
+      },
+      {
+        "reading_ko": "참",
+        "meaning_ko": "간여할 참, 석 참"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "간여할 참"
+    ]
+  },
+  {
+    "character": "双",
+    "traditional": "雙",
+    "candidates": [
+      {
+        "reading_ko": "쌍",
+        "meaning_ko": "짝 쌍"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "짝 쌍"
+    ]
+  },
+  {
+    "character": "収",
+    "traditional": "收",
+    "candidates": [
+      {
+        "reading_ko": "수",
+        "meaning_ko": "모을 수, 거둘 수, 잡을 수, 수레바퀴 수"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "거둘 수"
+    ]
+  },
+  {
+    "character": "号",
+    "traditional": "號",
+    "candidates": [
+      {
+        "reading_ko": "호",
+        "meaning_ko": "울부짖을 호, 부르짖을 호"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "부르짖을 호"
+    ]
+  },
+  {
+    "character": "咲",
+    "traditional": null,
+    "candidates": [],
+    "status": "supplementary_selection",
+    "display": [
+      "웃을 소"
+    ],
+    "source": "supplementary_dictionary",
+    "source_url": "https://hanjadict.com/hanja/%E5%92%B2",
+    "note_ko": "일본어에서는 꽃이 피다라는 뜻으로 쓰인다."
+  },
+  {
+    "character": "唸",
+    "traditional": null,
+    "candidates": [],
+    "status": "supplementary_selection",
+    "display": [
+      "신음할 점"
+    ],
+    "source": "supplementary_dictionary",
+    "source_url": "https://hanjadict.com/hanja/%E5%94%B8",
+    "note_ko": "기존 사전 독음 점과 보충 사전의 훈을 결합하였다."
+  },
+  {
+    "character": "営",
+    "traditional": "營",
+    "candidates": [
+      {
+        "reading_ko": "영",
+        "meaning_ko": "지을 영, 헤아릴 영, 다스릴 영, 진 영"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "다스릴 영"
+    ]
+  },
+  {
+    "character": "嘘",
+    "traditional": "噓",
+    "candidates": [
+      {
+        "reading_ko": "허",
+        "meaning_ko": "불 허, 뿜을 허, 탄식할 허"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "불 허"
+    ]
+  },
+  {
+    "character": "噌",
+    "traditional": null,
+    "candidates": [],
+    "status": "supplementary_selection",
+    "display": [
+      "웅성거릴 쟁"
+    ],
+    "source": "supplementary_dictionary",
+    "source_url": "https://hanjadict.com/hanja/%E5%99%8C",
+    "note_ko": "기존 사전 독음 쟁을 유지하였다. 일반 한국어 사용 빈도는 확인되지 않았다."
+  },
+  {
+    "character": "噛",
+    "traditional": "齧",
+    "candidates": [
+      {
+        "reading_ko": "설",
+        "meaning_ko": "물 설, 씹을 설"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "씹을 설"
+    ]
+  },
+  {
+    "character": "団",
+    "traditional": "團",
+    "candidates": [
+      {
+        "reading_ko": "단",
+        "meaning_ko": "둥글 단"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "둥글 단"
+    ]
+  },
+  {
+    "character": "囲",
+    "traditional": "圍",
+    "candidates": [
+      {
+        "reading_ko": "위",
+        "meaning_ko": "둘레 위, 에워 쌀 위, 한아람 위, 지킬 위"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "에워 쌀 위"
+    ]
+  },
+  {
+    "character": "図",
+    "traditional": "圖",
+    "candidates": [
+      {
+        "reading_ko": "도",
+        "meaning_ko": "그림 도"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "그림 도"
+    ]
+  },
+  {
+    "character": "国",
+    "traditional": "國",
+    "candidates": [
+      {
+        "reading_ko": "국",
+        "meaning_ko": "나라 국"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "나라 국"
+    ]
+  },
+  {
+    "character": "増",
+    "traditional": "增",
+    "candidates": [
+      {
+        "reading_ko": "증",
+        "meaning_ko": "불을 증, 더할 증"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "더할 증"
+    ]
+  },
+  {
+    "character": "壊",
+    "traditional": "壞",
+    "candidates": [
+      {
+        "reading_ko": "괴",
+        "meaning_ko": "무너질 괴"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "무너질 괴"
+    ]
+  },
+  {
+    "character": "声",
+    "traditional": "聲",
+    "candidates": [
+      {
+        "reading_ko": "성",
+        "meaning_ko": "소리 성, 풍류 성, 명예 성"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "소리 성"
+    ]
+  },
+  {
+    "character": "売",
+    "traditional": "賣",
+    "candidates": [
+      {
+        "reading_ko": "매",
+        "meaning_ko": "팔 매"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "팔 매"
+    ]
+  },
+  {
+    "character": "変",
+    "traditional": "變",
+    "candidates": [
+      {
+        "reading_ko": "변",
+        "meaning_ko": "변할 변"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "변할 변"
+    ]
+  },
+  {
+    "character": "奥",
+    "traditional": "奧",
+    "candidates": [
+      {
+        "reading_ko": "오",
+        "meaning_ko": "속 오, 비밀 오, 깊을 오"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "깊을 오"
+    ]
+  },
+  {
+    "character": "奨",
+    "traditional": "奬",
+    "candidates": [
+      {
+        "reading_ko": "장",
+        "meaning_ko": "도울 장, 클 장"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "도울 장"
+    ]
+  },
+  {
+    "character": "嬢",
+    "traditional": "孃",
+    "candidates": [
+      {
+        "reading_ko": "냥",
+        "meaning_ko": ""
+      },
+      {
+        "reading_ko": "양",
+        "meaning_ko": "계집아이 양, 아씨 양"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "아씨 양"
+    ]
+  },
+  {
+    "character": "学",
+    "traditional": "學",
+    "candidates": [
+      {
+        "reading_ko": "학",
+        "meaning_ko": "배울 학"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "배울 학"
+    ]
+  },
+  {
+    "character": "宝",
+    "traditional": "寶",
+    "candidates": [
+      {
+        "reading_ko": "보",
+        "meaning_ko": "보배 보"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "보배 보"
+    ]
+  },
+  {
+    "character": "実",
+    "traditional": "實",
+    "candidates": [
+      {
+        "reading_ko": "실",
+        "meaning_ko": "열매 실"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "열매 실"
+    ]
+  },
+  {
+    "character": "寝",
+    "traditional": "寢",
+    "candidates": [
+      {
+        "reading_ko": "침",
+        "meaning_ko": "잠잘 침, 쉴 침, 방 침, 못생길 침"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "잠잘 침"
+    ]
+  },
+  {
+    "character": "対",
+    "traditional": "對",
+    "candidates": [
+      {
+        "reading_ko": "대",
+        "meaning_ko": "마주볼 대, 대답할 대"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "대답할 대"
+    ]
+  },
+  {
+    "character": "専",
+    "traditional": "專",
+    "candidates": [
+      {
+        "reading_ko": "전",
+        "meaning_ko": "오로지 전, 전일할 전"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "오로지 전"
+    ]
+  },
+  {
+    "character": "将",
+    "traditional": "將",
+    "candidates": [
+      {
+        "reading_ko": "장",
+        "meaning_ko": "장차 장, 장수 장"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "장수 장"
+    ]
+  },
+  {
+    "character": "届",
+    "traditional": "屆",
+    "candidates": [
+      {
+        "reading_ko": "계",
+        "meaning_ko": "이를 계, 다다를 계"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "이를 계"
+    ]
+  },
+  {
+    "character": "属",
+    "traditional": "屬",
+    "candidates": [
+      {
+        "reading_ko": "속",
+        "meaning_ko": "무리 속, 좇을 속, 붙이 속, 거느릴 속, 붙일 속"
+      },
+      {
+        "reading_ko": "촉",
+        "meaning_ko": "이을 촉, 닿을 촉, 부탁할 촉, 모을 촉, 조심할 촉"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "무리 속"
+    ]
+  },
+  {
+    "character": "巣",
+    "traditional": "巢",
+    "candidates": [
+      {
+        "reading_ko": "소",
+        "meaning_ko": "새집 소, 집 지을 소, 새 보금자리 소, 적진 망보는 높을 수레 소, 도둑굴 소, 큰 피리 소, 채소이름 소"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "새집 소"
+    ]
+  },
+  {
+    "character": "帯",
+    "traditional": "帶",
+    "candidates": [
+      {
+        "reading_ko": "대",
+        "meaning_ko": "띠 대"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "띠 대"
+    ]
+  },
+  {
+    "character": "帰",
+    "traditional": "歸",
+    "candidates": [
+      {
+        "reading_ko": "귀",
+        "meaning_ko": "돌아올 귀"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "돌아올 귀"
+    ]
+  },
+  {
+    "character": "広",
+    "traditional": "廣",
+    "candidates": [
+      {
+        "reading_ko": "광",
+        "meaning_ko": "넓을 광"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "넓을 광"
+    ]
+  },
+  {
+    "character": "弾",
+    "traditional": "彈",
+    "candidates": [
+      {
+        "reading_ko": "탄",
+        "meaning_ko": "쏠 탄, 악기부릴 탄, 탄알 탄, 탄핵할 탄, 퉁길 탄"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "탄알 탄"
+    ]
+  },
+  {
+    "character": "当",
+    "traditional": "當",
+    "candidates": [
+      {
+        "reading_ko": "당",
+        "meaning_ko": "마땅할 당"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "마땅할 당"
+    ]
+  },
+  {
+    "character": "従",
+    "traditional": "從",
+    "candidates": [
+      {
+        "reading_ko": "종",
+        "meaning_ko": "좇을 종"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "좇을 종"
+    ]
+  },
+  {
+    "character": "徳",
+    "traditional": "德",
+    "candidates": [
+      {
+        "reading_ko": "덕",
+        "meaning_ko": "큰 덕"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "큰 덕"
+    ]
+  },
+  {
+    "character": "徴",
+    "traditional": "徵",
+    "candidates": [
+      {
+        "reading_ko": "징",
+        "meaning_ko": "부를 징"
+      },
+      {
+        "reading_ko": "치",
+        "meaning_ko": "치성 치"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "부를 징"
+    ]
+  },
+  {
+    "character": "応",
+    "traditional": "應",
+    "candidates": [
+      {
+        "reading_ko": "응",
+        "meaning_ko": "응당 응, 꼭 응, 사랑할 응, 대답할 응, 응할 응"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "응할 응"
+    ]
+  },
+  {
+    "character": "恋",
+    "traditional": "戀",
+    "candidates": [
+      {
+        "reading_ko": "련",
+        "meaning_ko": "사모할 련"
+      },
+      {
+        "reading_ko": "연",
+        "meaning_ko": "생각할 련, 사모할 련"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "사모할 련"
+    ]
+  },
+  {
+    "character": "恵",
+    "traditional": "惠",
+    "candidates": [
+      {
+        "reading_ko": "혜",
+        "meaning_ko": "은혜 혜, 사랑할 혜"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "은혜 혜"
+    ]
+  },
+  {
+    "character": "悩",
+    "traditional": "惱",
+    "candidates": [
+      {
+        "reading_ko": "뇌",
+        "meaning_ko": "괴로워할 뇌, 번뇌할 뇌"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "괴로워할 뇌"
+    ]
+  },
+  {
+    "character": "悪",
+    "traditional": "惡",
+    "candidates": [
+      {
+        "reading_ko": "악",
+        "meaning_ko": "나쁠 악, 악할 악"
+      },
+      {
+        "reading_ko": "오",
+        "meaning_ko": "미워할 오, 부끄러울 오, 악할 오"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "악할 악",
+      "미워할 오"
+    ]
+  },
+  {
+    "character": "慎",
+    "traditional": "愼",
+    "candidates": [
+      {
+        "reading_ko": "신",
+        "meaning_ko": "삼갈 신, 정성스러울 신, 고요할 신"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "삼갈 신"
+    ]
+  },
+  {
+    "character": "戦",
+    "traditional": "戰",
+    "candidates": [
+      {
+        "reading_ko": "전",
+        "meaning_ko": "싸움 전, 경쟁할 전"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "싸움 전"
+    ]
+  },
+  {
+    "character": "戸",
+    "traditional": "戶",
+    "candidates": [
+      {
+        "reading_ko": "호",
+        "meaning_ko": "지게 호"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "지게 호"
+    ]
+  },
+  {
+    "character": "戻",
+    "traditional": "戾",
+    "candidates": [
+      {
+        "reading_ko": "려",
+        "meaning_ko": "여그러질 려, 어그러질 려"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "어그러질 려"
+    ]
+  },
+  {
+    "character": "払",
+    "traditional": "拂",
+    "candidates": [
+      {
+        "reading_ko": "불",
+        "meaning_ko": "떨 불, 떨칠 불"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "떨칠 불"
+    ]
+  },
+  {
+    "character": "抜",
+    "traditional": "拔",
+    "candidates": [
+      {
+        "reading_ko": "발",
+        "meaning_ko": "뺄 발"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "뺄 발"
+    ]
+  },
+  {
+    "character": "択",
+    "traditional": "擇",
+    "candidates": [
+      {
+        "reading_ko": "택",
+        "meaning_ko": "가릴 택, 추릴 택, 차별할 택"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "가릴 택"
+    ]
+  },
+  {
+    "character": "拝",
+    "traditional": "拜",
+    "candidates": [
+      {
+        "reading_ko": "배",
+        "meaning_ko": "절 배"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "절 배"
+    ]
+  },
+  {
+    "character": "拡",
+    "traditional": "擴",
+    "candidates": [
+      {
+        "reading_ko": "확",
+        "meaning_ko": "넓힐 확"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "넓힐 확"
+    ]
+  },
+  {
+    "character": "掲",
+    "traditional": "揭",
+    "candidates": [
+      {
+        "reading_ko": "게",
+        "meaning_ko": "높이 들 게, 옷 걷고 물 건널 게, 등에 질 게"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "높이 들 게"
+    ]
+  },
+  {
+    "character": "掴",
+    "traditional": "摑",
+    "candidates": [
+      {
+        "reading_ko": "괵",
+        "meaning_ko": ""
+      }
+    ],
+    "status": "supplementary_selection",
+    "display": [
+      "칠 괵"
+    ],
+    "source": "supplementary_dictionary",
+    "source_url": "https://en.wiktionary.org/wiki/%E6%91%91",
+    "note_ko": "일본어에서는 잡다의 뜻으로도 쓰인다."
+  },
+  {
+    "character": "揺",
+    "traditional": "搖",
+    "candidates": [
+      {
+        "reading_ko": "요",
+        "meaning_ko": "흔들 요, 회오리 바람 요, 별이름 요"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "흔들 요"
+    ]
+  },
+  {
+    "character": "撃",
+    "traditional": "擊",
+    "candidates": [
+      {
+        "reading_ko": "격",
+        "meaning_ko": "撃과 同字, 칠 격"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "칠 격"
+    ]
+  },
+  {
+    "character": "教",
+    "traditional": "敎",
+    "candidates": [
+      {
+        "reading_ko": "교",
+        "meaning_ko": "가르침 교, 가르칠 교"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "가르칠 교"
+    ]
+  },
+  {
+    "character": "数",
+    "traditional": "數",
+    "candidates": [
+      {
+        "reading_ko": "삭",
+        "meaning_ko": "자주 삭"
+      },
+      {
+        "reading_ko": "수",
+        "meaning_ko": "헤아릴 수, 수죄할 수, 몇 수, 이치 수, 자주 수"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "셀 수"
+    ]
+  },
+  {
+    "character": "斎",
+    "traditional": "齋",
+    "candidates": [
+      {
+        "reading_ko": "재",
+        "meaning_ko": "재계할 재, 집 재"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "재계할 재"
+    ]
+  },
+  {
+    "character": "断",
+    "traditional": "斷",
+    "candidates": [
+      {
+        "reading_ko": "단",
+        "meaning_ko": "끊을 단"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "끊을 단"
+    ]
+  },
+  {
+    "character": "既",
+    "traditional": "旣",
+    "candidates": [
+      {
+        "reading_ko": "기",
+        "meaning_ko": "이미 기"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "이미 기"
+    ]
+  },
+  {
+    "character": "旧",
+    "traditional": "舊",
+    "candidates": [
+      {
+        "reading_ko": "구",
+        "meaning_ko": "옛 구"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "옛 구"
+    ]
+  },
+  {
+    "character": "昼",
+    "traditional": "晝",
+    "candidates": [
+      {
+        "reading_ko": "주",
+        "meaning_ko": "낮 주"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "낮 주"
+    ]
+  },
+  {
+    "character": "条",
+    "traditional": "條",
+    "candidates": [
+      {
+        "reading_ko": "조",
+        "meaning_ko": "가지 조, 조목 조"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "가지 조"
+    ]
+  },
+  {
+    "character": "来",
+    "traditional": "來",
+    "candidates": [
+      {
+        "reading_ko": "내",
+        "meaning_ko": "올 내"
+      },
+      {
+        "reading_ko": "래",
+        "meaning_ko": "올 래"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "올 래"
+    ]
+  },
+  {
+    "character": "栄",
+    "traditional": "榮",
+    "candidates": [
+      {
+        "reading_ko": "영",
+        "meaning_ko": "영화로울 영, 오동나무 영, 추녀 영, 꽃다울 영"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "영화로울 영"
+    ]
+  },
+  {
+    "character": "桜",
+    "traditional": "櫻",
+    "candidates": [
+      {
+        "reading_ko": "앵",
+        "meaning_ko": "앵두나무 앵"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "앵두나무 앵"
+    ]
+  },
+  {
+    "character": "検",
+    "traditional": "檢",
+    "candidates": [
+      {
+        "reading_ko": "검",
+        "meaning_ko": "교정할 검, 금제할 검, 법 검, 봉할 검, 책메뚜기 검, 수결둘 검, 검사할 검"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "검사할 검"
+    ]
+  },
+  {
+    "character": "楽",
+    "traditional": "樂",
+    "candidates": [
+      {
+        "reading_ko": "낙",
+        "meaning_ko": "즐길 낙"
+      },
+      {
+        "reading_ko": "락",
+        "meaning_ko": "즐거울 락, 즐길 락"
+      },
+      {
+        "reading_ko": "악",
+        "meaning_ko": "풍류 악, 즐길 악"
+      },
+      {
+        "reading_ko": "요",
+        "meaning_ko": "좋아할 요, 즐길 요"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "즐길 락",
+      "풍류 악"
+    ]
+  },
+  {
+    "character": "様",
+    "traditional": "樣",
+    "candidates": [
+      {
+        "reading_ko": "상",
+        "meaning_ko": ""
+      },
+      {
+        "reading_ko": "양",
+        "meaning_ko": "모양 양, 모범 양, 본보기 양"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "모양 양"
+    ]
+  },
+  {
+    "character": "権",
+    "traditional": "權",
+    "candidates": [
+      {
+        "reading_ko": "권",
+        "meaning_ko": "권세 권"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "권세 권"
+    ]
+  },
+  {
+    "character": "横",
+    "traditional": "橫",
+    "candidates": [
+      {
+        "reading_ko": "횡",
+        "meaning_ko": "가로 횡"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "가로 횡"
+    ]
+  },
+  {
+    "character": "歓",
+    "traditional": "歡",
+    "candidates": [
+      {
+        "reading_ko": "환",
+        "meaning_ko": "기뻐할 환"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "기뻐할 환"
+    ]
+  },
+  {
+    "character": "歩",
+    "traditional": "步",
+    "candidates": [
+      {
+        "reading_ko": "보",
+        "meaning_ko": "걸을 보, 걸음 보"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "걸을 보"
+    ]
+  },
+  {
+    "character": "歯",
+    "traditional": "齒",
+    "candidates": [
+      {
+        "reading_ko": "치",
+        "meaning_ko": "이 치, 나이 치, 같을 치"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "이 치"
+    ]
+  },
+  {
+    "character": "歳",
+    "traditional": "歲",
+    "candidates": [
+      {
+        "reading_ko": "세",
+        "meaning_ko": "해 세, 곡식 익을 세, 돐 세, 풍년 세"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "해 세"
+    ]
+  },
+  {
+    "character": "歴",
+    "traditional": "歷",
+    "candidates": [
+      {
+        "reading_ko": "력",
+        "meaning_ko": "지낼 력, 지날 력"
+      },
+      {
+        "reading_ko": "역",
+        "meaning_ko": "지낼 력, 겪을 력, 지날 역"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "지낼 력"
+    ]
+  },
+  {
+    "character": "残",
+    "traditional": "殘",
+    "candidates": [
+      {
+        "reading_ko": "잔",
+        "meaning_ko": "해칠 잔, 나머지 잔"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "남을 잔"
+    ]
+  },
+  {
+    "character": "毎",
+    "traditional": "每",
+    "candidates": [
+      {
+        "reading_ko": "매",
+        "meaning_ko": "매양 매"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "매양 매"
+    ]
+  },
+  {
+    "character": "気",
+    "traditional": "氣",
+    "candidates": [
+      {
+        "reading_ko": "기",
+        "meaning_ko": "기운 기"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "기운 기"
+    ]
+  },
+  {
+    "character": "沢",
+    "traditional": "澤",
+    "candidates": [
+      {
+        "reading_ko": "택",
+        "meaning_ko": "못 택, 진펄 택, 진액 택, 윤택할 택, 비와 이슬 택, 늪 택"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "못 택"
+    ]
+  },
+  {
+    "character": "浅",
+    "traditional": "淺",
+    "candidates": [
+      {
+        "reading_ko": "천",
+        "meaning_ko": "얕을 천"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "얕을 천"
+    ]
+  },
+  {
+    "character": "涙",
+    "traditional": "淚",
+    "candidates": [
+      {
+        "reading_ko": "누",
+        "meaning_ko": "눈물 누"
+      },
+      {
+        "reading_ko": "루",
+        "meaning_ko": "눈물 루"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "눈물 루"
+    ]
+  },
+  {
+    "character": "清",
+    "traditional": "淸",
+    "candidates": [
+      {
+        "reading_ko": "청",
+        "meaning_ko": "맑을 청"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "맑을 청"
+    ]
+  },
+  {
+    "character": "済",
+    "traditional": "濟",
+    "candidates": [
+      {
+        "reading_ko": "제",
+        "meaning_ko": "나루 제, 건널 제"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "건널 제"
+    ]
+  },
+  {
+    "character": "渋",
+    "traditional": "澁",
+    "candidates": [
+      {
+        "reading_ko": "삽",
+        "meaning_ko": "떫을 삽, 깔깔할 삽"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "떫을 삽"
+    ]
+  },
+  {
+    "character": "温",
+    "traditional": "溫",
+    "candidates": [
+      {
+        "reading_ko": "온",
+        "meaning_ko": "따뜻할 온, 부드러울 온"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "따뜻할 온"
+    ]
+  },
+  {
+    "character": "湾",
+    "traditional": "灣",
+    "candidates": [
+      {
+        "reading_ko": "만",
+        "meaning_ko": "물굽이 만"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "물굽이 만"
+    ]
+  },
+  {
+    "character": "満",
+    "traditional": "滿",
+    "candidates": [
+      {
+        "reading_ko": "만",
+        "meaning_ko": "찰 만"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "찰 만"
+    ]
+  },
+  {
+    "character": "滞",
+    "traditional": "滯",
+    "candidates": [
+      {
+        "reading_ko": "체",
+        "meaning_ko": "막힐 체, 쌓일 체"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "막힐 체"
+    ]
+  },
+  {
+    "character": "為",
+    "traditional": "爲",
+    "candidates": [
+      {
+        "reading_ko": "위",
+        "meaning_ko": "할 위, 다스릴 위, 하여금 위, 어미원숭이 위, 이룰 위"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "할 위"
+    ]
+  },
+  {
+    "character": "焼",
+    "traditional": "燒",
+    "candidates": [
+      {
+        "reading_ko": "소",
+        "meaning_ko": "불 붙을 소, 들불 소, 불 놓을 소, 불사를 소"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "불사를 소"
+    ]
+  },
+  {
+    "character": "状",
+    "traditional": "狀",
+    "candidates": [
+      {
+        "reading_ko": "상",
+        "meaning_ko": "형상 상"
+      },
+      {
+        "reading_ko": "장",
+        "meaning_ko": "모양 형상 장"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "형상 상"
+    ]
+  },
+  {
+    "character": "独",
+    "traditional": "獨",
+    "candidates": [
+      {
+        "reading_ko": "독",
+        "meaning_ko": "홀로 독"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "홀로 독"
+    ]
+  },
+  {
+    "character": "狭",
+    "traditional": "狹",
+    "candidates": [
+      {
+        "reading_ko": "협",
+        "meaning_ko": "좁을 협"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "좁을 협"
+    ]
+  },
+  {
+    "character": "献",
+    "traditional": "獻",
+    "candidates": [
+      {
+        "reading_ko": "헌",
+        "meaning_ko": "바칠 헌, 음식 헌, 어진이 헌, 드릴 헌"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "바칠 헌"
+    ]
+  },
+  {
+    "character": "瓶",
+    "traditional": "甁",
+    "candidates": [
+      {
+        "reading_ko": "병",
+        "meaning_ko": "병 병"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "병 병"
+    ]
+  },
+  {
+    "character": "画",
+    "traditional": "畫",
+    "candidates": [
+      {
+        "reading_ko": "화",
+        "meaning_ko": "그림 화"
+      },
+      {
+        "reading_ko": "획",
+        "meaning_ko": "그을 획"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "그림 화",
+      "그을 획"
+    ]
+  },
+  {
+    "character": "畳",
+    "traditional": "疊",
+    "candidates": [
+      {
+        "reading_ko": "첩",
+        "meaning_ko": "거듭 첩, 포갤 첩"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "거듭 첩"
+    ]
+  },
+  {
+    "character": "痩",
+    "traditional": "瘦",
+    "candidates": [
+      {
+        "reading_ko": "수",
+        "meaning_ko": "파리할 수, 가늘 수"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "파리할 수"
+    ]
+  },
+  {
+    "character": "発",
+    "traditional": "發",
+    "candidates": [
+      {
+        "reading_ko": "발",
+        "meaning_ko": "쏠 발, 일어날 발"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "일어날 발"
+    ]
+  },
+  {
+    "character": "盗",
+    "traditional": "盜",
+    "candidates": [
+      {
+        "reading_ko": "도",
+        "meaning_ko": "도둑 도"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "도둑 도"
+    ]
+  },
+  {
+    "character": "真",
+    "traditional": "眞",
+    "candidates": [
+      {
+        "reading_ko": "진",
+        "meaning_ko": "참 진"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "참 진"
+    ]
+  },
+  {
+    "character": "研",
+    "traditional": "硏",
+    "candidates": [
+      {
+        "reading_ko": "연",
+        "meaning_ko": "연마할 연, 갈 연"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "갈 연"
+    ]
+  },
+  {
+    "character": "礼",
+    "traditional": "禮",
+    "candidates": [
+      {
+        "reading_ko": "례",
+        "meaning_ko": "예도 례"
+      },
+      {
+        "reading_ko": "예",
+        "meaning_ko": "예도 례, 인사 례"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "예도 례"
+    ]
+  },
+  {
+    "character": "税",
+    "traditional": "稅",
+    "candidates": [
+      {
+        "reading_ko": "세",
+        "meaning_ko": "구실 세, 거둘 세, 놓을 세, 쉴 세, 세금 세"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "세금 세"
+    ]
+  },
+  {
+    "character": "稲",
+    "traditional": "稻",
+    "candidates": [
+      {
+        "reading_ko": "도",
+        "meaning_ko": "벼 도"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "벼 도"
+    ]
+  },
+  {
+    "character": "穏",
+    "traditional": "穩",
+    "candidates": [
+      {
+        "reading_ko": "온",
+        "meaning_ko": "편안할 온, 곡식 걷어 모을 온"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "편안할 온"
+    ]
+  },
+  {
+    "character": "経",
+    "traditional": "經",
+    "candidates": [
+      {
+        "reading_ko": "경",
+        "meaning_ko": "날 경, 경서 경"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "지날 경"
+    ]
+  },
+  {
+    "character": "絵",
+    "traditional": "繪",
+    "candidates": [
+      {
+        "reading_ko": "회",
+        "meaning_ko": "그림 회"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "그림 회"
+    ]
+  },
+  {
+    "character": "続",
+    "traditional": "續",
+    "candidates": [
+      {
+        "reading_ko": "속",
+        "meaning_ko": "이을 속"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "이을 속"
+    ]
+  },
+  {
+    "character": "緑",
+    "traditional": "綠",
+    "candidates": [
+      {
+        "reading_ko": "녹",
+        "meaning_ko": "초록빛 녹"
+      },
+      {
+        "reading_ko": "록",
+        "meaning_ko": "초록빛 록"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "초록빛 록"
+    ]
+  },
+  {
+    "character": "緒",
+    "traditional": "緖",
+    "candidates": [
+      {
+        "reading_ko": "서",
+        "meaning_ko": "실마리 서"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "실마리 서"
+    ]
+  },
+  {
+    "character": "縁",
+    "traditional": "緣",
+    "candidates": [
+      {
+        "reading_ko": "연",
+        "meaning_ko": "인연 연, 서두를 연"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "인연 연"
+    ]
+  },
+  {
+    "character": "縄",
+    "traditional": "繩",
+    "candidates": [
+      {
+        "reading_ko": "승",
+        "meaning_ko": "노끈 승, 법 승, 다스릴 승, 이을 승"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "노끈 승"
+    ]
+  },
+  {
+    "character": "縦",
+    "traditional": "縱",
+    "candidates": [
+      {
+        "reading_ko": "종",
+        "meaning_ko": "늘어질 종, 세로 종"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "세로 종"
+    ]
+  },
+  {
+    "character": "繋",
+    "traditional": "繫",
+    "candidates": [
+      {
+        "reading_ko": "계",
+        "meaning_ko": "맬 계, 맺을 계"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "맬 계"
+    ]
+  },
+  {
+    "character": "脱",
+    "traditional": "脫",
+    "candidates": [
+      {
+        "reading_ko": "탈",
+        "meaning_ko": "벗어날 탈, 간략할 탈, 뼈 바를 탈, 그르칠 탈, 벗을 탈"
+      },
+      {
+        "reading_ko": "태",
+        "meaning_ko": ""
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "벗을 탈"
+    ]
+  },
+  {
+    "character": "臓",
+    "traditional": "臟",
+    "candidates": [
+      {
+        "reading_ko": "장",
+        "meaning_ko": "오장 장"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "오장 장"
+    ]
+  },
+  {
+    "character": "舎",
+    "traditional": "舍",
+    "candidates": [
+      {
+        "reading_ko": "사",
+        "meaning_ko": "집 사"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "집 사"
+    ]
+  },
+  {
+    "character": "蔵",
+    "traditional": "藏",
+    "candidates": [
+      {
+        "reading_ko": "장",
+        "meaning_ko": "감출 장"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "감출 장"
+    ]
+  },
+  {
+    "character": "薬",
+    "traditional": "藥",
+    "candidates": [
+      {
+        "reading_ko": "약",
+        "meaning_ko": "약 약, 약할 약"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "약 약"
+    ]
+  },
+  {
+    "character": "覚",
+    "traditional": "覺",
+    "candidates": [
+      {
+        "reading_ko": "각",
+        "meaning_ko": "깨달을 각"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "깨달을 각"
+    ]
+  },
+  {
+    "character": "覧",
+    "traditional": "覽",
+    "candidates": [
+      {
+        "reading_ko": "람",
+        "meaning_ko": "볼 람"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "볼 람"
+    ]
+  },
+  {
+    "character": "観",
+    "traditional": "觀",
+    "candidates": [
+      {
+        "reading_ko": "관",
+        "meaning_ko": "볼 관"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "볼 관"
+    ]
+  },
+  {
+    "character": "触",
+    "traditional": "觸",
+    "candidates": [
+      {
+        "reading_ko": "촉",
+        "meaning_ko": "받을 촉, 느낄 촉, 지날 촉, 범할 촉, 찌를 촉"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "느낄 촉"
+    ]
+  },
+  {
+    "character": "訳",
+    "traditional": "譯",
+    "candidates": [
+      {
+        "reading_ko": "역",
+        "meaning_ko": "통변할 역, 번역할 역"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "번역할 역"
+    ]
+  },
+  {
+    "character": "説",
+    "traditional": "說",
+    "candidates": [
+      {
+        "reading_ko": "설",
+        "meaning_ko": "말씀 설"
+      },
+      {
+        "reading_ko": "세",
+        "meaning_ko": "달랠 세, 쉴 세, 말씀 세"
+      },
+      {
+        "reading_ko": "열",
+        "meaning_ko": "기꺼울 열, 말씀 열"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "말씀 설"
+    ]
+  },
+  {
+    "character": "読",
+    "traditional": "讀",
+    "candidates": [
+      {
+        "reading_ko": "독",
+        "meaning_ko": "읽을 독"
+      },
+      {
+        "reading_ko": "두",
+        "meaning_ko": "구절 두, 읽을 두"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "읽을 독"
+    ]
+  },
+  {
+    "character": "譲",
+    "traditional": "讓",
+    "candidates": [
+      {
+        "reading_ko": "양",
+        "meaning_ko": "사양할 양"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "사양할 양"
+    ]
+  },
+  {
+    "character": "賛",
+    "traditional": "贊",
+    "candidates": [
+      {
+        "reading_ko": "찬",
+        "meaning_ko": "도울 찬"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "도울 찬"
+    ]
+  },
+  {
+    "character": "転",
+    "traditional": "轉",
+    "candidates": [
+      {
+        "reading_ko": "전",
+        "meaning_ko": "구를 전, 변할 전, 굴릴 전"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "구를 전"
+    ]
+  },
+  {
+    "character": "軽",
+    "traditional": "輕",
+    "candidates": [
+      {
+        "reading_ko": "경",
+        "meaning_ko": "가벼울 경"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "가벼울 경"
+    ]
+  },
+  {
+    "character": "辞",
+    "traditional": "辭",
+    "candidates": [
+      {
+        "reading_ko": "사",
+        "meaning_ko": "말 사, 말씀 사"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "말씀 사"
+    ]
+  },
+  {
+    "character": "辺",
+    "traditional": "邊",
+    "candidates": [
+      {
+        "reading_ko": "변",
+        "meaning_ko": "가 변"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "가 변"
+    ]
+  },
+  {
+    "character": "込",
+    "traditional": null,
+    "candidates": [],
+    "status": "supplementary_selection",
+    "display": [
+      "담을 입"
+    ],
+    "source": "japanese_learning_reference",
+    "source_url": "https://hanjadict.com/hanja/%E8%BE%BC",
+    "note_ko": "일본에서 만든 글자로, 일본어 학습용 훈음이다."
+  },
+  {
+    "character": "遅",
+    "traditional": "遲",
+    "candidates": [
+      {
+        "reading_ko": "지",
+        "meaning_ko": "늦을 지, 더딜 지"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "늦을 지"
+    ]
+  },
+  {
+    "character": "郷",
+    "traditional": "鄕",
+    "candidates": [
+      {
+        "reading_ko": "향",
+        "meaning_ko": "시골 향, 고향 향"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "시골 향"
+    ]
+  },
+  {
+    "character": "酔",
+    "traditional": "醉",
+    "candidates": [
+      {
+        "reading_ko": "취",
+        "meaning_ko": "술취할 취, 궤란할 취"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "술취할 취"
+    ]
+  },
+  {
+    "character": "醤",
+    "traditional": "醬",
+    "candidates": [
+      {
+        "reading_ko": "장",
+        "meaning_ko": "장 장, 간장 장"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "장 장"
+    ]
+  },
+  {
+    "character": "釈",
+    "traditional": "釋",
+    "candidates": [
+      {
+        "reading_ko": "석",
+        "meaning_ko": "풀 석"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "풀 석"
+    ]
+  },
+  {
+    "character": "鉄",
+    "traditional": "鐵",
+    "candidates": [
+      {
+        "reading_ko": "철",
+        "meaning_ko": "쇠 철"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "쇠 철"
+    ]
+  },
+  {
+    "character": "銭",
+    "traditional": "錢",
+    "candidates": [
+      {
+        "reading_ko": "전",
+        "meaning_ko": "돈 전, 가래 전"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "돈 전"
+    ]
+  },
+  {
+    "character": "鋭",
+    "traditional": "銳",
+    "candidates": [
+      {
+        "reading_ko": "예",
+        "meaning_ko": "날카로울 예, 까끄라기 예"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "날카로울 예"
+    ]
+  },
+  {
+    "character": "録",
+    "traditional": "錄",
+    "candidates": [
+      {
+        "reading_ko": "녹",
+        "meaning_ko": "기록할 녹"
+      },
+      {
+        "reading_ko": "록",
+        "meaning_ko": "기록할 록"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "기록할 록"
+    ]
+  },
+  {
+    "character": "関",
+    "traditional": "關",
+    "candidates": [
+      {
+        "reading_ko": "관",
+        "meaning_ko": "빗장 관"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "빗장 관"
+    ]
+  },
+  {
+    "character": "陥",
+    "traditional": "陷",
+    "candidates": [
+      {
+        "reading_ko": "함",
+        "meaning_ko": "빠질 함"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "빠질 함"
+    ]
+  },
+  {
+    "character": "険",
+    "traditional": "險",
+    "candidates": [
+      {
+        "reading_ko": "험",
+        "meaning_ko": "험할 험, 험난할 험"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "험할 험"
+    ]
+  },
+  {
+    "character": "隠",
+    "traditional": "隱",
+    "candidates": [
+      {
+        "reading_ko": "은",
+        "meaning_ko": "숨을 은, 아낄 은, 속걱정할 은, 불쌍히 여길 은, 점칠 은, 의지할 은, 쌓을 은"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "숨을 은"
+    ]
+  },
+  {
+    "character": "雑",
+    "traditional": "雜",
+    "candidates": [
+      {
+        "reading_ko": "잡",
+        "meaning_ko": "섞일 잡, 잡될 잡"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "섞일 잡"
+    ]
+  },
+  {
+    "character": "青",
+    "traditional": "靑",
+    "candidates": [
+      {
+        "reading_ko": "청",
+        "meaning_ko": "푸를 청"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "푸를 청"
+    ]
+  },
+  {
+    "character": "静",
+    "traditional": "靜",
+    "candidates": [
+      {
+        "reading_ko": "정",
+        "meaning_ko": "고요할 정, 조용할 정, 쉴 정, 편안할 정"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "고요할 정"
+    ]
+  },
+  {
+    "character": "頬",
+    "traditional": "頰",
+    "candidates": [
+      {
+        "reading_ko": "협",
+        "meaning_ko": "뺨 협, 천천히 말할 협"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "뺨 협"
+    ]
+  },
+  {
+    "character": "頼",
+    "traditional": "賴",
+    "candidates": [
+      {
+        "reading_ko": "뢰",
+        "meaning_ko": "힘 입을 뢰"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "힘 입을 뢰"
+    ]
+  },
+  {
+    "character": "飲",
+    "traditional": "飮",
+    "candidates": [
+      {
+        "reading_ko": "음",
+        "meaning_ko": "마실 음"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "마실 음"
+    ]
+  },
+  {
+    "character": "駅",
+    "traditional": "驛",
+    "candidates": [
+      {
+        "reading_ko": "역",
+        "meaning_ko": "잇닿을 역, 쌀 뾰족뾰족할 역, 역말집 역"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "역 역"
+    ],
+    "normalized_gloss": true
+  },
+  {
+    "character": "騒",
+    "traditional": "騷",
+    "candidates": [
+      {
+        "reading_ko": "소",
+        "meaning_ko": "근심스러울 소, 흔들릴 소, 급할 소, 처량할 소, 소동할 소"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "떠들 소"
+    ]
+  },
+  {
+    "character": "験",
+    "traditional": "驗",
+    "candidates": [
+      {
+        "reading_ko": "험",
+        "meaning_ko": "시험할 험, 중험할 험, 보람 험"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "시험할 험"
+    ]
+  },
+  {
+    "character": "髪",
+    "traditional": "髮",
+    "candidates": [
+      {
+        "reading_ko": "발",
+        "meaning_ko": "터럭 발"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "터럭 발"
+    ]
+  },
+  {
+    "character": "鹸",
+    "traditional": "鹼",
+    "candidates": [
+      {
+        "reading_ko": "감",
+        "meaning_ko": ""
+      }
+    ],
+    "status": "supplementary_selection",
+    "display": [
+      "소금기 감"
+    ],
+    "source": "supplementary_dictionary",
+    "source_url": "https://ko.wiktionary.org/wiki/%E9%B9%B8",
+    "note_ko": "일본어에서 石鹸은 비누를 뜻한다."
+  },
+  {
+    "character": "麦",
+    "traditional": "麥",
+    "candidates": [
+      {
+        "reading_ko": "맥",
+        "meaning_ko": "보리 맥"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "보리 맥"
+    ]
+  },
+  {
+    "character": "黄",
+    "traditional": "黃",
+    "candidates": [
+      {
+        "reading_ko": "황",
+        "meaning_ko": "누를 황"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "누를 황"
+    ]
+  },
+  {
+    "character": "黒",
+    "traditional": "黑",
+    "candidates": [
+      {
+        "reading_ko": "흑",
+        "meaning_ko": "검을 흑"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "검을 흑"
+    ]
+  },
+  {
+    "character": "黙",
+    "traditional": "默",
+    "candidates": [
+      {
+        "reading_ko": "묵",
+        "meaning_ko": "묵묵할 묵, 고요할 묵, 잠잠할 묵"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "잠잠할 묵"
+    ]
+  },
+  {
+    "character": "齢",
+    "traditional": "齡",
+    "candidates": [
+      {
+        "reading_ko": "령",
+        "meaning_ko": "나이 령"
+      }
+    ],
+    "status": "editorial_selection",
+    "display": [
+      "나이 령"
+    ]
+  }
+]

@@ -1,0 +1,3794 @@
+[
+  {
+    "rank": 1,
+    "word": "彼",
+    "reading": "かれ",
+    "meaning_en": "he; him"
+  },
+  {
+    "rank": 2,
+    "word": "君",
+    "reading": "きみ",
+    "meaning_en": "you; buddy; pal"
+  },
+  {
+    "rank": 3,
+    "word": "君",
+    "reading": "くん",
+    "meaning_en": "Mr; master; boy"
+  },
+  {
+    "rank": 4,
+    "word": "くれる",
+    "reading": "くれる",
+    "meaning_en": "to give; to let (one) have"
+  },
+  {
+    "rank": 5,
+    "word": "なさる",
+    "reading": "なさる",
+    "meaning_en": "to do"
+  },
+  {
+    "rank": 6,
+    "word": "そんな",
+    "reading": "そんな",
+    "meaning_en": "such; that sort of; that kind of; like that"
+  },
+  {
+    "rank": 7,
+    "word": "気",
+    "reading": "き",
+    "meaning_en": "spirit; mind; heart"
+  },
+  {
+    "rank": 8,
+    "word": "必要",
+    "reading": "ひつよう",
+    "meaning_en": "necessary; needed; essential; indispensable"
+  },
+  {
+    "rank": 9,
+    "word": "そう",
+    "reading": "そう",
+    "meaning_en": "appearing that; seeming that; looking like; having the appearance of"
+  },
+  {
+    "rank": 10,
+    "word": "止める",
+    "reading": "とめる",
+    "meaning_en": "to stop; to turn off"
+  },
+  {
+    "rank": 11,
+    "word": "止める",
+    "reading": "やめる",
+    "meaning_en": "to stop (an activity); to cease; to discontinue; to end; to quit"
+  },
+  {
+    "rank": 12,
+    "word": "月",
+    "reading": "つき",
+    "meaning_en": "Moon"
+  },
+  {
+    "rank": 13,
+    "word": "いただく",
+    "reading": "いただく",
+    "meaning_en": "to get someone to do something; to receive; to get; to accept; to take; to buy"
+  },
+  {
+    "rank": 14,
+    "word": "計画",
+    "reading": "けいかく",
+    "meaning_en": "plan; project; schedule; scheme; program; programme"
+  },
+  {
+    "rank": 15,
+    "word": "付く",
+    "reading": "つく",
+    "meaning_en": "to be attached; to be connected with; to adhere; to stick; to cling"
+  },
+  {
+    "rank": 16,
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "meaning_en": "(United States of) America; United States; US; USA"
+  },
+  {
+    "rank": 17,
+    "word": "うまい",
+    "reading": "うまい",
+    "meaning_en": "skillful; skilful; skilled; good; expert; clever (expression, trick, etc.); apt; appropriate; delicious; tasty; good; nice"
+  },
+  {
+    "rank": 18,
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "meaning_en": "almost; nearly; mostly; practically; virtually; basically; just about; all but"
+  },
+  {
+    "rank": 19,
+    "word": "事故",
+    "reading": "じこ",
+    "meaning_en": "accident; incident; trouble"
+  },
+  {
+    "rank": 20,
+    "word": "世界",
+    "reading": "せかい",
+    "meaning_en": "the world; society; the universe"
+  },
+  {
+    "rank": 21,
+    "word": "子",
+    "reading": "こ",
+    "meaning_en": "child; kid; teenager; youngster; young (non-adult) person"
+  },
+  {
+    "rank": 22,
+    "word": "だから",
+    "reading": "だから",
+    "meaning_en": "so; therefore; accordingly; consequently; on those grounds; that is why; for that reason"
+  },
+  {
+    "rank": 23,
+    "word": "もし",
+    "reading": "もし",
+    "meaning_en": "if; in case; supposing"
+  },
+  {
+    "rank": 24,
+    "word": "すると",
+    "reading": "すると",
+    "meaning_en": "(and) then; and; thereupon; whereupon"
+  },
+  {
+    "rank": 25,
+    "word": "生活",
+    "reading": "せいかつ",
+    "meaning_en": "life; living"
+  },
+  {
+    "rank": 26,
+    "word": "心",
+    "reading": "こころ",
+    "meaning_en": "mind; heart; spirit"
+  },
+  {
+    "rank": 27,
+    "word": "立てる",
+    "reading": "たてる",
+    "meaning_en": "to stand (something) up; to put upright; to set up; to erect; to raise; to turn up; to plant"
+  },
+  {
+    "rank": 28,
+    "word": "建てる",
+    "reading": "たてる",
+    "meaning_en": "to build; to construct"
+  },
+  {
+    "rank": 29,
+    "word": "すごい",
+    "reading": "すごい",
+    "meaning_en": "amazing (e.g. of strength); great (e.g. of skills); wonderful; terrific; terrible; dreadful"
+  },
+  {
+    "rank": 30,
+    "word": "女性",
+    "reading": "じょせい",
+    "meaning_en": "woman; female"
+  },
+  {
+    "rank": 31,
+    "word": "続ける",
+    "reading": "つづける",
+    "meaning_en": "to continue; to keep up; to keep on"
+  },
+  {
+    "rank": 32,
+    "word": "ひどい",
+    "reading": "ひどい",
+    "meaning_en": "cruel; heartless; hard; harsh; severe; very bad; terrible; awful"
+  },
+  {
+    "rank": 33,
+    "word": "最近",
+    "reading": "さいきん",
+    "meaning_en": "recently; lately; these days; nowadays; right now"
+  },
+  {
+    "rank": 34,
+    "word": "意見",
+    "reading": "いけん",
+    "meaning_en": "opinion; view; comment"
+  },
+  {
+    "rank": 35,
+    "word": "そんなに",
+    "reading": "そんなに",
+    "meaning_en": "so much; so; like that"
+  },
+  {
+    "rank": 36,
+    "word": "力",
+    "reading": "ちから",
+    "meaning_en": "force; strength; might; vigour; vigor; energy"
+  },
+  {
+    "rank": 37,
+    "word": "泣く",
+    "reading": "なく",
+    "meaning_en": "to cry; to shed tears; to weep; to sob"
+  },
+  {
+    "rank": 38,
+    "word": "警察",
+    "reading": "けいさつ",
+    "meaning_en": "police"
+  },
+  {
+    "rank": 39,
+    "word": "テニス",
+    "reading": "テニス",
+    "meaning_en": "tennis"
+  },
+  {
+    "rank": 40,
+    "word": "驚く",
+    "reading": "おどろく",
+    "meaning_en": "to be surprised; to be taken aback; to be amazed; to be astonished; to be shocked"
+  },
+  {
+    "rank": 41,
+    "word": "非常に",
+    "reading": "ひじょうに",
+    "meaning_en": "very; extremely; exceedingly"
+  },
+  {
+    "rank": 42,
+    "word": "試合",
+    "reading": "しあい",
+    "meaning_en": "match; game; bout; contest"
+  },
+  {
+    "rank": 43,
+    "word": "行う",
+    "reading": "おこなう",
+    "meaning_en": "to perform; to do; to conduct oneself; to carry out"
+  },
+  {
+    "rank": 44,
+    "word": "彼女",
+    "reading": "かのじょ",
+    "meaning_en": "she; her"
+  },
+  {
+    "rank": 45,
+    "word": "思う",
+    "reading": "おもう",
+    "meaning_en": "to think; to consider; to believe; to reckon"
+  },
+  {
+    "rank": 46,
+    "word": "彼ら",
+    "reading": "かれら",
+    "meaning_en": "they; them"
+  },
+  {
+    "rank": 47,
+    "word": "試験",
+    "reading": "しけん",
+    "meaning_en": "examination; exam; test"
+  },
+  {
+    "rank": 48,
+    "word": "運転",
+    "reading": "うんてん",
+    "meaning_en": "driving (a vehicle); operation (of a machine); running; working"
+  },
+  {
+    "rank": 49,
+    "word": "説明",
+    "reading": "せつめい",
+    "meaning_en": "explanation; exposition; description; account; caption; legend"
+  },
+  {
+    "rank": 50,
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning_en": "dream"
+  },
+  {
+    "rank": 51,
+    "word": "関係",
+    "reading": "かんけい",
+    "meaning_en": "relation; relationship; connection"
+  },
+  {
+    "rank": 52,
+    "word": "場所",
+    "reading": "ばしょ",
+    "meaning_en": "place; location; spot; position; area"
+  },
+  {
+    "rank": 53,
+    "word": "予定",
+    "reading": "よてい",
+    "meaning_en": "plans; arrangement; schedule; program; programme; expectation; estimate"
+  },
+  {
+    "rank": 54,
+    "word": "最も",
+    "reading": "もっとも",
+    "meaning_en": "most; extremely"
+  },
+  {
+    "rank": 55,
+    "word": "自由",
+    "reading": "じゆう",
+    "meaning_en": "freedom; liberty"
+  },
+  {
+    "rank": 56,
+    "word": "時代",
+    "reading": "じだい",
+    "meaning_en": "period; epoch; era; age; the times; those days"
+  },
+  {
+    "rank": 57,
+    "word": "理由",
+    "reading": "りゆう",
+    "meaning_en": "reason; grounds; pretext; excuse; motive"
+  },
+  {
+    "rank": 58,
+    "word": "妻",
+    "reading": "つま",
+    "meaning_en": "wife"
+  },
+  {
+    "rank": 59,
+    "word": "最初",
+    "reading": "さいしょ",
+    "meaning_en": "beginning; outset; first; onset"
+  },
+  {
+    "rank": 60,
+    "word": "反対",
+    "reading": "はんたい",
+    "meaning_en": "opposition; resistance; antagonism; hostility; objection; dissent"
+  },
+  {
+    "rank": 61,
+    "word": "気持ち",
+    "reading": "きもち",
+    "meaning_en": "feeling; sensation; mood; state of mind"
+  },
+  {
+    "rank": 62,
+    "word": "会議",
+    "reading": "かいぎ",
+    "meaning_en": "meeting; conference; session; assembly; council; convention; congress"
+  },
+  {
+    "rank": 63,
+    "word": "日",
+    "reading": "ひ",
+    "meaning_en": "day; days"
+  },
+  {
+    "rank": 64,
+    "word": "息子",
+    "reading": "むすこ",
+    "meaning_en": "son"
+  },
+  {
+    "rank": 65,
+    "word": "変わる",
+    "reading": "かわる",
+    "meaning_en": "to change; to be transformed; to be altered; to vary"
+  },
+  {
+    "rank": 66,
+    "word": "必ず",
+    "reading": "かならず",
+    "meaning_en": "always; without exception; necessarily; certainly; without fail; positively; invariably"
+  },
+  {
+    "rank": 67,
+    "word": "決して",
+    "reading": "けっして",
+    "meaning_en": "(not) ever; (not) by any means; (not) in the least; (not) in any way; (not) at all"
+  },
+  {
+    "rank": 68,
+    "word": "最後",
+    "reading": "さいご",
+    "meaning_en": "last; final; latest; most recent; end; conclusion"
+  },
+  {
+    "rank": 69,
+    "word": "戦争",
+    "reading": "せんそう",
+    "meaning_en": "war"
+  },
+  {
+    "rank": 70,
+    "word": "政治",
+    "reading": "せいじ",
+    "meaning_en": "politics; government"
+  },
+  {
+    "rank": 71,
+    "word": "客",
+    "reading": "きゃく",
+    "meaning_en": "customer; client; shopper; spectator; audience; tourist; sightseer; passenger; guest; visitor"
+  },
+  {
+    "rank": 72,
+    "word": "研究",
+    "reading": "けんきゅう",
+    "meaning_en": "research; study; investigation"
+  },
+  {
+    "rank": 73,
+    "word": "運動",
+    "reading": "うんどう",
+    "meaning_en": "exercise; physical training; workout; sports; athletics"
+  },
+  {
+    "rank": 74,
+    "word": "注意",
+    "reading": "ちゅうい",
+    "meaning_en": "care; caution; precaution; looking out (for); watching out (for); attention; notice; heed"
+  },
+  {
+    "rank": 75,
+    "word": "失敗",
+    "reading": "しっぱい",
+    "meaning_en": "failure; mistake; blunder"
+  },
+  {
+    "rank": 76,
+    "word": "心配",
+    "reading": "しんぱい",
+    "meaning_en": "worry; concern; anxiety; uneasiness; fear"
+  },
+  {
+    "rank": 77,
+    "word": "生きる",
+    "reading": "いきる",
+    "meaning_en": "to live; to exist"
+  },
+  {
+    "rank": 78,
+    "word": "十分",
+    "reading": "じゅうぶん",
+    "meaning_en": "enough; sufficient; plenty; adequate; satisfactory"
+  },
+  {
+    "rank": 79,
+    "word": "嬉しい",
+    "reading": "うれしい",
+    "meaning_en": "happy; glad; pleased; delighted; overjoyed"
+  },
+  {
+    "rank": 80,
+    "word": "開く",
+    "reading": "ひらく",
+    "meaning_en": "to open; to undo; to unseal; to unpack"
+  },
+  {
+    "rank": 81,
+    "word": "娘",
+    "reading": "むすめ",
+    "meaning_en": "daughter"
+  },
+  {
+    "rank": 82,
+    "word": "音",
+    "reading": "おと",
+    "meaning_en": "sound; noise"
+  },
+  {
+    "rank": 83,
+    "word": "危険",
+    "reading": "きけん",
+    "meaning_en": "danger; peril; hazard"
+  },
+  {
+    "rank": 84,
+    "word": "簡単",
+    "reading": "かんたん",
+    "meaning_en": "simple; easy; uncomplicated"
+  },
+  {
+    "rank": 85,
+    "word": "選ぶ",
+    "reading": "えらぶ",
+    "meaning_en": "to choose; to select; to pick (out)"
+  },
+  {
+    "rank": 86,
+    "word": "昔",
+    "reading": "むかし",
+    "meaning_en": "the old days; the past; former times; a long time ago"
+  },
+  {
+    "rank": 87,
+    "word": "ちゃん",
+    "reading": "ちゃん",
+    "meaning_en": "suffix for familiar person"
+  },
+  {
+    "rank": 88,
+    "word": "社会",
+    "reading": "しゃかい",
+    "meaning_en": "society; public; community; the world"
+  },
+  {
+    "rank": 89,
+    "word": "経済",
+    "reading": "けいざい",
+    "meaning_en": "economy; economics"
+  },
+  {
+    "rank": 90,
+    "word": "男性",
+    "reading": "だんせい",
+    "meaning_en": "man; male"
+  },
+  {
+    "rank": 91,
+    "word": "夫",
+    "reading": "おっと",
+    "meaning_en": "husband"
+  },
+  {
+    "rank": 92,
+    "word": "空港",
+    "reading": "くうこう",
+    "meaning_en": "airport"
+  },
+  {
+    "rank": 93,
+    "word": "皆",
+    "reading": "みな",
+    "meaning_en": "everyone; everybody; all"
+  },
+  {
+    "rank": 94,
+    "word": "明日",
+    "reading": "あす",
+    "meaning_en": "tomorrow"
+  },
+  {
+    "rank": 95,
+    "word": "間",
+    "reading": "あいだ",
+    "meaning_en": "space (between); gap; interval; distance; stretch"
+  },
+  {
+    "rank": 96,
+    "word": "出発",
+    "reading": "しゅっぱつ",
+    "meaning_en": "departure; leaving; setting off"
+  },
+  {
+    "rank": 97,
+    "word": "約束",
+    "reading": "やくそく",
+    "meaning_en": "promise; agreement; arrangement; one's word; contract; pact"
+  },
+  {
+    "rank": 98,
+    "word": "教育",
+    "reading": "きょういく",
+    "meaning_en": "education; schooling; training; instruction; teaching; upbringing"
+  },
+  {
+    "rank": 99,
+    "word": "高校",
+    "reading": "こうこう",
+    "meaning_en": "senior high school; high school"
+  },
+  {
+    "rank": 100,
+    "word": "将来",
+    "reading": "しょうらい",
+    "meaning_en": "future; (future) prospects"
+  },
+  {
+    "rank": 101,
+    "word": "歴史",
+    "reading": "れきし",
+    "meaning_en": "history"
+  },
+  {
+    "rank": 102,
+    "word": "送る",
+    "reading": "おくる",
+    "meaning_en": "to send; to dispatch; to forward; to transmit; to ship; to remit; to see (someone) off; to escort; to accompany; to take"
+  },
+  {
+    "rank": 103,
+    "word": "小説",
+    "reading": "しょうせつ",
+    "meaning_en": "novel; story; (work of) fiction"
+  },
+  {
+    "rank": 104,
+    "word": "食事",
+    "reading": "しょくじ",
+    "meaning_en": "meal (e.g. lunch, dinner)"
+  },
+  {
+    "rank": 105,
+    "word": "気分",
+    "reading": "きぶん",
+    "meaning_en": "feeling; mood"
+  },
+  {
+    "rank": 106,
+    "word": "連絡",
+    "reading": "れんらく",
+    "meaning_en": "contacting; (making) contact; getting in touch; communication; correspondence; call; message"
+  },
+  {
+    "rank": 107,
+    "word": "準備",
+    "reading": "じゅんび",
+    "meaning_en": "preparation; arrangements; getting ready; provision; setup; reserving"
+  },
+  {
+    "rank": 108,
+    "word": "今度",
+    "reading": "こんど",
+    "meaning_en": "this time; now"
+  },
+  {
+    "rank": 109,
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning_en": "traffic; transportation"
+  },
+  {
+    "rank": 110,
+    "word": "原因",
+    "reading": "げんいん",
+    "meaning_en": "cause; origin; source"
+  },
+  {
+    "rank": 111,
+    "word": "形",
+    "reading": "かたち",
+    "meaning_en": "(physical) form; shape; figure"
+  },
+  {
+    "rank": 112,
+    "word": "僕",
+    "reading": "ぼく",
+    "meaning_en": "I; me"
+  },
+  {
+    "rank": 113,
+    "word": "工場",
+    "reading": "こうじょう",
+    "meaning_en": "factory; plant; mill; workshop"
+  },
+  {
+    "rank": 114,
+    "word": "安全",
+    "reading": "あんぜん",
+    "meaning_en": "safety; security"
+  },
+  {
+    "rank": 115,
+    "word": "人口",
+    "reading": "じんこう",
+    "meaning_en": "population"
+  },
+  {
+    "rank": 116,
+    "word": "こと",
+    "reading": "こと",
+    "meaning_en": "thing; matter"
+  },
+  {
+    "rank": 117,
+    "word": "うち",
+    "reading": "うち",
+    "meaning_en": "inside; within"
+  },
+  {
+    "rank": 118,
+    "word": "美しい",
+    "reading": "うつくしい",
+    "meaning_en": "beautiful; pretty; lovely; sweet; pure (heart, friendship, etc.)"
+  },
+  {
+    "rank": 119,
+    "word": "船",
+    "reading": "ふね",
+    "meaning_en": "ship; boat; watercraft; vessel; seaplane"
+  },
+  {
+    "rank": 120,
+    "word": "興味",
+    "reading": "きょうみ",
+    "meaning_en": "interest (in something); curiosity (about something); zest (for)"
+  },
+  {
+    "rank": 121,
+    "word": "普通",
+    "reading": "ふつう",
+    "meaning_en": "normal; ordinary; regular; usual; common; average"
+  },
+  {
+    "rank": 122,
+    "word": "科学",
+    "reading": "かがく",
+    "meaning_en": "science"
+  },
+  {
+    "rank": 123,
+    "word": "利用",
+    "reading": "りよう",
+    "meaning_en": "use; utilization; utilisation; application"
+  },
+  {
+    "rank": 124,
+    "word": "経験",
+    "reading": "けいけん",
+    "meaning_en": "experience"
+  },
+  {
+    "rank": 125,
+    "word": "親",
+    "reading": "おや",
+    "meaning_en": "parent; parents; mother and father"
+  },
+  {
+    "rank": 126,
+    "word": "火",
+    "reading": "ひ",
+    "meaning_en": "fire; flame; blaze"
+  },
+  {
+    "rank": 127,
+    "word": "途中",
+    "reading": "とちゅう",
+    "meaning_en": "on the way; en route"
+  },
+  {
+    "rank": 128,
+    "word": "光",
+    "reading": "ひかり",
+    "meaning_en": "light"
+  },
+  {
+    "rank": 129,
+    "word": "事務所",
+    "reading": "じむしょ",
+    "meaning_en": "office"
+  },
+  {
+    "rank": 130,
+    "word": "特に",
+    "reading": "とくに",
+    "meaning_en": "particularly; especially; in particular; expressly"
+  },
+  {
+    "rank": 131,
+    "word": "為",
+    "reading": "ため",
+    "meaning_en": "good; advantage; benefit; welfare"
+  },
+  {
+    "rank": 132,
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "meaning_en": "cake"
+  },
+  {
+    "rank": 133,
+    "word": "それに",
+    "reading": "それに",
+    "meaning_en": "besides; in addition; also; moreover"
+  },
+  {
+    "rank": 134,
+    "word": "ビル",
+    "reading": "ビル",
+    "meaning_en": "multi-floor building; multi-storey building"
+  },
+  {
+    "rank": 135,
+    "word": "出席",
+    "reading": "しゅっせき",
+    "meaning_en": "attendance; presence; appearance"
+  },
+  {
+    "rank": 136,
+    "word": "遠く",
+    "reading": "とおく",
+    "meaning_en": "far away; distant place; a (great) distance; a long way off; afar"
+  },
+  {
+    "rank": 137,
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "meaning_en": "piano (instrument)"
+  },
+  {
+    "rank": 138,
+    "word": "別",
+    "reading": "べつ",
+    "meaning_en": "separate; different; another; extra; distinction; difference; discrimination"
+  },
+  {
+    "rank": 139,
+    "word": "きっと",
+    "reading": "きっと",
+    "meaning_en": "surely; undoubtedly; almost certainly; most likely (e.g. 90 percent)"
+  },
+  {
+    "rank": 140,
+    "word": "伝える",
+    "reading": "つたえる",
+    "meaning_en": "to convey; to report; to transmit; to communicate; to tell; to impart; to propagate; to teach; to bequeath"
+  },
+  {
+    "rank": 141,
+    "word": "こう",
+    "reading": "こう",
+    "meaning_en": "in this way; like this; so; thus"
+  },
+  {
+    "rank": 142,
+    "word": "おかげ",
+    "reading": "おかげ",
+    "meaning_en": "grace (of God); benevolence (of Buddha); blessing"
+  },
+  {
+    "rank": 143,
+    "word": "それで",
+    "reading": "それで",
+    "meaning_en": "so; therefore; and; (and) then"
+  },
+  {
+    "rank": 144,
+    "word": "国際",
+    "reading": "こくさい",
+    "meaning_en": "international"
+  },
+  {
+    "rank": 145,
+    "word": "社長",
+    "reading": "しゃちょう",
+    "meaning_en": "company president; manager; director"
+  },
+  {
+    "rank": 146,
+    "word": "文化",
+    "reading": "ぶんか",
+    "meaning_en": "culture; civilization; civilisation"
+  },
+  {
+    "rank": 147,
+    "word": "考える",
+    "reading": "かんがえる",
+    "meaning_en": "to think (about, of); to think over; to ponder; to contemplate; to reflect (on); to meditate (on)"
+  },
+  {
+    "rank": 148,
+    "word": "点",
+    "reading": "てん",
+    "meaning_en": "point; aspect; matter; detail; part; respect; way; viewpoint; mark (in an exam, etc.); grade; score; points"
+  },
+  {
+    "rank": 149,
+    "word": "確か",
+    "reading": "たしか",
+    "meaning_en": "sure; certain; positive; definite"
+  },
+  {
+    "rank": 150,
+    "word": "地震",
+    "reading": "じしん",
+    "meaning_en": "earthquake"
+  },
+  {
+    "rank": 151,
+    "word": "森",
+    "reading": "もり",
+    "meaning_en": "forest"
+  },
+  {
+    "rank": 152,
+    "word": "壁",
+    "reading": "かべ",
+    "meaning_en": "wall; partition"
+  },
+  {
+    "rank": 153,
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "meaning_en": "technique; skill; technology; engineering"
+  },
+  {
+    "rank": 154,
+    "word": "特別",
+    "reading": "とくべつ",
+    "meaning_en": "special; particular; extraordinary; exceptional; especial"
+  },
+  {
+    "rank": 155,
+    "word": "以上",
+    "reading": "いじょう",
+    "meaning_en": "not less than ...; ... and over; ... and above; ... and upwards; ... or more; since ...; seeing that ...; now that ...; once ..."
+  },
+  {
+    "rank": 156,
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "meaning_en": "very hard; with utmost effort; as hard as one can; with all one's might; for dear life; eagerly; desperately"
+  },
+  {
+    "rank": 157,
+    "word": "席",
+    "reading": "せき",
+    "meaning_en": "seat"
+  },
+  {
+    "rank": 158,
+    "word": "残念",
+    "reading": "ざんねん",
+    "meaning_en": "regrettable; unfortunate; disappointing; vexing"
+  },
+  {
+    "rank": 159,
+    "word": "法律",
+    "reading": "ほうりつ",
+    "meaning_en": "law; legislation; act"
+  },
+  {
+    "rank": 160,
+    "word": "機会",
+    "reading": "きかい",
+    "meaning_en": "chance; opportunity; occasion"
+  },
+  {
+    "rank": 161,
+    "word": "島",
+    "reading": "しま",
+    "meaning_en": "island"
+  },
+  {
+    "rank": 162,
+    "word": "番組",
+    "reading": "ばんぐみ",
+    "meaning_en": "program (e.g. TV); programme"
+  },
+  {
+    "rank": 163,
+    "word": "生産",
+    "reading": "せいさん",
+    "meaning_en": "production; manufacture"
+  },
+  {
+    "rank": 164,
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "meaning_en": "(foreign) trade; (international) commerce; importing and exporting"
+  },
+  {
+    "rank": 165,
+    "word": "一杯",
+    "reading": "いっぱい",
+    "meaning_en": "full; filled (with); brimming (with); crowded; packed; one cup (of); one glass (of); one bowl (of); cupful; glassful; bowlful; spoonful"
+  },
+  {
+    "rank": 166,
+    "word": "親切",
+    "reading": "しんせつ",
+    "meaning_en": "kind; gentle; considerate; generous; friendly; nice"
+  },
+  {
+    "rank": 167,
+    "word": "代わり",
+    "reading": "かわり",
+    "meaning_en": "substitute; replacement; substituting; replacing"
+  },
+  {
+    "rank": 168,
+    "word": "急",
+    "reading": "きゅう",
+    "meaning_en": "sudden; abrupt; unexpected"
+  },
+  {
+    "rank": 169,
+    "word": "空気",
+    "reading": "くうき",
+    "meaning_en": "air; atmosphere"
+  },
+  {
+    "rank": 170,
+    "word": "産業",
+    "reading": "さんぎょう",
+    "meaning_en": "industry"
+  },
+  {
+    "rank": 171,
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "meaning_en": "import; importation; introduction"
+  },
+  {
+    "rank": 172,
+    "word": "見える",
+    "reading": "みえる",
+    "meaning_en": "to be seen; to be visible; to be in sight"
+  },
+  {
+    "rank": 173,
+    "word": "受ける",
+    "reading": "うける",
+    "meaning_en": "to undergo (e.g. surgery); to take (a test); to accept (a challenge); to receive; to get"
+  },
+  {
+    "rank": 174,
+    "word": "探す",
+    "reading": "さがす",
+    "meaning_en": "to search for; to look for; to hunt for; to seek"
+  },
+  {
+    "rank": 175,
+    "word": "合う",
+    "reading": "あう",
+    "meaning_en": "to come together; to merge; to unite; to meet; to fit; to match; to suit; to agree with; to be correct"
+  },
+  {
+    "rank": 176,
+    "word": "あんな",
+    "reading": "あんな",
+    "meaning_en": "that sort of; that kind of; like that; such; so"
+  },
+  {
+    "rank": 177,
+    "word": "空く",
+    "reading": "すく",
+    "meaning_en": "to become less crowded; to thin out; to get empty"
+  },
+  {
+    "rank": 178,
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "meaning_en": "anticipation; looking forward to; something to look forward to; enjoyment; pleasure; amusement; delight; joy; fun; diversion; hobby"
+  },
+  {
+    "rank": 179,
+    "word": "コンピュータ",
+    "reading": "コンピュータ",
+    "meaning_en": "computer"
+  },
+  {
+    "rank": 180,
+    "word": "市",
+    "reading": "し",
+    "meaning_en": "city"
+  },
+  {
+    "rank": 181,
+    "word": "よろしい",
+    "reading": "よろしい",
+    "meaning_en": "good; OK; all right; fine; very well; will do; may; can"
+  },
+  {
+    "rank": 182,
+    "word": "続く",
+    "reading": "つづく",
+    "meaning_en": "to continue; to last; to go on"
+  },
+  {
+    "rank": 183,
+    "word": "まず",
+    "reading": "まず",
+    "meaning_en": "first (of all); firstly; to begin with; before anything else"
+  },
+  {
+    "rank": 184,
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "meaning_en": "present; gift"
+  },
+  {
+    "rank": 185,
+    "word": "けが",
+    "reading": "けが",
+    "meaning_en": "injury; wound"
+  },
+  {
+    "rank": 186,
+    "word": "始める",
+    "reading": "はじめる",
+    "meaning_en": "to start; to begin; to commence; to initiate; to originate"
+  },
+  {
+    "rank": 187,
+    "word": "くださる",
+    "reading": "くださる",
+    "meaning_en": "to give; to confer; to bestow"
+  },
+  {
+    "rank": 188,
+    "word": "髪",
+    "reading": "かみ",
+    "meaning_en": "hair (on the head)"
+  },
+  {
+    "rank": 189,
+    "word": "首",
+    "reading": "くび",
+    "meaning_en": "neck"
+  },
+  {
+    "rank": 190,
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "meaning_en": "address (of a home, business, etc.); residence; domicile"
+  },
+  {
+    "rank": 191,
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "meaning_en": "graduation; completion (of a course)"
+  },
+  {
+    "rank": 192,
+    "word": "味",
+    "reading": "あじ",
+    "meaning_en": "flavor; flavour; taste"
+  },
+  {
+    "rank": 193,
+    "word": "比べる",
+    "reading": "くらべる",
+    "meaning_en": "to compare; to make a comparison (between)"
+  },
+  {
+    "rank": 194,
+    "word": "怒る",
+    "reading": "おこる",
+    "meaning_en": "to get angry; to get mad; to lose one's temper"
+  },
+  {
+    "rank": 195,
+    "word": "落ちる",
+    "reading": "おちる",
+    "meaning_en": "to fall; to drop; to come down; to crash; to collapse; to cave in; to give way"
+  },
+  {
+    "rank": 196,
+    "word": "世話",
+    "reading": "せわ",
+    "meaning_en": "care; looking after; help; assistance; aid"
+  },
+  {
+    "rank": 197,
+    "word": "腕",
+    "reading": "うで",
+    "meaning_en": "arm"
+  },
+  {
+    "rank": 198,
+    "word": "答え",
+    "reading": "こたえ",
+    "meaning_en": "answer; reply; response"
+  },
+  {
+    "rank": 199,
+    "word": "値段",
+    "reading": "ねだん",
+    "meaning_en": "price; cost"
+  },
+  {
+    "rank": 200,
+    "word": "放送",
+    "reading": "ほうそう",
+    "meaning_en": "broadcasting; broadcast; program; announcement"
+  },
+  {
+    "rank": 201,
+    "word": "訳",
+    "reading": "わけ",
+    "meaning_en": "reason; cause; grounds"
+  },
+  {
+    "rank": 202,
+    "word": "嘘",
+    "reading": "うそ",
+    "meaning_en": "lie; fib; falsehood; untruth"
+  },
+  {
+    "rank": 203,
+    "word": "笑う",
+    "reading": "わらう",
+    "meaning_en": "to laugh"
+  },
+  {
+    "rank": 204,
+    "word": "市民",
+    "reading": "しみん",
+    "meaning_en": "citizen (of a country); citizenry"
+  },
+  {
+    "rank": 205,
+    "word": "輸出",
+    "reading": "ゆしゅつ",
+    "meaning_en": "export; exportation"
+  },
+  {
+    "rank": 206,
+    "word": "だめ",
+    "reading": "だめ",
+    "meaning_en": "no good; not serving its purpose; useless; broken"
+  },
+  {
+    "rank": 207,
+    "word": "打つ",
+    "reading": "うつ",
+    "meaning_en": "to hit; to strike; to knock; to beat; to punch; to slap; to tap; to bang; to clap; to pound"
+  },
+  {
+    "rank": 208,
+    "word": "赤ちゃん",
+    "reading": "あかちゃん",
+    "meaning_en": "baby; infant"
+  },
+  {
+    "rank": 209,
+    "word": "訪ねる",
+    "reading": "たずねる",
+    "meaning_en": "to visit; to call on; to pay a visit to"
+  },
+  {
+    "rank": 210,
+    "word": "相談",
+    "reading": "そうだん",
+    "meaning_en": "consultation; discussion; discussing; asking (someone) for advice"
+  },
+  {
+    "rank": 211,
+    "word": "競争",
+    "reading": "きょうそう",
+    "meaning_en": "competition; contest; rivalry; race"
+  },
+  {
+    "rank": 212,
+    "word": "亡くなる",
+    "reading": "なくなる",
+    "meaning_en": "to die; to pass away"
+  },
+  {
+    "rank": 213,
+    "word": "動く",
+    "reading": "うごく",
+    "meaning_en": "to move; to stir; to shift; to shake; to swing"
+  },
+  {
+    "rank": 214,
+    "word": "用",
+    "reading": "よう",
+    "meaning_en": "business; task; errand; engagement"
+  },
+  {
+    "rank": 215,
+    "word": "はっきり",
+    "reading": "はっきり",
+    "meaning_en": "clearly; plainly; distinctly"
+  },
+  {
+    "rank": 216,
+    "word": "無理",
+    "reading": "むり",
+    "meaning_en": "to work too hard; to try too hard; impossible"
+  },
+  {
+    "rank": 217,
+    "word": "コンサート",
+    "reading": "コンサート",
+    "meaning_en": "concert"
+  },
+  {
+    "rank": 218,
+    "word": "しばらく",
+    "reading": "しばらく",
+    "meaning_en": "for a while; for some time; it's been a long time; long time no see"
+  },
+  {
+    "rank": 219,
+    "word": "無くなる",
+    "reading": "なくなる",
+    "meaning_en": "to disappear (e.g. pain); to be lost (e.g. a dream, confidence); to be lost (e.g. luggage); to be missing"
+  },
+  {
+    "rank": 220,
+    "word": "やっと",
+    "reading": "やっと",
+    "meaning_en": "at last; finally"
+  },
+  {
+    "rank": 221,
+    "word": "招待",
+    "reading": "しょうたい",
+    "meaning_en": "invitation"
+  },
+  {
+    "rank": 222,
+    "word": "パソコン",
+    "reading": "パソコン",
+    "meaning_en": "personal computer; PC"
+  },
+  {
+    "rank": 223,
+    "word": "あっ",
+    "reading": "あっ",
+    "meaning_en": "ah; oh"
+  },
+  {
+    "rank": 224,
+    "word": "ほど",
+    "reading": "ほど",
+    "meaning_en": "extent; degree; measure"
+  },
+  {
+    "rank": 225,
+    "word": "金持ち",
+    "reading": "かねもち",
+    "meaning_en": "rich person; wealthy person"
+  },
+  {
+    "rank": 226,
+    "word": "場合",
+    "reading": "ばあい",
+    "meaning_en": "case; occasion; situation; circumstances"
+  },
+  {
+    "rank": 227,
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "meaning_en": "to steal"
+  },
+  {
+    "rank": 228,
+    "word": "線",
+    "reading": "せん",
+    "meaning_en": "line; stripe; stria"
+  },
+  {
+    "rank": 229,
+    "word": "文学",
+    "reading": "ぶんがく",
+    "meaning_en": "literature"
+  },
+  {
+    "rank": 230,
+    "word": "思い出す",
+    "reading": "おもいだす",
+    "meaning_en": "to recall; to remember; to recollect"
+  },
+  {
+    "rank": 231,
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "meaning_en": "to be delighted; to be glad; to be pleased; to rejoice"
+  },
+  {
+    "rank": 232,
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "meaning_en": "to carry; to transport; to move; to convey"
+  },
+  {
+    "rank": 233,
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "meaning_en": "habit"
+  },
+  {
+    "rank": 234,
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "meaning_en": "translation"
+  },
+  {
+    "rank": 235,
+    "word": "予約",
+    "reading": "よやく",
+    "meaning_en": "reservation; appointment; booking; advance order"
+  },
+  {
+    "rank": 236,
+    "word": "規則",
+    "reading": "きそく",
+    "meaning_en": "rule; regulation"
+  },
+  {
+    "rank": 237,
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaning_en": "hobby; pastime"
+  },
+  {
+    "rank": 238,
+    "word": "教会",
+    "reading": "きょうかい",
+    "meaning_en": "church; congregation"
+  },
+  {
+    "rank": 239,
+    "word": "星",
+    "reading": "ほし",
+    "meaning_en": "star (usu. excluding the Sun); planet (usu. excluding Earth); heavenly body"
+  },
+  {
+    "rank": 240,
+    "word": "紹介",
+    "reading": "しょうかい",
+    "meaning_en": "introduction; presentation; referral; showcase (of a product)"
+  },
+  {
+    "rank": 241,
+    "word": "血",
+    "reading": "ち",
+    "meaning_en": "blood"
+  },
+  {
+    "rank": 242,
+    "word": "以内",
+    "reading": "いない",
+    "meaning_en": "within; inside of; less than"
+  },
+  {
+    "rank": 243,
+    "word": "すばらしい",
+    "reading": "すばらしい",
+    "meaning_en": "wonderful; splendid; magnificent; amazing; superb"
+  },
+  {
+    "rank": 244,
+    "word": "返事",
+    "reading": "へんじ",
+    "meaning_en": "reply; answer; response"
+  },
+  {
+    "rank": 245,
+    "word": "格好",
+    "reading": "かっこう",
+    "meaning_en": "shape; form; figure; posture; pose"
+  },
+  {
+    "rank": 246,
+    "word": "仕方",
+    "reading": "しかた",
+    "meaning_en": "way; method; means; resource; course"
+  },
+  {
+    "rank": 247,
+    "word": "部長",
+    "reading": "ぶちょう",
+    "meaning_en": "head (chief, director) of a section or department"
+  },
+  {
+    "rank": 248,
+    "word": "過ぎる",
+    "reading": "すぎる",
+    "meaning_en": "to be excessive; to be too much; to be too ...; to pass (of time); to elapse"
+  },
+  {
+    "rank": 249,
+    "word": "例えば",
+    "reading": "たとえば",
+    "meaning_en": "for example; for instance; e.g."
+  },
+  {
+    "rank": 250,
+    "word": "つもり",
+    "reading": "つもり",
+    "meaning_en": "intention; plan; purpose; expectation"
+  },
+  {
+    "rank": 251,
+    "word": "周り",
+    "reading": "まわり",
+    "meaning_en": "surroundings; neighbourhood; neighborhood; vicinity; people surrounding oneself; surrounding circumstances"
+  },
+  {
+    "rank": 252,
+    "word": "熱",
+    "reading": "ねつ",
+    "meaning_en": "fever; temperature; heat"
+  },
+  {
+    "rank": 253,
+    "word": "終わり",
+    "reading": "おわり",
+    "meaning_en": "end; ending; close; conclusion"
+  },
+  {
+    "rank": 254,
+    "word": "今夜",
+    "reading": "こんや",
+    "meaning_en": "this evening; tonight"
+  },
+  {
+    "rank": 255,
+    "word": "数学",
+    "reading": "すうがく",
+    "meaning_en": "mathematics"
+  },
+  {
+    "rank": 256,
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning_en": "to come; to go; to be (somewhere)"
+  },
+  {
+    "rank": 257,
+    "word": "すっかり",
+    "reading": "すっかり",
+    "meaning_en": "all; completely; totally; entirely; thoroughly"
+  },
+  {
+    "rank": 258,
+    "word": "ああ",
+    "reading": "ああ",
+    "meaning_en": "like that; so"
+  },
+  {
+    "rank": 259,
+    "word": "なかなか",
+    "reading": "なかなか",
+    "meaning_en": "very; considerably; easily; readily; fairly; quite; highly; rather"
+  },
+  {
+    "rank": 260,
+    "word": "もちろん",
+    "reading": "もちろん",
+    "meaning_en": "of course; certainly; naturally"
+  },
+  {
+    "rank": 261,
+    "word": "台風",
+    "reading": "たいふう",
+    "meaning_en": "typhoon; hurricane"
+  },
+  {
+    "rank": 262,
+    "word": "入院",
+    "reading": "にゅういん",
+    "meaning_en": "hospitalization; hospitalisation"
+  },
+  {
+    "rank": 263,
+    "word": "見つける",
+    "reading": "みつける",
+    "meaning_en": "to find; to discover; to come across; to spot; to catch (someone doing)"
+  },
+  {
+    "rank": 264,
+    "word": "済む",
+    "reading": "すむ",
+    "meaning_en": "to finish; to end; to be completed; to be resolved"
+  },
+  {
+    "rank": 265,
+    "word": "怖い",
+    "reading": "こわい",
+    "meaning_en": "scary; frightening; eerie; dreadful"
+  },
+  {
+    "rank": 266,
+    "word": "寺",
+    "reading": "てら",
+    "meaning_en": "temple (Buddhist)"
+  },
+  {
+    "rank": 267,
+    "word": "湖",
+    "reading": "みずうみ",
+    "meaning_en": "lake"
+  },
+  {
+    "rank": 268,
+    "word": "故障",
+    "reading": "こしょう",
+    "meaning_en": "fault; trouble; breakdown; failure; being out of order"
+  },
+  {
+    "rank": 269,
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaning_en": "certainly; without fail"
+  },
+  {
+    "rank": 270,
+    "word": "熱心",
+    "reading": "ねっしん",
+    "meaning_en": "zealous; enthusiastic; ardent; fervent; keen; eager"
+  },
+  {
+    "rank": 271,
+    "word": "会話",
+    "reading": "かいわ",
+    "meaning_en": "conversation; talk; chat"
+  },
+  {
+    "rank": 272,
+    "word": "医学",
+    "reading": "いがく",
+    "meaning_en": "medicine; medical science"
+  },
+  {
+    "rank": 273,
+    "word": "もらう",
+    "reading": "もらう",
+    "meaning_en": "to get someone to do something; to receive; to take; to accept"
+  },
+  {
+    "rank": 274,
+    "word": "払う",
+    "reading": "はらう",
+    "meaning_en": "to pay (e.g. money, bill)"
+  },
+  {
+    "rank": 275,
+    "word": "優しい",
+    "reading": "やさしい",
+    "meaning_en": "tender; kind; gentle; graceful; affectionate; amiable"
+  },
+  {
+    "rank": 276,
+    "word": "戻る",
+    "reading": "もどる",
+    "meaning_en": "to turn back (e.g. half-way)"
+  },
+  {
+    "rank": 277,
+    "word": "決める",
+    "reading": "きめる",
+    "meaning_en": "to decide; to choose; to determine; to make up one's mind; to resolve; to set one's heart on; to settle; to arrange; to set; to appoint; to fix"
+  },
+  {
+    "rank": 278,
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "meaning_en": "to hurry; to rush; to hasten; to make something happen sooner"
+  },
+  {
+    "rank": 279,
+    "word": "おかしい",
+    "reading": "おかしい",
+    "meaning_en": "strange; odd; funny; peculiar; weird; wrong; unusual; eccentric; funny; amusing; comical; laughable; ridiculous"
+  },
+  {
+    "rank": 280,
+    "word": "用意",
+    "reading": "ようい",
+    "meaning_en": "preparation; arrangements; provision; getting ready; laying out (e.g. a meal)"
+  },
+  {
+    "rank": 281,
+    "word": "人形",
+    "reading": "にんぎょう",
+    "meaning_en": "doll; puppet; marionette"
+  },
+  {
+    "rank": 282,
+    "word": "手伝う",
+    "reading": "てつだう",
+    "meaning_en": "to help; to assist; to aid"
+  },
+  {
+    "rank": 283,
+    "word": "深い",
+    "reading": "ふかい",
+    "meaning_en": "deep"
+  },
+  {
+    "rank": 284,
+    "word": "遅れる",
+    "reading": "おくれる",
+    "meaning_en": "to be late; to be delayed; to fall behind schedule; to be overdue"
+  },
+  {
+    "rank": 285,
+    "word": "正しい",
+    "reading": "ただしい",
+    "meaning_en": "right; correct"
+  },
+  {
+    "rank": 286,
+    "word": "楽しむ",
+    "reading": "たのしむ",
+    "meaning_en": "to enjoy; to take pleasure in; to have a good time; to have fun; to amuse oneself"
+  },
+  {
+    "rank": 287,
+    "word": "連れる",
+    "reading": "つれる",
+    "meaning_en": "to take (someone) with one; to bring along; to go with; to be accompanied by"
+  },
+  {
+    "rank": 288,
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "meaning_en": "(not) at all; (not) in the slightest"
+  },
+  {
+    "rank": 289,
+    "word": "ガラス",
+    "reading": "ガラス",
+    "meaning_en": "glass; pane"
+  },
+  {
+    "rank": 290,
+    "word": "びっくり",
+    "reading": "びっくり",
+    "meaning_en": "to be surprised; to be amazed; to be frightened; to be astonished; to get startled; to jump"
+  },
+  {
+    "rank": 291,
+    "word": "うん",
+    "reading": "うん",
+    "meaning_en": "yes; yeah; uh huh"
+  },
+  {
+    "rank": 292,
+    "word": "石",
+    "reading": "いし",
+    "meaning_en": "stone; rock; pebble"
+  },
+  {
+    "rank": 293,
+    "word": "二階建て",
+    "reading": "にかいだて",
+    "meaning_en": "two-storied building"
+  },
+  {
+    "rank": 294,
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "meaning_en": "to be heard; to be audible; to reach one's ears"
+  },
+  {
+    "rank": 295,
+    "word": "起こす",
+    "reading": "おこす",
+    "meaning_en": "to raise; to raise up; to set up; to pick up; to stand (something) up"
+  },
+  {
+    "rank": 296,
+    "word": "上がる",
+    "reading": "あがる",
+    "meaning_en": "to rise; to go up; to come up; to ascend; to be raised"
+  },
+  {
+    "rank": 297,
+    "word": "倍",
+    "reading": "ばい",
+    "meaning_en": "double; twice (as much)"
+  },
+  {
+    "rank": 298,
+    "word": "近所",
+    "reading": "きんじょ",
+    "meaning_en": "neighbourhood; neighborhood; vicinity"
+  },
+  {
+    "rank": 299,
+    "word": "雲",
+    "reading": "くも",
+    "meaning_en": "cloud"
+  },
+  {
+    "rank": 300,
+    "word": "指",
+    "reading": "ゆび",
+    "meaning_en": "finger; toe; digit"
+  },
+  {
+    "rank": 301,
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "meaning_en": "complex; complicated; intricate; mixed (feelings)"
+  },
+  {
+    "rank": 302,
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "meaning_en": "senior high school student"
+  },
+  {
+    "rank": 303,
+    "word": "見つかる",
+    "reading": "みつかる",
+    "meaning_en": "to be found; to be discovered"
+  },
+  {
+    "rank": 304,
+    "word": "勝つ",
+    "reading": "かつ",
+    "meaning_en": "to win; to gain victory"
+  },
+  {
+    "rank": 305,
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "meaning_en": "baby; infant"
+  },
+  {
+    "rank": 306,
+    "word": "案内",
+    "reading": "あんない",
+    "meaning_en": "guidance; leading (the way); showing around"
+  },
+  {
+    "rank": 307,
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "meaning_en": "driver; chauffeur"
+  },
+  {
+    "rank": 308,
+    "word": "季節",
+    "reading": "きせつ",
+    "meaning_en": "season; time of year"
+  },
+  {
+    "rank": 309,
+    "word": "入学",
+    "reading": "にゅうがく",
+    "meaning_en": "admission (to a school or university); entrance; enrolment; enrollment; matriculation"
+  },
+  {
+    "rank": 310,
+    "word": "間に合う",
+    "reading": "まにあう",
+    "meaning_en": "to be in time (for)"
+  },
+  {
+    "rank": 311,
+    "word": "火事",
+    "reading": "かじ",
+    "meaning_en": "fire; conflagration"
+  },
+  {
+    "rank": 312,
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaning_en": "(female) nurse"
+  },
+  {
+    "rank": 313,
+    "word": "葉",
+    "reading": "は",
+    "meaning_en": "leaf; blade (of grass); (pine) needle; frond; foliage"
+  },
+  {
+    "rank": 314,
+    "word": "会場",
+    "reading": "かいじょう",
+    "meaning_en": "assembly hall; meeting place; venue; site; grounds"
+  },
+  {
+    "rank": 315,
+    "word": "田舎",
+    "reading": "いなか",
+    "meaning_en": "rural area; countryside; the sticks"
+  },
+  {
+    "rank": 316,
+    "word": "祖父",
+    "reading": "そふ",
+    "meaning_en": "grandfather"
+  },
+  {
+    "rank": 317,
+    "word": "具合",
+    "reading": "ぐあい",
+    "meaning_en": "condition; state"
+  },
+  {
+    "rank": 318,
+    "word": "集める",
+    "reading": "あつめる",
+    "meaning_en": "to collect; to assemble; to gather"
+  },
+  {
+    "rank": 319,
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "meaning_en": "art museum; art gallery"
+  },
+  {
+    "rank": 320,
+    "word": "大事",
+    "reading": "だいじ",
+    "meaning_en": "important; serious; crucial"
+  },
+  {
+    "rank": 321,
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "meaning_en": "soon; shortly; before long; nearly; almost"
+  },
+  {
+    "rank": 322,
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "meaning_en": "soon; before long; any time now; momentarily"
+  },
+  {
+    "rank": 323,
+    "word": "止む",
+    "reading": "やむ",
+    "meaning_en": "to cease; to stop; to be over"
+  },
+  {
+    "rank": 324,
+    "word": "しっかり",
+    "reading": "しっかり",
+    "meaning_en": "tightly (holding on); firmly; securely"
+  },
+  {
+    "rank": 325,
+    "word": "踊る",
+    "reading": "おどる",
+    "meaning_en": "to dance (orig. a hopping dance)"
+  },
+  {
+    "rank": 326,
+    "word": "工業",
+    "reading": "こうぎょう",
+    "meaning_en": "(manufacturing) industry"
+  },
+  {
+    "rank": 327,
+    "word": "海岸",
+    "reading": "かいがん",
+    "meaning_en": "seashore; coast; seaside; waterfront; beach"
+  },
+  {
+    "rank": 328,
+    "word": "留守",
+    "reading": "るす",
+    "meaning_en": "absence; being away from home"
+  },
+  {
+    "rank": 329,
+    "word": "鏡",
+    "reading": "かがみ",
+    "meaning_en": "mirror; looking-glass"
+  },
+  {
+    "rank": 330,
+    "word": "変える",
+    "reading": "かえる",
+    "meaning_en": "to change; to alter; to transform; to convert; to turn; to vary"
+  },
+  {
+    "rank": 331,
+    "word": "課長",
+    "reading": "かちょう",
+    "meaning_en": "section manager; section chief"
+  },
+  {
+    "rank": 332,
+    "word": "向かう",
+    "reading": "むかう",
+    "meaning_en": "to face"
+  },
+  {
+    "rank": 333,
+    "word": "かまう",
+    "reading": "かまう",
+    "meaning_en": "to be an issue; to matter; to create inconvenience; to mind; to care about; to be concerned about; to have a regard for"
+  },
+  {
+    "rank": 334,
+    "word": "都合",
+    "reading": "つごう",
+    "meaning_en": "circumstances; condition; convenience"
+  },
+  {
+    "rank": 335,
+    "word": "進む",
+    "reading": "すすむ",
+    "meaning_en": "to make progress; to move ahead (e.g. of work); to continue; to progress; to advance; to get on (with); to advance (spatially); to go forward; to move forward"
+  },
+  {
+    "rank": 336,
+    "word": "残る",
+    "reading": "のこる",
+    "meaning_en": "to remain; to be left"
+  },
+  {
+    "rank": 337,
+    "word": "校長",
+    "reading": "こうちょう",
+    "meaning_en": "principal; head teacher; headmaster; headmistress"
+  },
+  {
+    "rank": 338,
+    "word": "変",
+    "reading": "へん",
+    "meaning_en": "strange; odd; peculiar; weird; curious; eccentric; funny; suspicious; fishy"
+  },
+  {
+    "rank": 339,
+    "word": "逃げる",
+    "reading": "にげる",
+    "meaning_en": "to run away; to flee; to get away (e.g. from danger); to escape; to break out; to leave (e.g. one's spouse); to take cover"
+  },
+  {
+    "rank": 340,
+    "word": "遊び",
+    "reading": "あそび",
+    "meaning_en": "play; playing; game"
+  },
+  {
+    "rank": 341,
+    "word": "両方",
+    "reading": "りょうほう",
+    "meaning_en": "both; both sides; both parties"
+  },
+  {
+    "rank": 342,
+    "word": "眠る",
+    "reading": "ねむる",
+    "meaning_en": "to sleep"
+  },
+  {
+    "rank": 343,
+    "word": "漫画",
+    "reading": "まんが",
+    "meaning_en": "cartoon; comic; comic strip; manga"
+  },
+  {
+    "rank": 344,
+    "word": "以下",
+    "reading": "いか",
+    "meaning_en": "the following; the below-mentioned; the rest; followed by ...; not exceeding ...; not more than ...; ... and under; ... and below; ... or fewer"
+  },
+  {
+    "rank": 345,
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "meaning_en": "to ask; to enquire; to inquire"
+  },
+  {
+    "rank": 346,
+    "word": "育てる",
+    "reading": "そだてる",
+    "meaning_en": "to raise; to rear; to bring up"
+  },
+  {
+    "rank": 347,
+    "word": "やはり",
+    "reading": "やはり",
+    "meaning_en": "as expected; sure enough; just as one thought"
+  },
+  {
+    "rank": 348,
+    "word": "やっぱり",
+    "reading": "やっぱり",
+    "meaning_en": "as expected; sure enough; just as one thought"
+  },
+  {
+    "rank": 349,
+    "word": "小学校",
+    "reading": "しょうがっこう",
+    "meaning_en": "primary school; elementary school; grade school"
+  },
+  {
+    "rank": 350,
+    "word": "林",
+    "reading": "はやし",
+    "meaning_en": "wood; woods; forest; grove; copse; thicket"
+  },
+  {
+    "rank": 351,
+    "word": "はず",
+    "reading": "はず",
+    "meaning_en": "should (be); bound (to be); expected (to be); must (be)"
+  },
+  {
+    "rank": 352,
+    "word": "通る",
+    "reading": "とおる",
+    "meaning_en": "to go by; to go past; to go along; to travel along; to pass through; to use (a road); to take (a route); to go via; to go by way of"
+  },
+  {
+    "rank": 353,
+    "word": "水泳",
+    "reading": "すいえい",
+    "meaning_en": "swimming"
+  },
+  {
+    "rank": 354,
+    "word": "虫",
+    "reading": "むし",
+    "meaning_en": "insect; bug; cricket; moth"
+  },
+  {
+    "rank": 355,
+    "word": "似る",
+    "reading": "にる",
+    "meaning_en": "to resemble; to look like; to be like; to be alike; to be similar; to take after"
+  },
+  {
+    "rank": 356,
+    "word": "港",
+    "reading": "みなと",
+    "meaning_en": "harbour; harbor; port"
+  },
+  {
+    "rank": 357,
+    "word": "裏",
+    "reading": "うら",
+    "meaning_en": "rear; back; behind; opposite side; bottom; other side; side hidden from view; undersurface; reverse side"
+  },
+  {
+    "rank": 358,
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "meaning_en": "as much as one can; as much as possible; if at all possible"
+  },
+  {
+    "rank": 359,
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "meaning_en": "thief; burglar; robber"
+  },
+  {
+    "rank": 360,
+    "word": "草",
+    "reading": "くさ",
+    "meaning_en": "grass; weed; herb; thatch"
+  },
+  {
+    "rank": 361,
+    "word": "安心",
+    "reading": "あんしん",
+    "meaning_en": "peace of mind; relief; (sense of) security; safety; assurance; confidence"
+  },
+  {
+    "rank": 362,
+    "word": "致す",
+    "reading": "いたす",
+    "meaning_en": "to do"
+  },
+  {
+    "rank": 363,
+    "word": "郊外",
+    "reading": "こうがい",
+    "meaning_en": "suburb; residential area on the outskirt of a city; commuter belt"
+  },
+  {
+    "rank": 364,
+    "word": "邪魔",
+    "reading": "じゃま",
+    "meaning_en": "hindrance; obstacle; nuisance; disturbance; interruption; interference"
+  },
+  {
+    "rank": 365,
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "meaning_en": "zoo; zoological gardens"
+  },
+  {
+    "rank": 366,
+    "word": "日記",
+    "reading": "にっき",
+    "meaning_en": "diary; journal"
+  },
+  {
+    "rank": 367,
+    "word": "焼く",
+    "reading": "やく",
+    "meaning_en": "to roast; to broil; to grill; to bake; to toast; to barbecue; to burn"
+  },
+  {
+    "rank": 368,
+    "word": "噛む",
+    "reading": "かむ",
+    "meaning_en": "to bite"
+  },
+  {
+    "rank": 369,
+    "word": "祖母",
+    "reading": "そぼ",
+    "meaning_en": "grandmother"
+  },
+  {
+    "rank": 370,
+    "word": "これから",
+    "reading": "これから",
+    "meaning_en": "from now on; after this; in the future; in future"
+  },
+  {
+    "rank": 371,
+    "word": "レポート",
+    "reading": "レポート",
+    "meaning_en": "report; paper"
+  },
+  {
+    "rank": 372,
+    "word": "タイプ",
+    "reading": "タイプ",
+    "meaning_en": "type; kind; sort; style"
+  },
+  {
+    "rank": 373,
+    "word": "直る",
+    "reading": "なおる",
+    "meaning_en": "to get mended; to be repaired; to be fixed"
+  },
+  {
+    "rank": 374,
+    "word": "落とす",
+    "reading": "おとす",
+    "meaning_en": "to drop; to lose; to let fall; to shed (light); to cast (one's gaze); to pour in (liquid); to leave behind"
+  },
+  {
+    "rank": 375,
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "meaning_en": "a long time (since the last time); first in a long time"
+  },
+  {
+    "rank": 376,
+    "word": "帰り",
+    "reading": "かえり",
+    "meaning_en": "return; coming back"
+  },
+  {
+    "rank": 377,
+    "word": "表",
+    "reading": "おもて",
+    "meaning_en": "face (i.e. the visible side of an object); front (of a building, etc.); obverse side (i.e. \"head\") of a coin"
+  },
+  {
+    "rank": 378,
+    "word": "包む",
+    "reading": "つつむ",
+    "meaning_en": "to wrap up; to pack; to bundle; to do up"
+  },
+  {
+    "rank": 379,
+    "word": "倒れる",
+    "reading": "たおれる",
+    "meaning_en": "to fall (over, down); to collapse; to take a fall; to topple; to be confined to bed (with an illness); to come down with; to break down (e.g. from overwork)"
+  },
+  {
+    "rank": 380,
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning_en": "rate; ratio; percentage; proportion"
+  },
+  {
+    "rank": 381,
+    "word": "決まる",
+    "reading": "きまる",
+    "meaning_en": "to be decided; to be settled; to be fixed; to be arranged"
+  },
+  {
+    "rank": 382,
+    "word": "背中",
+    "reading": "せなか",
+    "meaning_en": "back (of the body)"
+  },
+  {
+    "rank": 383,
+    "word": "たいてい",
+    "reading": "たいてい",
+    "meaning_en": "mostly; ordinarily; usually; generally"
+  },
+  {
+    "rank": 384,
+    "word": "迎える",
+    "reading": "むかえる",
+    "meaning_en": "to go out to meet; to receive; to welcome; to greet; to salute; to hail"
+  },
+  {
+    "rank": 385,
+    "word": "通う",
+    "reading": "かよう",
+    "meaning_en": "to go to (school, work, etc.); to attend; to commute; to frequent; to go to and from (a place); to go back and forth between; to run between (e.g. bus, train, etc.); to ply between"
+  },
+  {
+    "rank": 386,
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning_en": "parking lot; car park; carpark; parking garage"
+  },
+  {
+    "rank": 387,
+    "word": "枝",
+    "reading": "えだ",
+    "meaning_en": "branch; bough; limb; twig; sprig; spray"
+  },
+  {
+    "rank": 388,
+    "word": "米",
+    "reading": "こめ",
+    "meaning_en": "(husked grains of) rice"
+  },
+  {
+    "rank": 389,
+    "word": "壊れる",
+    "reading": "こわれる",
+    "meaning_en": "to be broken; to break; to fall apart; to collapse; to be destroyed; to be damaged"
+  },
+  {
+    "rank": 390,
+    "word": "厳しい",
+    "reading": "きびしい",
+    "meaning_en": "severe; strict; rigid; unsparing; relentless"
+  },
+  {
+    "rank": 391,
+    "word": "道具",
+    "reading": "どうぐ",
+    "meaning_en": "tool; implement; instrument; utensil; apparatus; device"
+  },
+  {
+    "rank": 392,
+    "word": "以外",
+    "reading": "いがい",
+    "meaning_en": "excluding; except (for); apart from; other than; besides; in addition to"
+  },
+  {
+    "rank": 393,
+    "word": "湯",
+    "reading": "ゆ",
+    "meaning_en": "hot water"
+  },
+  {
+    "rank": 394,
+    "word": "砂",
+    "reading": "すな",
+    "meaning_en": "sand; grit; fine gravel"
+  },
+  {
+    "rank": 395,
+    "word": "講義",
+    "reading": "こうぎ",
+    "meaning_en": "lecture"
+  },
+  {
+    "rank": 396,
+    "word": "一度",
+    "reading": "いちど",
+    "meaning_en": "once; one time; on one occasion"
+  },
+  {
+    "rank": 397,
+    "word": "下げる",
+    "reading": "さげる",
+    "meaning_en": "to lower; to reduce; to bring down; to hang; to suspend; to wear (e.g. decoration)"
+  },
+  {
+    "rank": 398,
+    "word": "とうとう",
+    "reading": "とうとう",
+    "meaning_en": "finally; at last; in the end; ultimately"
+  },
+  {
+    "rank": 399,
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "meaning_en": "suitcase"
+  },
+  {
+    "rank": 400,
+    "word": "毛",
+    "reading": "け",
+    "meaning_en": "hair; fur; wool"
+  },
+  {
+    "rank": 401,
+    "word": "神社",
+    "reading": "じんじゃ",
+    "meaning_en": "Shinto shrine"
+  },
+  {
+    "rank": 402,
+    "word": "増える",
+    "reading": "ふえる",
+    "meaning_en": "to increase; to multiply"
+  },
+  {
+    "rank": 403,
+    "word": "適当",
+    "reading": "てきとう",
+    "meaning_en": "suitable; proper; appropriate; adequate; fit; fair"
+  },
+  {
+    "rank": 404,
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "meaning_en": "present; gift"
+  },
+  {
+    "rank": 405,
+    "word": "棚",
+    "reading": "たな",
+    "meaning_en": "shelf; ledge; rack"
+  },
+  {
+    "rank": 406,
+    "word": "間違える",
+    "reading": "まちがえる",
+    "meaning_en": "to make a mistake (in); to commit an error; to get wrong; to do incorrectly"
+  },
+  {
+    "rank": 407,
+    "word": "先輩",
+    "reading": "せんぱい",
+    "meaning_en": "senior (at school, work, etc.); superior; elder; older person; predecessor"
+  },
+  {
+    "rank": 408,
+    "word": "店員",
+    "reading": "てんいん",
+    "meaning_en": "employee (of a store); shop assistant; clerk; salesperson"
+  },
+  {
+    "rank": 409,
+    "word": "中学校",
+    "reading": "ちゅうがっこう",
+    "meaning_en": "junior high school; middle school; lower secondary school"
+  },
+  {
+    "rank": 410,
+    "word": "調べる",
+    "reading": "しらべる",
+    "meaning_en": "to examine; to look up; to investigate; to check up; to sense; to study; to inquire; to search"
+  },
+  {
+    "rank": 411,
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "meaning_en": "embarrassing; embarrassed; ashamed; humiliated; shy"
+  },
+  {
+    "rank": 412,
+    "word": "スーツ",
+    "reading": "スーツ",
+    "meaning_en": "suit (clothing)"
+  },
+  {
+    "rank": 413,
+    "word": "壊す",
+    "reading": "こわす",
+    "meaning_en": "to break; to destroy; to demolish"
+  },
+  {
+    "rank": 414,
+    "word": "慣れる",
+    "reading": "なれる",
+    "meaning_en": "to get used to; to grow accustomed to; to become familiar with"
+  },
+  {
+    "rank": 415,
+    "word": "負ける",
+    "reading": "まける",
+    "meaning_en": "to lose; to be defeated; to be beaten; to be inferior (to); to be second (to); to be outdone (by)"
+  },
+  {
+    "rank": 416,
+    "word": "泊まる",
+    "reading": "とまる",
+    "meaning_en": "to stay at (e.g. hotel)"
+  },
+  {
+    "rank": 417,
+    "word": "匂い",
+    "reading": "におい",
+    "meaning_en": "smell; scent; odour; odor; stench"
+  },
+  {
+    "rank": 418,
+    "word": "水道",
+    "reading": "すいどう",
+    "meaning_en": "water supply; water service; waterworks; tap water"
+  },
+  {
+    "rank": 419,
+    "word": "悲しい",
+    "reading": "かなしい",
+    "meaning_en": "sad; miserable; unhappy; sorrowful"
+  },
+  {
+    "rank": 420,
+    "word": "糸",
+    "reading": "いと",
+    "meaning_en": "thread; yarn; string"
+  },
+  {
+    "rank": 421,
+    "word": "盛ん",
+    "reading": "さかん",
+    "meaning_en": "popular; widespread; prosperous; flourishing; thriving; successful"
+  },
+  {
+    "rank": 422,
+    "word": "真ん中",
+    "reading": "まんなか",
+    "meaning_en": "middle; centre; center; midpoint; heart"
+  },
+  {
+    "rank": 423,
+    "word": "集まる",
+    "reading": "あつまる",
+    "meaning_en": "to gather; to collect; to assemble"
+  },
+  {
+    "rank": 424,
+    "word": "売り場",
+    "reading": "うりば",
+    "meaning_en": "selling area; counter; section; department; sales floor"
+  },
+  {
+    "rank": 425,
+    "word": "直す",
+    "reading": "なおす",
+    "meaning_en": "to repair; to mend; to fix; to correct (a mistake, bad habit, etc.); to put right; to restore; to straighten (e.g. a tie); to tidy up (one's hair, make-up, etc.); to revive (one's spirits)"
+  },
+  {
+    "rank": 426,
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "meaning_en": "newspaper company"
+  },
+  {
+    "rank": 427,
+    "word": "ベル",
+    "reading": "ベル",
+    "meaning_en": "bell"
+  },
+  {
+    "rank": 428,
+    "word": "たまに",
+    "reading": "たまに",
+    "meaning_en": "occasionally; once in a while; now and then"
+  },
+  {
+    "rank": 429,
+    "word": "乾く",
+    "reading": "かわく",
+    "meaning_en": "to get dry"
+  },
+  {
+    "rank": 430,
+    "word": "景色",
+    "reading": "けしき",
+    "meaning_en": "scenery; scene; landscape"
+  },
+  {
+    "rank": 431,
+    "word": "ガス",
+    "reading": "ガス",
+    "meaning_en": "gas (as a fuel)"
+  },
+  {
+    "rank": 432,
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "meaning_en": "sandwich"
+  },
+  {
+    "rank": 433,
+    "word": "チェック",
+    "reading": "チェック",
+    "meaning_en": "check; inspection; examination; looking over; scrutinizing; check (pattern); plaid"
+  },
+  {
+    "rank": 434,
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaning_en": "polite; courteous; civil"
+  },
+  {
+    "rank": 435,
+    "word": "鳴る",
+    "reading": "なる",
+    "meaning_en": "to sound; to ring; to resound; to echo; to roar; to rumble"
+  },
+  {
+    "rank": 436,
+    "word": "細かい",
+    "reading": "こまかい",
+    "meaning_en": "small"
+  },
+  {
+    "rank": 437,
+    "word": "着物",
+    "reading": "きもの",
+    "meaning_en": "kimono; Japanese traditional clothing (esp. full-length)"
+  },
+  {
+    "rank": 438,
+    "word": "ずいぶん",
+    "reading": "ずいぶん",
+    "meaning_en": "very; extremely; surprisingly; fairly; quite; considerably; awfully; terribly"
+  },
+  {
+    "rank": 439,
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "meaning_en": "to move (house); to change residence"
+  },
+  {
+    "rank": 440,
+    "word": "喧嘩",
+    "reading": "けんか",
+    "meaning_en": "quarrel; brawl; fight; squabble; scuffle; argument"
+  },
+  {
+    "rank": 441,
+    "word": "謝る",
+    "reading": "あやまる",
+    "meaning_en": "to apologize (apologise)"
+  },
+  {
+    "rank": 442,
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "meaning_en": "(finger) ring"
+  },
+  {
+    "rank": 443,
+    "word": "昼間",
+    "reading": "ひるま",
+    "meaning_en": "daytime; during the day; time from sunrise until sunset; diurnal period"
+  },
+  {
+    "rank": 444,
+    "word": "字",
+    "reading": "じ",
+    "meaning_en": "handwriting; penmanship; character (esp. kanji); letter; written text"
+  },
+  {
+    "rank": 445,
+    "word": "暮れる",
+    "reading": "くれる",
+    "meaning_en": "to get dark; to grow dark"
+  },
+  {
+    "rank": 446,
+    "word": "役に立つ",
+    "reading": "やくにたつ",
+    "meaning_en": "to be helpful; to be useful"
+  },
+  {
+    "rank": 447,
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "meaning_en": "judo"
+  },
+  {
+    "rank": 448,
+    "word": "公務員",
+    "reading": "こうむいん",
+    "meaning_en": "public employee; government employee; public-sector worker; public servant; civil servant"
+  },
+  {
+    "rank": 449,
+    "word": "大分",
+    "reading": "だいぶ",
+    "meaning_en": "considerably; greatly; a lot"
+  },
+  {
+    "rank": 450,
+    "word": "大体",
+    "reading": "だいたい",
+    "meaning_en": "generally; on the whole; mostly; almost; nearly; approximately; roughly; about"
+  },
+  {
+    "rank": 451,
+    "word": "発音",
+    "reading": "はつおん",
+    "meaning_en": "pronunciation"
+  },
+  {
+    "rank": 452,
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "meaning_en": "toy"
+  },
+  {
+    "rank": 453,
+    "word": "塗る",
+    "reading": "ぬる",
+    "meaning_en": "to paint; to spread; to plaster; to apply (cream, lotion); to smear; to lacquer; to varnish; to put up (wallpaper)"
+  },
+  {
+    "rank": 454,
+    "word": "西洋",
+    "reading": "せいよう",
+    "meaning_en": "the West; the Occident; Western countries"
+  },
+  {
+    "rank": 455,
+    "word": "申し上げる",
+    "reading": "もうしあげる",
+    "meaning_en": "to say; to tell; to state; to express; to offer; to extend (greetings, congratulations, etc.)"
+  },
+  {
+    "rank": 456,
+    "word": "のど",
+    "reading": "のど",
+    "meaning_en": "throat"
+  },
+  {
+    "rank": 457,
+    "word": "割れる",
+    "reading": "われる",
+    "meaning_en": "to break; to be smashed"
+  },
+  {
+    "rank": 458,
+    "word": "さっき",
+    "reading": "さっき",
+    "meaning_en": "a short while ago; a moment ago; just now; some time ago"
+  },
+  {
+    "rank": 459,
+    "word": "踊り",
+    "reading": "おどり",
+    "meaning_en": "dancing; dance"
+  },
+  {
+    "rank": 460,
+    "word": "治る",
+    "reading": "なおる",
+    "meaning_en": "to get better; to get well; to recover (from an illness); to be cured; to be restored; to heal"
+  },
+  {
+    "rank": 461,
+    "word": "挨拶",
+    "reading": "あいさつ",
+    "meaning_en": "greeting; greetings; salutation; salute; polite set phrase used when meeting or parting from someone"
+  },
+  {
+    "rank": 462,
+    "word": "承知",
+    "reading": "しょうち",
+    "meaning_en": "acceptance; consent; assent; agreement; compliance; acknowledgment; acknowledgement; knowledge; awareness"
+  },
+  {
+    "rank": 463,
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meaning_en": "drawer"
+  },
+  {
+    "rank": 464,
+    "word": "遠慮",
+    "reading": "えんりょ",
+    "meaning_en": "reserve; constraint; restraint; modesty; diffidence; hesitation; holding back; discretion; tact; thoughtfulness"
+  },
+  {
+    "rank": 465,
+    "word": "眠い",
+    "reading": "ねむい",
+    "meaning_en": "sleepy; drowsy; somnolent"
+  },
+  {
+    "rank": 466,
+    "word": "別れる",
+    "reading": "わかれる",
+    "meaning_en": "to separate (of a couple); to break up; to divorce; to part (usu. of people); to part from; to part with; to be apart from"
+  },
+  {
+    "rank": 467,
+    "word": "飾る",
+    "reading": "かざる",
+    "meaning_en": "to decorate; to ornament; to adorn"
+  },
+  {
+    "rank": 468,
+    "word": "隅",
+    "reading": "すみ",
+    "meaning_en": "corner; nook; recess"
+  },
+  {
+    "rank": 469,
+    "word": "捕まえる",
+    "reading": "つかまえる",
+    "meaning_en": "to catch; to capture; to arrest; to seize; to restrain"
+  },
+  {
+    "rank": 470,
+    "word": "品物",
+    "reading": "しなもの",
+    "meaning_en": "article; item; thing; goods; wares"
+  },
+  {
+    "rank": 471,
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meaning_en": "exhibition"
+  },
+  {
+    "rank": 472,
+    "word": "下がる",
+    "reading": "さがる",
+    "meaning_en": "to come down; to go down; to fall; to drop; to sink; to get lower"
+  },
+  {
+    "rank": 473,
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "meaning_en": "foodstuff; groceries"
+  },
+  {
+    "rank": 474,
+    "word": "カーテン",
+    "reading": "カーテン",
+    "meaning_en": "curtain; curtains"
+  },
+  {
+    "rank": 475,
+    "word": "アフリカ",
+    "reading": "アフリカ",
+    "meaning_en": "Africa"
+  },
+  {
+    "rank": 476,
+    "word": "どんどん",
+    "reading": "どんどん",
+    "meaning_en": "drumming (noise); beating; pounding; banging; booming; stamping"
+  },
+  {
+    "rank": 477,
+    "word": "痩せる",
+    "reading": "やせる",
+    "meaning_en": "to become thin; to lose weight; to slim"
+  },
+  {
+    "rank": 478,
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "meaning_en": "university student; college student"
+  },
+  {
+    "rank": 479,
+    "word": "地理",
+    "reading": "ちり",
+    "meaning_en": "geography"
+  },
+  {
+    "rank": 480,
+    "word": "見物",
+    "reading": "けんぶつ",
+    "meaning_en": "sightseeing; watching; viewing"
+  },
+  {
+    "rank": 481,
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "meaning_en": "conference room; council room"
+  },
+  {
+    "rank": 482,
+    "word": "文法",
+    "reading": "ぶんぽう",
+    "meaning_en": "grammar"
+  },
+  {
+    "rank": 483,
+    "word": "太る",
+    "reading": "ふとる",
+    "meaning_en": "to put on weight; to gain weight; to grow fat; to get stout"
+  },
+  {
+    "rank": 484,
+    "word": "支度",
+    "reading": "したく",
+    "meaning_en": "preparation; arrangements"
+  },
+  {
+    "rank": 485,
+    "word": "受付",
+    "reading": "うけつけ",
+    "meaning_en": "reception (desk); information desk; receptionist; information clerk"
+  },
+  {
+    "rank": 486,
+    "word": "苦い",
+    "reading": "にがい",
+    "meaning_en": "bitter (taste)"
+  },
+  {
+    "rank": 487,
+    "word": "布団",
+    "reading": "ふとん",
+    "meaning_en": "futon; Japanese bedding consisting of a mattress and a duvet"
+  },
+  {
+    "rank": 488,
+    "word": "捨てる",
+    "reading": "すてる",
+    "meaning_en": "to throw away; to cast away; to dump; to discard"
+  },
+  {
+    "rank": 489,
+    "word": "回る",
+    "reading": "まわる",
+    "meaning_en": "to turn; to rotate; to revolve; to spin; to go around; to circle; to revolve around; to orbit"
+  },
+  {
+    "rank": 490,
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "meaning_en": "to make noise; to make racket; to be noisy"
+  },
+  {
+    "rank": 491,
+    "word": "汽車",
+    "reading": "きしゃ",
+    "meaning_en": "steam locomotive; steam train"
+  },
+  {
+    "rank": 492,
+    "word": "それほど",
+    "reading": "それほど",
+    "meaning_en": "to that degree; to that extent; that much"
+  },
+  {
+    "rank": 493,
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "meaning_en": "gasoline; petrol"
+  },
+  {
+    "rank": 494,
+    "word": "この間",
+    "reading": "このあいだ",
+    "meaning_en": "the other day; lately; recently; during this period"
+  },
+  {
+    "rank": 495,
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "meaning_en": "injection; jab; shot"
+  },
+  {
+    "rank": 496,
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "meaning_en": "knowing; being aware (of)"
+  },
+  {
+    "rank": 497,
+    "word": "足りる",
+    "reading": "たりる",
+    "meaning_en": "to be sufficient; to be enough"
+  },
+  {
+    "rank": 498,
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaning_en": "lonely (e.g. person, feeling); lonesome; forlorn"
+  },
+  {
+    "rank": 499,
+    "word": "片付ける",
+    "reading": "かたづける",
+    "meaning_en": "to put in order; to tidy up; to clean up; to put away; to clear away"
+  },
+  {
+    "rank": 500,
+    "word": "坂",
+    "reading": "さか",
+    "meaning_en": "slope; incline; hill"
+  },
+  {
+    "rank": 501,
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "meaning_en": "glove; mitten; mitt"
+  },
+  {
+    "rank": 502,
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "meaning_en": "laboratory"
+  },
+  {
+    "rank": 503,
+    "word": "お金持ち",
+    "reading": "おかねもち",
+    "meaning_en": "rich person; wealthy person"
+  },
+  {
+    "rank": 504,
+    "word": "アジア",
+    "reading": "アジア",
+    "meaning_en": "Asia"
+  },
+  {
+    "rank": 505,
+    "word": "お宅",
+    "reading": "おたく",
+    "meaning_en": "your house; your home; your family"
+  },
+  {
+    "rank": 506,
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "meaning_en": "to shake; to sway; to rock; to swing; to tremble; to jolt; to pitch; to roll; to flicker"
+  },
+  {
+    "rank": 507,
+    "word": "旅館",
+    "reading": "りょかん",
+    "meaning_en": "ryokan; traditional Japanese inn"
+  },
+  {
+    "rank": 508,
+    "word": "辞典",
+    "reading": "じてん",
+    "meaning_en": "dictionary; lexicon"
+  },
+  {
+    "rank": 509,
+    "word": "または",
+    "reading": "または",
+    "meaning_en": "or; either ... or ..."
+  },
+  {
+    "rank": 510,
+    "word": "硬い",
+    "reading": "かたい",
+    "meaning_en": "hard; solid; tough"
+  },
+  {
+    "rank": 511,
+    "word": "電報",
+    "reading": "でんぽう",
+    "meaning_en": "telegram"
+  },
+  {
+    "rank": 512,
+    "word": "踏む",
+    "reading": "ふむ",
+    "meaning_en": "to step on; to tread on; to trample on"
+  },
+  {
+    "rank": 513,
+    "word": "屋上",
+    "reading": "おくじょう",
+    "meaning_en": "rooftop"
+  },
+  {
+    "rank": 514,
+    "word": "褒める",
+    "reading": "ほめる",
+    "meaning_en": "to praise; to commend; to compliment; to speak well of; to speak highly of"
+  },
+  {
+    "rank": 515,
+    "word": "講堂",
+    "reading": "こうどう",
+    "meaning_en": "auditorium; lecture hall"
+  },
+  {
+    "rank": 516,
+    "word": "天気予報",
+    "reading": "てんきよほう",
+    "meaning_en": "weather forecast; weather report"
+  },
+  {
+    "rank": 517,
+    "word": "サラダ",
+    "reading": "サラダ",
+    "meaning_en": "salad"
+  },
+  {
+    "rank": 518,
+    "word": "アルコール",
+    "reading": "アルコール",
+    "meaning_en": "alcoholic drink; alcohol; alcohol"
+  },
+  {
+    "rank": 519,
+    "word": "なるほど",
+    "reading": "なるほど",
+    "meaning_en": "I see; that's right; indeed"
+  },
+  {
+    "rank": 520,
+    "word": "折れる",
+    "reading": "おれる",
+    "meaning_en": "to break; to be broken; to snap; to fracture"
+  },
+  {
+    "rank": 521,
+    "word": "絹",
+    "reading": "きぬ",
+    "meaning_en": "silk"
+  },
+  {
+    "rank": 522,
+    "word": "下着",
+    "reading": "したぎ",
+    "meaning_en": "underwear; undergarment; underclothes; lingerie"
+  },
+  {
+    "rank": 523,
+    "word": "触る",
+    "reading": "さわる",
+    "meaning_en": "to touch; to feel; to handle"
+  },
+  {
+    "rank": 524,
+    "word": "小鳥",
+    "reading": "ことり",
+    "meaning_en": "small bird; little bird"
+  },
+  {
+    "rank": 525,
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaning_en": "(indoor) heating"
+  },
+  {
+    "rank": 526,
+    "word": "ひげ",
+    "reading": "ひげ",
+    "meaning_en": "moustache; mustache; beard; whiskers; sideburns; facial hair"
+  },
+  {
+    "rank": 527,
+    "word": "退院",
+    "reading": "たいいん",
+    "meaning_en": "leaving hospital; discharge from hospital"
+  },
+  {
+    "rank": 528,
+    "word": "伺う",
+    "reading": "うかがう",
+    "meaning_en": "to call on someone; to call at a place; to pay a visit; to wait on someone; to ask; to inquire"
+  },
+  {
+    "rank": 529,
+    "word": "特急",
+    "reading": "とっきゅう",
+    "meaning_en": "limited express (train for which a limited-express ticket is required)"
+  },
+  {
+    "rank": 530,
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "meaning_en": "eraser; rubber"
+  },
+  {
+    "rank": 531,
+    "word": "冷える",
+    "reading": "ひえる",
+    "meaning_en": "to grow cold; to get chilly; to cool down"
+  },
+  {
+    "rank": 532,
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "meaning_en": "soft; tender; supple; flexible; limber; limp"
+  },
+  {
+    "rank": 533,
+    "word": "折る",
+    "reading": "おる",
+    "meaning_en": "to break; to fracture; to break off; to snap off; to pick (e.g. flowers)"
+  },
+  {
+    "rank": 534,
+    "word": "ステーキ",
+    "reading": "ステーキ",
+    "meaning_en": "steak"
+  },
+  {
+    "rank": 535,
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "meaning_en": "(not) at all; (not) a bit; (not) in the least; (not) in the slightest"
+  },
+  {
+    "rank": 536,
+    "word": "汚れる",
+    "reading": "よごれる",
+    "meaning_en": "to get dirty; to become dirty"
+  },
+  {
+    "rank": 537,
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "meaning_en": "to get wet"
+  },
+  {
+    "rank": 538,
+    "word": "花見",
+    "reading": "はなみ",
+    "meaning_en": "cherry blossom viewing; flower viewing"
+  },
+  {
+    "rank": 539,
+    "word": "畳",
+    "reading": "たたみ",
+    "meaning_en": "tatami mat; Japanese straw floor coverings"
+  },
+  {
+    "rank": 540,
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "meaning_en": "dentist"
+  },
+  {
+    "rank": 541,
+    "word": "滑る",
+    "reading": "すべる",
+    "meaning_en": "to slide; to glide; to skate; to ski"
+  },
+  {
+    "rank": 542,
+    "word": "参る",
+    "reading": "まいる",
+    "meaning_en": "to go; to come"
+  },
+  {
+    "rank": 543,
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "meaning_en": "rare; uncommon; unusual; curious"
+  },
+  {
+    "rank": 544,
+    "word": "冷房",
+    "reading": "れいぼう",
+    "meaning_en": "air conditioning; air cooling"
+  },
+  {
+    "rank": 545,
+    "word": "ソフト",
+    "reading": "ソフト",
+    "meaning_en": "soft"
+  },
+  {
+    "rank": 546,
+    "word": "飛行場",
+    "reading": "ひこうじょう",
+    "meaning_en": "airfield; airport; aerodrome"
+  },
+  {
+    "rank": 547,
+    "word": "ごみ",
+    "reading": "ごみ",
+    "meaning_en": "rubbish; trash; garbage; refuse; litter"
+  },
+  {
+    "rank": 548,
+    "word": "乗り換える",
+    "reading": "のりかえる",
+    "meaning_en": "to transfer (trains); to change (bus, train)"
+  },
+  {
+    "rank": 549,
+    "word": "申す",
+    "reading": "もうす",
+    "meaning_en": "to say; to be called"
+  },
+  {
+    "rank": 550,
+    "word": "投げる",
+    "reading": "なげる",
+    "meaning_en": "to throw; to hurl; to fling; to toss; to cast"
+  },
+  {
+    "rank": 551,
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "meaning_en": "to say; to speak; to tell"
+  },
+  {
+    "rank": 552,
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "meaning_en": "sleeping in late; oversleeping"
+  },
+  {
+    "rank": 553,
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "meaning_en": "word processor"
+  },
+  {
+    "rank": 554,
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meaning_en": "express (train)"
+  },
+  {
+    "rank": 555,
+    "word": "お礼",
+    "reading": "おれい",
+    "meaning_en": "thanks; gratitude"
+  },
+  {
+    "rank": 556,
+    "word": "電灯",
+    "reading": "でんとう",
+    "meaning_en": "electric light"
+  },
+  {
+    "rank": 557,
+    "word": "焼ける",
+    "reading": "やける",
+    "meaning_en": "to burn; to burn down; to go down in flames"
+  },
+  {
+    "rank": 558,
+    "word": "この頃",
+    "reading": "このごろ",
+    "meaning_en": "these days; nowadays; now; at present; recently; lately"
+  },
+  {
+    "rank": 559,
+    "word": "いじめる",
+    "reading": "いじめる",
+    "meaning_en": "to ill-treat; to bully; to torment; to pick on; to tease; to be cruel to; to persecute"
+  },
+  {
+    "rank": 560,
+    "word": "届ける",
+    "reading": "とどける",
+    "meaning_en": "to deliver; to forward; to send"
+  },
+  {
+    "rank": 561,
+    "word": "下宿",
+    "reading": "げしゅく",
+    "meaning_en": "boarding; lodging; board and lodging; room and board"
+  },
+  {
+    "rank": 562,
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "meaning_en": "to eat; to drink"
+  },
+  {
+    "rank": 563,
+    "word": "漬ける",
+    "reading": "つける",
+    "meaning_en": "to soak (in); to steep; to dip; to dunk"
+  },
+  {
+    "rank": 564,
+    "word": "祈る",
+    "reading": "いのる",
+    "meaning_en": "to pray; to say a prayer; to say grace; to wish; to hope"
+  },
+  {
+    "rank": 565,
+    "word": "億",
+    "reading": "おく",
+    "meaning_en": "hundred million; 100,000,000; 10^8"
+  },
+  {
+    "rank": 566,
+    "word": "高等学校",
+    "reading": "こうとうがっこう",
+    "meaning_en": "senior high school; high school"
+  },
+  {
+    "rank": 567,
+    "word": "まじめ",
+    "reading": "まじめ",
+    "meaning_en": "serious; earnest; sober; grave"
+  },
+  {
+    "rank": 568,
+    "word": "寄る",
+    "reading": "よる",
+    "meaning_en": "to stop by (while on one's way to another place); to drop by; to make a short visit; to approach; to draw near; to come near; to be close to"
+  },
+  {
+    "rank": 569,
+    "word": "ジャム",
+    "reading": "ジャム",
+    "meaning_en": "jam"
+  },
+  {
+    "rank": 570,
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "meaning_en": "part-time job; side job"
+  },
+  {
+    "rank": 571,
+    "word": "なるべく",
+    "reading": "なるべく",
+    "meaning_en": "as (much) as possible; as (much) as one can; wherever practicable; if possible"
+  },
+  {
+    "rank": 572,
+    "word": "ハンドバッグ",
+    "reading": "ハンドバッグ",
+    "meaning_en": "handbag; purse"
+  },
+  {
+    "rank": 573,
+    "word": "ぶどう",
+    "reading": "ぶどう",
+    "meaning_en": "grape; grapevine"
+  },
+  {
+    "rank": 574,
+    "word": "拾う",
+    "reading": "ひろう",
+    "meaning_en": "to pick up; to gather"
+  },
+  {
+    "rank": 575,
+    "word": "取り替える",
+    "reading": "とりかえる",
+    "meaning_en": "to exchange; to swap; to barter; to trade"
+  },
+  {
+    "rank": 576,
+    "word": "光る",
+    "reading": "ひかる",
+    "meaning_en": "to shine; to glitter; to be bright"
+  },
+  {
+    "rank": 577,
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "meaning_en": "to give; to present; to offer"
+  },
+  {
+    "rank": 578,
+    "word": "用事",
+    "reading": "ようじ",
+    "meaning_en": "business; things to do; engagement; errand; affairs"
+  },
+  {
+    "rank": 579,
+    "word": "乗り物",
+    "reading": "のりもの",
+    "meaning_en": "vehicle; conveyance; (means of) transport"
+  },
+  {
+    "rank": 580,
+    "word": "家内",
+    "reading": "かない",
+    "meaning_en": "(my) wife"
+  },
+  {
+    "rank": 581,
+    "word": "引き出す",
+    "reading": "ひきだす",
+    "meaning_en": "to pull out; to take out; to draw out; to withdraw (money); to draw"
+  },
+  {
+    "rank": 582,
+    "word": "お祝い",
+    "reading": "おいわい",
+    "meaning_en": "congratulation; congratulations; celebration; festival"
+  },
+  {
+    "rank": 583,
+    "word": "お土産",
+    "reading": "おみやげ",
+    "meaning_en": "local specialty or souvenir bought as a gift while traveling (travelling)"
+  },
+  {
+    "rank": 584,
+    "word": "釣る",
+    "reading": "つる",
+    "meaning_en": "to fish; to angle; to catch"
+  },
+  {
+    "rank": 585,
+    "word": "不便",
+    "reading": "ふべん",
+    "meaning_en": "inconvenience; inexpediency; unhandiness"
+  },
+  {
+    "rank": 586,
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "meaning_en": "lunch break; noon recess; noon rest period"
+  },
+  {
+    "rank": 587,
+    "word": "写す",
+    "reading": "うつす",
+    "meaning_en": "to copy; to duplicate; to reproduce; to trace; to transcribe"
+  },
+  {
+    "rank": 588,
+    "word": "沸く",
+    "reading": "わく",
+    "meaning_en": "to grow hot (e.g. water); to boil"
+  },
+  {
+    "rank": 589,
+    "word": "移る",
+    "reading": "うつる",
+    "meaning_en": "to move (to another place or state); to change (e.g. of state, affiliation, scenery, etc.); to be transferred"
+  },
+  {
+    "rank": 590,
+    "word": "植える",
+    "reading": "うえる",
+    "meaning_en": "to plant; to grow; to raise"
+  },
+  {
+    "rank": 591,
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "meaning_en": "motorcycle; motorbike"
+  },
+  {
+    "rank": 592,
+    "word": "お嬢さん",
+    "reading": "おじょうさん",
+    "meaning_en": "(another's) daughter; young lady"
+  },
+  {
+    "rank": 593,
+    "word": "知らせる",
+    "reading": "しらせる",
+    "meaning_en": "to notify; to advise; to inform"
+  },
+  {
+    "rank": 594,
+    "word": "テキスト",
+    "reading": "テキスト",
+    "meaning_en": "textbook; text"
+  },
+  {
+    "rank": 595,
+    "word": "木綿",
+    "reading": "もめん",
+    "meaning_en": "cotton (material)"
+  },
+  {
+    "rank": 596,
+    "word": "けれど",
+    "reading": "けれど",
+    "meaning_en": "but; however; although"
+  },
+  {
+    "rank": 597,
+    "word": "沸かす",
+    "reading": "わかす",
+    "meaning_en": "to boil; to heat (a liquid); to prepare (a bath, hot drink)"
+  },
+  {
+    "rank": 598,
+    "word": "足す",
+    "reading": "たす",
+    "meaning_en": "to add (numbers)"
+  },
+  {
+    "rank": 599,
+    "word": "拝見",
+    "reading": "はいけん",
+    "meaning_en": "seeing; looking at"
+  },
+  {
+    "rank": 600,
+    "word": "味噌",
+    "reading": "みそ",
+    "meaning_en": "miso; fermented condiment usu. made from soybeans"
+  },
+  {
+    "rank": 601,
+    "word": "ファックス",
+    "reading": "ファックス",
+    "meaning_en": "fax; facsimile"
+  },
+  {
+    "rank": 602,
+    "word": "ガソリンスタンド",
+    "reading": "ガソリンスタンド",
+    "meaning_en": "gas station; petrol station; filling station"
+  },
+  {
+    "rank": 603,
+    "word": "パート",
+    "reading": "パート",
+    "meaning_en": "part-time (work); part-timer"
+  },
+  {
+    "rank": 604,
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "meaning_en": "lost article; thing left behind"
+  },
+  {
+    "rank": 605,
+    "word": "お見舞い",
+    "reading": "おみまい",
+    "meaning_en": "visit (to someone affected by illness or misfortune); call; inquiry (about someone's health); expression of sympathy"
+  },
+  {
+    "rank": 606,
+    "word": "都",
+    "reading": "と",
+    "meaning_en": "Metropolis (of Tokyo); (Tokyo) Metropolitan District; metropolitan prefecture"
+  },
+  {
+    "rank": 607,
+    "word": "すり",
+    "reading": "すり",
+    "meaning_en": "pickpocket"
+  },
+  {
+    "rank": 608,
+    "word": "泳ぎ方",
+    "reading": "およぎかた",
+    "meaning_en": "way of swimming"
+  },
+  {
+    "rank": 609,
+    "word": "お祭り",
+    "reading": "おまつり",
+    "meaning_en": "festival; feast; carnival; matsuri"
+  },
+  {
+    "rank": 610,
+    "word": "浅い",
+    "reading": "あさい",
+    "meaning_en": "shallow; superficial"
+  },
+  {
+    "rank": 611,
+    "word": "レジ",
+    "reading": "レジ",
+    "meaning_en": "checkout (counter); cashier; (cash) register"
+  },
+  {
+    "rank": 612,
+    "word": "予習",
+    "reading": "よしゅう",
+    "meaning_en": "preparation for a lesson"
+  },
+  {
+    "rank": 613,
+    "word": "ご馳走",
+    "reading": "ごちそう",
+    "meaning_en": "treat (esp. food and drink); entertainment; treating someone (to a meal); taking someone to dinner"
+  },
+  {
+    "rank": 614,
+    "word": "床屋",
+    "reading": "とこや",
+    "meaning_en": "barbershop; barber shop; barber"
+  },
+  {
+    "rank": 615,
+    "word": "アナウンサー",
+    "reading": "アナウンサー",
+    "meaning_en": "announcer; presenter; broadcaster; reporter"
+  },
+  {
+    "rank": 616,
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "meaning_en": "stereo (sound)"
+  },
+  {
+    "rank": 617,
+    "word": "込む",
+    "reading": "こむ",
+    "meaning_en": "to be crowded; to be packed; to be congested; to be thronged (with)"
+  },
+  {
+    "rank": 618,
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "meaning_en": "review (of learned material); revision"
+  },
+  {
+    "rank": 619,
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "meaning_en": "closet (built into the wall, usu. with sliding doors); (built-in) wardrobe"
+  },
+  {
+    "rank": 620,
+    "word": "降り出す",
+    "reading": "ふりだす",
+    "meaning_en": "to begin to rain; to begin to snow"
+  },
+  {
+    "rank": 621,
+    "word": "おつり",
+    "reading": "おつり",
+    "meaning_en": "change (for a purchase)"
+  },
+  {
+    "rank": 622,
+    "word": "しかる",
+    "reading": "しかる",
+    "meaning_en": "to scold; to chide; to rebuke; to reprimand"
+  },
+  {
+    "rank": 623,
+    "word": "おいでになる",
+    "reading": "おいでになる",
+    "meaning_en": "to be"
+  },
+  {
+    "rank": 624,
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "meaning_en": "accessory (fashion); jewelry"
+  },
+  {
+    "rank": 625,
+    "word": "サンダル",
+    "reading": "サンダル",
+    "meaning_en": "sandal"
+  },
+  {
+    "rank": 626,
+    "word": "すっと",
+    "reading": "すっと",
+    "meaning_en": "straight; quickly; directly; all of a sudden"
+  },
+  {
+    "rank": 627,
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "meaning_en": "escalator"
+  },
+  {
+    "rank": 628,
+    "word": "スクリーン",
+    "reading": "スクリーン",
+    "meaning_en": "screen"
+  },
+  {
+    "rank": 629,
+    "word": "再来週",
+    "reading": "さらいしゅう",
+    "meaning_en": "week after next"
+  },
+  {
+    "rank": 630,
+    "word": "再来月",
+    "reading": "さらいげつ",
+    "meaning_en": "month after next"
+  },
+  {
+    "rank": 631,
+    "word": "御主人",
+    "reading": "ごしゅじん",
+    "meaning_en": "your husband; her husband"
+  },
+  {
+    "rank": 632,
+    "word": "ごらんになる",
+    "reading": "ごらんになる",
+    "meaning_en": "to see; to look; to watch"
+  }
+]
