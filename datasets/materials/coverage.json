@@ -1,0 +1,81 @@
+{
+  "words": 2961,
+  "levels": {
+    "N5": 677,
+    "N4": 632,
+    "N3": 1652
+  },
+  "kanji": 1296,
+  "kanji_strokes": 1296,
+  "kanji_radical": 1296,
+  "kanji_on_or_kun": 1296,
+  "word_kanji_occurrences": 3883,
+  "aligned_character_occurrences": 3766,
+  "dictionary_exact_matches": 2849,
+  "pos_jmdict": 2849,
+  "pos_cejc": 2607,
+  "language_review_flagged": 30,
+  "cejc_frequency": 2607,
+  "cejc_unresolved": 354,
+  "web_frequency": 2556,
+  "wikipedia_frequency": 2217,
+  "subtitles_frequency": 1104,
+  "gsd_attested": 2434,
+  "unresolved_cejc_with_other_corpus": 269,
+  "grammar": 280,
+  "grammar_levels": {
+    "N5": 81,
+    "N4": 98,
+    "N3": 101
+  },
+  "grammar_relationships": 234,
+  "conjugation_rule_sets": 14,
+  "conjugation_exception_sets": 8,
+  "conjugated_lexemes": 2312,
+  "conjugated_forms": 33164,
+  "reverse_keys": 32979,
+  "source_pairs": 225832,
+  "additional_relation_types": {
+    "transitivity_correspondence": 56,
+    "jmdict_see_also": 196,
+    "jmdict_antonym": 33,
+    "shared_jmdict_entry": 11,
+    "compound_component_candidate": 706,
+    "homophone": 241,
+    "homograph": 50,
+    "similar_orthography_candidate": 14349,
+    "learning_prerequisite_candidate": 164
+  },
+  "word_score_coverage": {
+    "semantic": 2961,
+    "collocation_gsd": 2434,
+    "transitivity": 111,
+    "shared_kanji": 2961,
+    "cejc": 2607,
+    "web": 2556,
+    "wikipedia": 2217,
+    "subtitles": 1104,
+    "character_exposure": 2486,
+    "reading_support": 2486,
+    "ease_proxy": 2961
+  },
+  "learning_groups": 401,
+  "learning_slots": {
+    "N5": {
+      "slots": 679,
+      "placements": 2031
+    },
+    "N4": {
+      "slots": 634,
+      "placements": 1896
+    },
+    "N3": {
+      "slots": 1654,
+      "placements": 4956
+    },
+    "ALL": {
+      "slots": 2963,
+      "placements": 8883
+    }
+  }
+}

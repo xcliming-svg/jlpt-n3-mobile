@@ -1,0 +1,1159 @@
+{
+  "word_dictionary_unmatched": [
+    "N3:5",
+    "N3:9",
+    "N3:13",
+    "N3:16",
+    "N3:18",
+    "N3:24",
+    "N3:31",
+    "N3:37",
+    "N3:54",
+    "N3:69",
+    "N3:71",
+    "N3:84",
+    "N3:107",
+    "N3:110",
+    "N3:161",
+    "N3:164",
+    "N3:215",
+    "N3:477",
+    "N3:611",
+    "N3:646",
+    "N3:738",
+    "N3:749",
+    "N3:750",
+    "N3:755",
+    "N3:910",
+    "N3:937",
+    "N3:1045",
+    "N3:1075",
+    "N3:1088",
+    "N3:1093",
+    "N3:1223",
+    "N3:1349",
+    "N3:1491",
+    "N3:1493",
+    "N3:1528",
+    "N3:1538",
+    "N3:1584",
+    "N3:1628",
+    "N3:1641",
+    "N3:1643",
+    "N3:1647",
+    "N4:3",
+    "N4:11",
+    "N4:12",
+    "N4:29",
+    "N4:54",
+    "N4:79",
+    "N4:165",
+    "N4:177",
+    "N4:185",
+    "N4:198",
+    "N4:199",
+    "N4:202",
+    "N4:208",
+    "N4:245",
+    "N4:259",
+    "N4:269",
+    "N4:270",
+    "N4:288",
+    "N4:295",
+    "N4:364",
+    "N4:374",
+    "N4:417",
+    "N4:433",
+    "N4:494",
+    "N4:514",
+    "N4:528",
+    "N4:537",
+    "N4:558",
+    "N4:613",
+    "N4:614",
+    "N5:2",
+    "N5:4",
+    "N5:6",
+    "N5:25",
+    "N5:48",
+    "N5:56",
+    "N5:65",
+    "N5:107",
+    "N5:138",
+    "N5:155",
+    "N5:206",
+    "N5:217",
+    "N5:237",
+    "N5:243",
+    "N5:245",
+    "N5:296",
+    "N5:319",
+    "N5:339",
+    "N5:379",
+    "N5:391",
+    "N5:394",
+    "N5:417",
+    "N5:444",
+    "N5:471",
+    "N5:488",
+    "N5:507",
+    "N5:510",
+    "N5:519",
+    "N5:539",
+    "N5:542",
+    "N5:562",
+    "N5:572",
+    "N5:577",
+    "N5:603",
+    "N5:620",
+    "N5:623",
+    "N5:629",
+    "N5:631",
+    "N5:662",
+    "N5:666",
+    "N5:676"
+  ],
+  "pos_unresolved": [
+    "N3:16",
+    "N3:107",
+    "N3:161",
+    "N3:215",
+    "N3:477",
+    "N3:749",
+    "N3:750",
+    "N3:1349",
+    "N4:165",
+    "N4:613",
+    "N5:107",
+    "N5:577",
+    "N5:620",
+    "N5:662",
+    "N5:676"
+  ],
+  "source_review_required": [
+    "N3:2",
+    "N3:24",
+    "N3:290",
+    "N3:447",
+    "N3:546",
+    "N3:586",
+    "N3:707",
+    "N3:899",
+    "N3:1200",
+    "N3:1304",
+    "N3:1444",
+    "N3:1541",
+    "N3:1636",
+    "N3:1647",
+    "N3:1652",
+    "N4:9",
+    "N4:131",
+    "N4:259",
+    "N4:476",
+    "N4:545",
+    "N4:623",
+    "N5:23",
+    "N5:36",
+    "N5:37",
+    "N5:141",
+    "N5:421",
+    "N5:478",
+    "N5:608",
+    "N5:612",
+    "N5:677"
+  ],
+  "unresolved_character_readings": [
+    {
+      "word_id": "N3:246",
+      "position": 0,
+      "kanji_id": "K:辛",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N3:602",
+      "position": 0,
+      "kanji_id": "K:微",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:602",
+      "position": 1,
+      "kanji_id": "K:笑",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:616",
+      "position": 0,
+      "kanji_id": "K:従",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:616",
+      "position": 1,
+      "kanji_id": "K:兄",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:616",
+      "position": 2,
+      "kanji_id": "K:弟",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:708",
+      "position": 0,
+      "kanji_id": "K:手",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:708",
+      "position": 1,
+      "kanji_id": "K:伝",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:748",
+      "position": 0,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:748",
+      "position": 1,
+      "kanji_id": "K:本",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:749",
+      "position": 0,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:749",
+      "position": 1,
+      "kanji_id": "K:本",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:851",
+      "position": 0,
+      "kanji_id": "K:博",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:851",
+      "position": 1,
+      "kanji_id": "K:士",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1168",
+      "position": 0,
+      "kanji_id": "K:芝",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1168",
+      "position": 1,
+      "kanji_id": "K:生",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1223",
+      "position": 0,
+      "kanji_id": "K:可",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N3:1223",
+      "position": 1,
+      "kanji_id": "K:愛",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N3:1268",
+      "position": 0,
+      "kanji_id": "K:真",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N3:1268",
+      "position": 2,
+      "kanji_id": "K:赤",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N3:1319",
+      "position": 0,
+      "kanji_id": "K:土",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1319",
+      "position": 1,
+      "kanji_id": "K:産",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1461",
+      "position": 0,
+      "kanji_id": "K:真",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1461",
+      "position": 1,
+      "kanji_id": "K:似",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1495",
+      "position": 0,
+      "kanji_id": "K:迷",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1495",
+      "position": 1,
+      "kanji_id": "K:子",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1516",
+      "position": 0,
+      "kanji_id": "K:梅",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1516",
+      "position": 1,
+      "kanji_id": "K:雨",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1575",
+      "position": 0,
+      "kanji_id": "K:一",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1575",
+      "position": 1,
+      "kanji_id": "K:人",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1575",
+      "position": 2,
+      "kanji_id": "K:一",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1575",
+      "position": 3,
+      "kanji_id": "K:人",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N3:1602",
+      "position": 0,
+      "kanji_id": "K:連",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N4:64",
+      "position": 0,
+      "kanji_id": "K:息",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:64",
+      "position": 1,
+      "kanji_id": "K:子",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:94",
+      "position": 0,
+      "kanji_id": "K:明",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:94",
+      "position": 1,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:282",
+      "position": 0,
+      "kanji_id": "K:手",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:282",
+      "position": 1,
+      "kanji_id": "K:伝",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:296",
+      "position": 0,
+      "kanji_id": "K:上",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N4:315",
+      "position": 0,
+      "kanji_id": "K:田",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:315",
+      "position": 1,
+      "kanji_id": "K:舎",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:381",
+      "position": 0,
+      "kanji_id": "K:決",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N4:430",
+      "position": 0,
+      "kanji_id": "K:景",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:430",
+      "position": 1,
+      "kanji_id": "K:色",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:530",
+      "position": 0,
+      "kanji_id": "K:消",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N4:583",
+      "position": 1,
+      "kanji_id": "K:土",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:583",
+      "position": 2,
+      "kanji_id": "K:産",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:595",
+      "position": 0,
+      "kanji_id": "K:木",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:595",
+      "position": 1,
+      "kanji_id": "K:綿",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N4:600",
+      "position": 0,
+      "kanji_id": "K:味",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N4:600",
+      "position": 1,
+      "kanji_id": "K:噌",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:7",
+      "position": 0,
+      "kanji_id": "K:行",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:48",
+      "position": 0,
+      "kanji_id": "K:其",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:48",
+      "position": 1,
+      "kanji_id": "K:処",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:54",
+      "position": 0,
+      "kanji_id": "K:今",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:54",
+      "position": 1,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:58",
+      "position": 0,
+      "kanji_id": "K:部",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:58",
+      "position": 1,
+      "kanji_id": "K:屋",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:63",
+      "position": 0,
+      "kanji_id": "K:一",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:63",
+      "position": 1,
+      "kanji_id": "K:人",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:69",
+      "position": 0,
+      "kanji_id": "K:二",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:69",
+      "position": 1,
+      "kanji_id": "K:人",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:86",
+      "position": 0,
+      "kanji_id": "K:付",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:119",
+      "position": 0,
+      "kanji_id": "K:明",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:119",
+      "position": 1,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:136",
+      "position": 0,
+      "kanji_id": "K:今",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:136",
+      "position": 1,
+      "kanji_id": "K:年",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:158",
+      "position": 0,
+      "kanji_id": "K:昨",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:158",
+      "position": 1,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:185",
+      "position": 0,
+      "kanji_id": "K:来",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:211",
+      "position": 0,
+      "kanji_id": "K:時",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:211",
+      "position": 1,
+      "kanji_id": "K:計",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:237",
+      "position": 0,
+      "kanji_id": "K:一",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:237",
+      "position": 1,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:303",
+      "position": 0,
+      "kanji_id": "K:切",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:305",
+      "position": 0,
+      "kanji_id": "K:風",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:305",
+      "position": 1,
+      "kanji_id": "K:邪",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:313",
+      "position": 0,
+      "kanji_id": "K:上",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:313",
+      "position": 1,
+      "kanji_id": "K:手",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:318",
+      "position": 0,
+      "kanji_id": "K:大",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:318",
+      "position": 1,
+      "kanji_id": "K:人",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:397",
+      "position": 0,
+      "kanji_id": "K:一",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:397",
+      "position": 1,
+      "kanji_id": "K:昨",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:397",
+      "position": 2,
+      "kanji_id": "K:年",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:400",
+      "position": 0,
+      "kanji_id": "K:痛",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:412",
+      "position": 0,
+      "kanji_id": "K:昨",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:412",
+      "position": 1,
+      "kanji_id": "K:夜",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:433",
+      "position": 0,
+      "kanji_id": "K:今",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:433",
+      "position": 1,
+      "kanji_id": "K:朝",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:460",
+      "position": 0,
+      "kanji_id": "K:暑",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:461",
+      "position": 0,
+      "kanji_id": "K:果",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:461",
+      "position": 1,
+      "kanji_id": "K:物",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:463",
+      "position": 0,
+      "kanji_id": "K:締",
+      "status": "unresolved"
+    },
+    {
+      "word_id": "N5:469",
+      "position": 0,
+      "kanji_id": "K:眼",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:469",
+      "position": 1,
+      "kanji_id": "K:鏡",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:527",
+      "position": 0,
+      "kanji_id": "K:下",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:527",
+      "position": 1,
+      "kanji_id": "K:手",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:612",
+      "position": 0,
+      "kanji_id": "K:二",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:612",
+      "position": 1,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:624",
+      "position": 0,
+      "kanji_id": "K:八",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:624",
+      "position": 1,
+      "kanji_id": "K:百",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:624",
+      "position": 2,
+      "kanji_id": "K:屋",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:629",
+      "position": 0,
+      "kanji_id": "K:明",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:629",
+      "position": 1,
+      "kanji_id": "K:後",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:629",
+      "position": 2,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:646",
+      "position": 0,
+      "kanji_id": "K:一",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:646",
+      "position": 1,
+      "kanji_id": "K:昨",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:646",
+      "position": 2,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:668",
+      "position": 0,
+      "kanji_id": "K:二",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:668",
+      "position": 1,
+      "kanji_id": "K:十",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:668",
+      "position": 2,
+      "kanji_id": "K:日",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:672",
+      "position": 0,
+      "kanji_id": "K:二",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:672",
+      "position": 1,
+      "kanji_id": "K:十",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:672",
+      "position": 2,
+      "kanji_id": "K:歳",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:677",
+      "position": 0,
+      "kanji_id": "K:伯",
+      "status": "group_reading_not_separable"
+    },
+    {
+      "word_id": "N5:677",
+      "position": 1,
+      "kanji_id": "K:母",
+      "status": "group_reading_not_separable"
+    }
+  ],
+  "grammar_register_unspecified": [
+    "G:wa",
+    "G:ga-subject",
+    "G:o",
+    "G:ni-time",
+    "G:ni-destination",
+    "G:ni-location",
+    "G:ni-indirect-object",
+    "G:ni-frequency",
+    "G:e",
+    "G:de-place",
+    "G:de-means",
+    "G:to-and",
+    "G:to-with",
+    "G:ya",
+    "G:ka-or",
+    "G:mo",
+    "G:no",
+    "G:kara-from",
+    "G:made",
+    "G:ka-question",
+    "G:ne",
+    "G:yo",
+    "G:yori",
+    "G:no-hou-ga-yori",
+    "G:to-to-dochira-ga",
+    "G:no-naka-de-ga-ichiban",
+    "G:desu",
+    "G:da",
+    "G:de-wa-arimasen-ja-nai",
+    "G:deshita",
+    "G:masu",
+    "G:masen",
+    "G:mashita",
+    "G:masen-deshita",
+    "G:nai",
+    "G:ta",
+    "G:mashou",
+    "G:mashou-ka",
+    "G:masen-ka",
+    "G:tai",
+    "G:ga-hoshii",
+    "G:o-kudasai",
+    "G:te-kudasai",
+    "G:naide-kudasai",
+    "G:te-mo-ii",
+    "G:te-wa-ikenai",
+    "G:nakereba-naranai-nakute-wa-ikenai",
+    "G:nakute-mo-ii",
+    "G:te-iru",
+    "G:te",
+    "G:te-kara",
+    "G:tari-tari-suru",
+    "G:ta-koto-ga-aru",
+    "G:mae-ni",
+    "G:ato-de",
+    "G:nagara",
+    "G:ni-iku",
+    "G:ga-suki-ga-kirai",
+    "G:ga-jouzu-ga-heta",
+    "G:ga-aru-ga-iru",
+    "G:kara-reason",
+    "G:ga-but",
+    "G:deshou",
+    "G:ku-naru-ni-naru",
+    "G:ni-suru",
+    "G:mada-te-inai",
+    "G:mou-ta",
+    "G:amari-nai",
+    "G:zenzen-nai",
+    "G:dake",
+    "G:kurai-gurai",
+    "G:goro",
+    "G:nani-mo-nai-dare-mo-nai",
+    "G:nani-ka-dare-ka-doko-ka",
+    "G:kono-sono-ano-dono",
+    "G:ku-nai-katta-ku-nakatta",
+    "G:na-na-adjective",
+    "G:kute-de",
+    "G:to-iu-named",
+    "G:ageru-kureru-morau",
+    "G:te-ageru",
+    "G:te-kureru",
+    "G:te-morau",
+    "G:te-kudasaru-te-itadaku",
+    "G:te-iku",
+    "G:te-kuru",
+    "G:te-shimau-chau",
+    "G:te-oku",
+    "G:te-miru",
+    "G:te-aru",
+    "G:toki",
+    "G:aida-aida-ni",
+    "G:sou-da-appearance",
+    "G:sou-da-hearsay",
+    "G:rashii",
+    "G:you-da",
+    "G:mitai",
+    "G:sugiru",
+    "G:kata",
+    "G:chuu-juu",
+    "G:tsumori",
+    "G:yotei",
+    "G:koto-ni-suru",
+    "G:koto-ni-naru",
+    "G:koto-ga-dekiru",
+    "G:eru-rareru-potential",
+    "G:reru-rareru-passive",
+    "G:seru-saseru",
+    "G:serareru-saserareru",
+    "G:ou-you",
+    "G:you-to-omou",
+    "G:e-ro",
+    "G:na-prohibition",
+    "G:nasai",
+    "G:ba",
+    "G:tara",
+    "G:nara",
+    "G:to",
+    "G:te-mo-de-mo",
+    "G:noni-although",
+    "G:noni-purpose",
+    "G:node",
+    "G:te-reason",
+    "G:shi",
+    "G:kedo-keredomo",
+    "G:tame-ni",
+    "G:you-ni",
+    "G:you-ni-suru",
+    "G:you-ni-naru",
+    "G:te-hoshii",
+    "G:tagaru",
+    "G:garu",
+    "G:kamo-shirenai",
+    "G:darou",
+    "G:hazu-da",
+    "G:hazu-ga-nai",
+    "G:n-desu-no-desu",
+    "G:ka-dou-ka",
+    "G:ka-embedded-question",
+    "G:to-omou",
+    "G:to-iu-say",
+    "G:shika-nai",
+    "G:bakari",
+    "G:ta-bakari",
+    "G:tokoro-da",
+    "G:yasui-nikui",
+    "G:hajimeru-owaru-tsuzukeru",
+    "G:dasu",
+    "G:hodo-nai",
+    "G:nakanaka-nai",
+    "G:zutsu",
+    "G:mo-emphasis",
+    "G:made-ni",
+    "G:koto-ga-aru",
+    "G:nai-to-ikenai-nakucha",
+    "G:sasete-kudasai",
+    "G:sonkeigo",
+    "G:kenjougo",
+    "G:o-ni-naru",
+    "G:o-suru",
+    "G:de-gozaimasu",
+    "G:te-mo-kamawanai",
+    "G:no-koto-nominalizer",
+    "G:ba-yokatta",
+    "G:tara-dou",
+    "G:hou-ga-ii",
+    "G:toka-toka",
+    "G:nado",
+    "G:de-mo-suggestion",
+    "G:sa",
+    "G:me",
+    "G:oki-ni",
+    "G:ku-suru-ni-suru",
+    "G:ga-suru",
+    "G:kana-kashira",
+    "G:te-kuremasen-ka-te-itadakemasen-ka",
+    "G:naide",
+    "G:wake-da",
+    "G:wake-de-wa-nai",
+    "G:wake-ga-nai",
+    "G:wake-ni-wa-ikanai",
+    "G:mono-da",
+    "G:mono-de-wa-nai",
+    "G:mono-mon",
+    "G:mono-dakara-mono-de",
+    "G:koto-da",
+    "G:koto-wa-nai",
+    "G:koto-ni-shite-iru",
+    "G:koto-ni-natte-iru",
+    "G:koto-instruction",
+    "G:you-ni-iu-you-ni-tanomu",
+    "G:you-to-suru",
+    "G:sou-ni-nai-sou-mo-nai",
+    "G:ippou-da",
+    "G:ippou-de",
+    "G:ni-taishite",
+    "G:ni-tsuite",
+    "G:ni-yotte-ni-yoru",
+    "G:ni-yoru-to-ni-yoreba",
+    "G:bakari-de-naku",
+    "G:dake-de-naku",
+    "G:mo-ba-mo",
+    "G:rashii-typical-of",
+    "G:ppoi",
+    "G:teki",
+    "G:you-na-you-ni-like",
+    "G:marude-you-da",
+    "G:ni-chigai-nai",
+    "G:ni-kimatte-iru",
+    "G:ki-ga-suru",
+    "G:zu-ni",
+    "G:mama",
+    "G:uchi-ni",
+    "G:tokoro-ni-tokoro-e-tokoro-o",
+    "G:ba-hodo",
+    "G:hodo",
+    "G:kurai-gurai-extent",
+    "G:sae",
+    "G:sae-ba",
+    "G:koso",
+    "G:to-shite",
+    "G:ni-totte",
+    "G:ni-shite-wa",
+    "G:ni-shite-mo",
+    "G:ni-kanshite-ni-kansuru",
+    "G:ni-kurabete",
+    "G:ni-kawatte",
+    "G:kawari-ni",
+    "G:ni-shitagatte",
+    "G:ni-tsurete",
+    "G:to-tomo-ni",
+    "G:tabi-ni",
+    "G:goto-ni",
+    "G:saichuu-ni",
+    "G:tsuide-ni",
+    "G:okage-de",
+    "G:sei-de",
+    "G:ta-totan-ta-totan-ni",
+    "G:tara-ta",
+    "G:tatte-datte",
+    "G:nai-koto-wa-nai",
+    "G:te-shou-ga-nai-te-shikata-ga-nai",
+    "G:te-tamaranai",
+    "G:te-hajimete",
+    "G:te-bakari-iru",
+    "G:ba-ii",
+    "G:baai-wa",
+    "G:to-sureba-to-shitara",
+    "G:to-shite-mo",
+    "G:toka-hearsay",
+    "G:tte",
+    "G:to-iu-koto-da",
+    "G:to-iu-no-wa",
+    "G:to-iu-yori",
+    "G:wari-ni-wari-ni-wa",
+    "G:kuse-ni",
+    "G:kara-ni-kakete",
+    "G:buri",
+    "G:kke",
+    "G:masu-you-ni",
+    "G:furi-o-suru",
+    "G:muki-muke",
+    "G:gachi",
+    "G:gimi",
+    "G:darake",
+    "G:kiru-kirenai",
+    "G:kakeru",
+    "G:au",
+    "G:naosu",
+    "G:zurai",
+    "G:beki-da-beki-de-wa-nai",
+    "G:hodo-wa-nai",
+    "G:shika-nai-no-choice",
+    "G:made-even",
+    "G:tokoro-datta",
+    "G:kara-to-itte",
+    "G:toori-ni-doori-ni",
+    "G:nanka-nante"
+  ],
+  "grammar_linguistic_review": "all editorial translations and source formation, not independently certified",
+  "unavailable": [
+    "true Japanese per-kanji reading token frequency; proxy stored separately",
+    "actual Korean hanja reading token frequency; dictionary type support stored separately",
+    "sense-level Korean and JMdict alignment certification",
+    "all CEJC unresolved frequencies are still unresolved",
+    "true CEJC conversation collocation unavailable",
+    "verified complete synonym/antonym/hypernym/hyponym/semantic taxonomy and learner-confusion outcomes",
+    "some inflection classes/semantic restrictions unverified"
+  ]
+}

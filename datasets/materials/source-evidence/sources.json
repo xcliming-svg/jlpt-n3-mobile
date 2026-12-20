@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "selection": "Filtered source fields only; no examples or sentences; word fields use NFKC and hiragana-normalized exact spelling and reading, unique match; corpus frequencies are surface/lemma counts linked to primary reading, not sense-specific; grammar Korean gloss manual editorial; source SHA values refer to original upstream Git blobs.",
+  "sources": [
+    {
+      "key": "v5",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/vocab-n5.csv",
+      "git_blob_sha": "8c79f0a333db50d0e9c4c2fe735059c356130c57"
+    },
+    {
+      "key": "k5",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/kanji-n5.csv",
+      "git_blob_sha": "4cb26692f2c5cd5a095c21baf1b22dc2ff698441"
+    },
+    {
+      "key": "v4",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/vocab-n4.csv",
+      "git_blob_sha": "0fe0e55cf58e4cbf5c83cebeb4fe4612fc470bab"
+    },
+    {
+      "key": "k4",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/kanji-n4.csv",
+      "git_blob_sha": "4491cb34ad067fd08bf88ec71a68077c9faa24dc"
+    },
+    {
+      "key": "v3",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/vocab-n3.csv",
+      "git_blob_sha": "8e8b9290d31a7c38f309bea62e5ff111665f4a68"
+    },
+    {
+      "key": "k3",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/kanji-n3.csv",
+      "git_blob_sha": "eb9c304bdbeb7832eba3c850770835503de347f4"
+    },
+    {
+      "key": "v2",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/vocab-n2.csv",
+      "git_blob_sha": "e560948b314af9b465fc34b95f290f92de7d0c53"
+    },
+    {
+      "key": "k2",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/kanji-n2.csv",
+      "git_blob_sha": "b714017ebe5a85b65b916352509cb683be545265"
+    },
+    {
+      "key": "v1",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/vocab-n1.csv",
+      "git_blob_sha": "35447f78e562838e1b3c8186f4ea17d711e5d6b5"
+    },
+    {
+      "key": "k1",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/csv/kanji-n1.csv",
+      "git_blob_sha": "e386d4de4b3bfc29f0bc783f0277dd023f40bacf"
+    },
+    {
+      "key": "g5",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/json/grammar/n5.json",
+      "git_blob_sha": "e5ded1777729eb8fa46efe678e4ceb2e06d7148e"
+    },
+    {
+      "key": "g4",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/json/grammar/n4.json",
+      "git_blob_sha": "26657e723483f7395c7dfa90e8d21ea26f887de9"
+    },
+    {
+      "key": "g3",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/json/grammar/n3.json",
+      "git_blob_sha": "af7861ba192e3d019f866dbbe09e488890e7562f"
+    },
+    {
+      "key": "meta",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/data/json/meta.json",
+      "git_blob_sha": "a1cc6d8a0a27ec8dfde8a26ee122778624c86f30"
+    },
+    {
+      "key": "notice",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/NOTICE.md",
+      "git_blob_sha": "e0e961d6ca892fe1d6ea5228a7d51d77ba0e2d11"
+    },
+    {
+      "key": "jkrel",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/cross-refs/word-relations.json",
+      "git_blob_sha": "6844d3e2651197325d18370e0e30e053d426472d"
+    },
+    {
+      "key": "jkconj",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/grammar/conjugations.json",
+      "git_blob_sha": "ece27413c3c05cc97863e144146d8dfa2d18cc21"
+    },
+    {
+      "key": "jkfur",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/enrichment/furigana.json",
+      "git_blob_sha": "0fc57e36d969b0fb6b86d37e9ad27735f922d087"
+    },
+    {
+      "key": "jkgram",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/grammar/grammar.json",
+      "git_blob_sha": "89b16fdec356b00b5d7f991cab04aa58f209e4e5"
+    },
+    {
+      "key": "jkfreq",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/enrichment/frequency-web.json",
+      "git_blob_sha": "08bbd035547ad25f22100d433103a8fe0742f95f"
+    },
+    {
+      "key": "jkwiki",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/enrichment/frequency-wikipedia.json",
+      "git_blob_sha": "7423c820d95761d546e7317fc18d56124ec614bc"
+    },
+    {
+      "key": "jksub",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/enrichment/frequency-subtitles.json",
+      "git_blob_sha": "d49f38e0ee721579d616ea440215d89c7362e7df"
+    },
+    {
+      "key": "jkjoyo",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/core/kanji-joyo.json",
+      "git_blob_sha": "b1bad3d556d0a8509a0c15093c4052eafce374ff"
+    },
+    {
+      "key": "jkjim",
+      "url": "https://github.com/jkindrix/japanese-language-data/blob/main/data/core/kanji-jinmeiyo.json",
+      "git_blob_sha": "2c1caab78a4c403cfc24c5925535e4b56bd7bf1d"
+    },
+    {
+      "key": "davfull",
+      "url": "https://github.com/davidluzgouveia/kanji-data/blob/master/kanji.json",
+      "git_blob_sha": "57fdd92ff2a5f383cfc0083024e6d583c5fd9af2"
+    },
+    {
+      "key": "unihan",
+      "url": "https://github.com/scott-fleischman/ucd/blob/Unicode-13.0/Unihan_RadicalStrokeCounts.txt",
+      "git_blob_sha": "44647adf44e20b16f51cccada5b0b1afe9bf62ab"
+    }
+  ],
+  "licenses": [
+    {
+      "source": "OpenJLPT 0.3.0",
+      "license": "CC BY-SA 4.0",
+      "url": "https://github.com/evanclan/OpenJLPT/blob/main/NOTICE.md",
+      "upstream": [
+        "EDRDG JMdict and KANJIDIC2 https://www.edrdg.org/edrdg/licence.html",
+        "Jonathan Waller https://www.tanos.co.uk/jlpt/",
+        "OpenJLPT contributors",
+        "Tatoeba examples excluded"
+      ]
+    },
+    {
+      "source": "jkindrix/japanese-language-data v0.9.0 dated 2026-04-14",
+      "license": "CC BY-SA 4.0",
+      "url": "https://github.com/jkindrix/japanese-language-data",
+      "upstream": [
+        "EDRDG JMdict/KANJIDIC2",
+        "Doublevil JmdictFurigana https://github.com/Doublevil/JmdictFurigana",
+        "Sharoff Leeds University web corpus CC BY http://corpus.leeds.ac.uk/frqc/internet-jp.num",
+        "KFTT Kyoto Wikipedia corpus https://www.phontron.com/kftt/ CC BY-SA 3.0 / Wikipedia CC BY-SA 4.0",
+        "Hermit Dave FrequencyWords / OpenSubtitles 2018 CC BY-SA 4.0 https://github.com/hermitdave/FrequencyWords"
+      ]
+    },
+    {
+      "source": "davidluzgouveia/kanji-data KANJIDIC2-only fields; WaniKani fields excluded",
+      "license": "EDRDG CC BY-SA 4.0",
+      "url": "https://github.com/davidluzgouveia/kanji-data"
+    },
+    {
+      "source": "Unicode 13.0 UCD Unihan_RadicalStrokeCounts.txt, kRSKangXi",
+      "license": "Unicode data files and software license",
+      "url": "https://www.unicode.org/terms_of_use.html",
+      "copyright": "© 2020 Unicode, Inc."
+    }
+  ],
+  "corpus_metadata": {
+    "jkfreq": {
+      "source": "Leeds University Internet Japanese Word Frequency List",
+      "source_url": "http://corpus.leeds.ac.uk/frqc/internet-jp.num",
+      "license": "Creative Commons Attribution (CC-BY)",
+      "generated": "2026-04-14",
+      "count": 11050,
+      "corpus": "Word frequencies from a 253-million-token web-crawled Japanese corpus tokenized with ChaSen. Lemmatized to dictionary forms. Covers web-text register (news, blogs, forums). Complements frequency-newspaper.json (kanji only, newspaper) and frequency-subtitles.json (spoken media).",
+      "kind": "word",
+      "corpus_size_tokens": 253071774,
+      "attribution": "Frequency data from the Leeds University corpus, compiled by Serge Sharoff. See: Sharoff, S. (2006) 'Creating general-purpose corpora using automated search engine queries.' In M. Baroni and S. Bernardini (eds.) WaCky! Working papers on the Web as Corpus, Gedit, Bologna. http://corpus.leeds.ac.uk/",
+      "field_notes": {
+        "text": "Lemma (dictionary form) as tokenized by ChaSen.",
+        "reading": "Primary kana reading from words.json.",
+        "rank": "Rank by web frequency. 1 = most frequent in web corpus.",
+        "count": "Approximate raw count (derived from ipm × corpus size)."
+      }
+    },
+    "jkwiki": {
+      "source": "Wikipedia Japanese via KFTT corpus, tokenized with MeCab/UniDic",
+      "source_url": "https://www.phontron.com/kftt/",
+      "license": "CC-BY-SA 3.0 (KFTT) / CC-BY-SA 4.0 (Wikipedia)",
+      "generated": "2026-04-14",
+      "count": 14553,
+      "corpus": "Word frequencies from MeCab tokenization of the KFTT corpus (443,849 Wikipedia Kyoto article sentences, 6,475,932 total tokens). Lemmatized to dictionary form via UniDic. Represents formal/encyclopedic written Japanese. Complements frequency-newspaper.json (kanji), frequency-subtitles.json (spoken media), and frequency-web.json (web text).",
+      "kind": "word",
+      "tokenizer": "MeCab with unidic-lite dictionary",
+      "total_tokens": 6475932,
+      "unique_lemmas": 95200,
+      "attribution": "Frequency data derived from the KFTT corpus (https://www.phontron.com/kftt/, CC-BY-SA 3.0), which contains Japanese Wikipedia article sentences. Tokenized with MeCab (https://taku910.github.io/mecab/) using the UniDic dictionary.",
+      "field_notes": {
+        "text": "Lemma (dictionary form) as determined by MeCab/UniDic.",
+        "reading": "Primary kana reading from words.json.",
+        "rank": "Rank by Wikipedia occurrence count. 1 = most frequent.",
+        "count": "Raw occurrence count in the KFTT Wikipedia corpus."
+      }
+    },
+    "jksub": {
+      "source": "OpenSubtitles 2018 word frequency via hermitdave/FrequencyWords",
+      "source_url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC-BY-SA 4.0 (FrequencyWords content); MIT (FrequencyWords code). Data derived from OpenSubtitles parallel corpus.",
+      "generated": "2026-04-14",
+      "count": 8598,
+      "corpus": "Word frequencies from OpenSubtitles 2018 Japanese subtitle corpus. Covers spoken/media Japanese: movies, TV drama, anime. Pre-tokenized by OpenSubtitles; matched against JMdict vocabulary (51,557 surface forms) to filter tokenization noise. 8,598 of 33,910 raw entries matched.",
+      "kind": "word",
+      "attribution": "Frequency data from FrequencyWords by Hermit Dave (https://github.com/hermitdave/FrequencyWords, CC-BY-SA 4.0), derived from the OpenSubtitles parallel corpus (https://www.opensubtitles.org/). Matched against JMdict vocabulary for quality filtering.",
+      "field_notes": {
+        "text": "Primary writing of the word (kanji or kana, matching a words.json entry).",
+        "reading": "Primary kana reading of the word.",
+        "rank": "Rank by subtitle occurrence count. 1 = most frequent in subtitles.",
+        "count": "Raw occurrence count in the OpenSubtitles 2018 Japanese corpus.",
+        "methodology": "Pre-counted frequencies from OpenSubtitles, filtered to entries matching known JMdict vocabulary. Tokenization is upstream (OpenSubtitles); we match surface forms against words.json kanji writings and kana readings. Reflects spoken/media register, not written/formal register — complements frequency-newspaper.json (kanji) and frequency-corpus.json (Tatoeba sentences)."
+      }
+    }
+  },
+  "files": [
+    "words-01.jsonl",
+    "words-02.jsonl",
+    "words-03.jsonl",
+    "words-04.jsonl",
+    "words-05.jsonl",
+    "words-06.jsonl",
+    "words-07.jsonl",
+    "words-08.jsonl",
+    "kanji.jsonl",
+    "grammar.jsonl",
+    "relations.jsonl"
+  ]
+}

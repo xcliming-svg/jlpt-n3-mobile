@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages",
+  "regular": [
+    {
+      "id": "godan-う",
+      "group": 1,
+      "ending": "う",
+      "rows": {
+        "a": "わ",
+        "i": "い",
+        "e": "え",
+        "o": "お",
+        "te": "って",
+        "ta": "った"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-く",
+      "group": 1,
+      "ending": "く",
+      "rows": {
+        "a": "か",
+        "i": "き",
+        "e": "け",
+        "o": "こ",
+        "te": "いて",
+        "ta": "いた"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-ぐ",
+      "group": 1,
+      "ending": "ぐ",
+      "rows": {
+        "a": "が",
+        "i": "ぎ",
+        "e": "げ",
+        "o": "ご",
+        "te": "いで",
+        "ta": "いだ"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-す",
+      "group": 1,
+      "ending": "す",
+      "rows": {
+        "a": "さ",
+        "i": "し",
+        "e": "せ",
+        "o": "そ",
+        "te": "して",
+        "ta": "した"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-つ",
+      "group": 1,
+      "ending": "つ",
+      "rows": {
+        "a": "た",
+        "i": "ち",
+        "e": "て",
+        "o": "と",
+        "te": "って",
+        "ta": "った"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-ぬ",
+      "group": 1,
+      "ending": "ぬ",
+      "rows": {
+        "a": "な",
+        "i": "に",
+        "e": "ね",
+        "o": "の",
+        "te": "んで",
+        "ta": "んだ"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-ぶ",
+      "group": 1,
+      "ending": "ぶ",
+      "rows": {
+        "a": "ば",
+        "i": "び",
+        "e": "べ",
+        "o": "ぼ",
+        "te": "んで",
+        "ta": "んだ"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-む",
+      "group": 1,
+      "ending": "む",
+      "rows": {
+        "a": "ま",
+        "i": "み",
+        "e": "め",
+        "o": "も",
+        "te": "んで",
+        "ta": "んだ"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "godan-る",
+      "group": 1,
+      "ending": "る",
+      "rows": {
+        "a": "ら",
+        "i": "り",
+        "e": "れ",
+        "o": "ろ",
+        "te": "って",
+        "ta": "った"
+      },
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "ichidan",
+      "group": 2,
+      "ending": "る",
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "i-adjective",
+      "group": null,
+      "ending": "い",
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "na-adjective-copula",
+      "group": null,
+      "ending": null,
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "noun-copula",
+      "group": null,
+      "ending": null,
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages"
+    },
+    {
+      "id": "auxiliary-attachment",
+      "group": null,
+      "ending": null,
+      "source": "Japan Foundation Irodori Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf ; JMdict POS class from OpenJLPT; productive morphology, not attested usages",
+      "conditions": "Use grammar formation requirements; no universal conjugation for all auxiliaries."
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "v5k-s",
+      "condition": "JMdict class v5k-s (行く-type)",
+      "changes": {
+        "te": "って",
+        "ta": "った"
+      }
+    },
+    {
+      "id": "v5aru",
+      "condition": "JMdict class v5aru honorific verb",
+      "changes": {
+        "masu": "います",
+        "imperative": "い"
+      },
+      "restrictions": "Potential/passive/causative and imperative variants are not automatically asserted beyond the standard honorific forms."
+    },
+    {
+      "id": "v5r-i",
+      "condition": "JMdict class v5r-i ある-type",
+      "changes": {
+        "negative": "ない",
+        "negative_past": "なかった"
+      },
+      "restrictions": "Do not autogenerate semantically unsuitable voices."
+    },
+    {
+      "id": "v1-s",
+      "condition": "JMdict class v1-s くれる-type",
+      "changes": {
+        "imperative": "stem (くれ)"
+      }
+    },
+    {
+      "id": "vk",
+      "condition": "来る / くる",
+      "changes": {
+        "dictionary": "くる",
+        "masu": "きます",
+        "te": "きて",
+        "ta": "きた",
+        "nai": "こない",
+        "potential": "こられる",
+        "passive": "こられる",
+        "causative": "こさせる",
+        "causative_passive": "こさせられる",
+        "volitional": "こよう",
+        "imperative": "こい",
+        "conditional": "くれば"
+      }
+    },
+    {
+      "id": "vs-i",
+      "condition": "する and regular する compounds",
+      "changes": {
+        "masu": "します",
+        "te": "して",
+        "ta": "した",
+        "nai": "しない",
+        "potential": "できる",
+        "passive": "される",
+        "causative": "させる",
+        "causative_passive": "させられる",
+        "volitional": "しよう",
+        "imperative": "しろ",
+        "conditional": "すれば"
+      }
+    },
+    {
+      "id": "vs-s",
+      "condition": "special する verbs: no automatic extrapolation",
+      "changes": null,
+      "restrictions": "Only separately attested conjugation evidence is retained."
+    },
+    {
+      "id": "adj-ix",
+      "condition": "いい/よい ending and compounds",
+      "changes": {
+        "stem": "よ (or written 良)"
+      }
+    }
+  ],
+  "notes": [
+    "Forms are productive morphological rules; not proof of usage frequency or suitability for every sense.",
+    "Traditional られる potential, not colloquial ら抜き; godan causative-passive full form.",
+    "Suru-derived nominal verbs are marked separately; reverse lookup returns every compatible ID.",
+    "Nouns are not inflected; only copula attachment is represented."
+  ]
+}

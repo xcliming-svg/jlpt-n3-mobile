@@ -1,0 +1,77 @@
+{
+  "description": "Sum of corpus-mapped vocabulary counts by CEJC POS (not whole-corpus POS distribution; potential overlapping lemma entries retained), sources separate",
+  "groups": [
+    {
+      "pos": "代名詞",
+      "word_count": 22,
+      "cejc_mapped_lemma_tokens": 51633,
+      "gsd_suw_tokens": 524
+    },
+    {
+      "pos": "副詞",
+      "word_count": 104,
+      "cejc_mapped_lemma_tokens": 116053,
+      "gsd_suw_tokens": 1568
+    },
+    {
+      "pos": "助詞",
+      "word_count": 3,
+      "cejc_mapped_lemma_tokens": 1165,
+      "gsd_suw_tokens": 735
+    },
+    {
+      "pos": "動詞",
+      "word_count": 440,
+      "cejc_mapped_lemma_tokens": 192493,
+      "gsd_suw_tokens": 12167
+    },
+    {
+      "pos": "名詞",
+      "word_count": 1826,
+      "cejc_mapped_lemma_tokens": 223155,
+      "gsd_suw_tokens": 26878
+    },
+    {
+      "pos": "形容詞",
+      "word_count": 96,
+      "cejc_mapped_lemma_tokens": 47856,
+      "gsd_suw_tokens": 1362
+    },
+    {
+      "pos": "形状詞",
+      "word_count": 72,
+      "cejc_mapped_lemma_tokens": 11676,
+      "gsd_suw_tokens": 1186
+    },
+    {
+      "pos": "感動詞",
+      "word_count": 18,
+      "cejc_mapped_lemma_tokens": 167740,
+      "gsd_suw_tokens": 4
+    },
+    {
+      "pos": "接尾辞",
+      "word_count": 4,
+      "cejc_mapped_lemma_tokens": 5639,
+      "gsd_suw_tokens": 179
+    },
+    {
+      "pos": "接続詞",
+      "word_count": 7,
+      "cejc_mapped_lemma_tokens": 735,
+      "gsd_suw_tokens": 271
+    },
+    {
+      "pos": "接頭辞",
+      "word_count": 6,
+      "cejc_mapped_lemma_tokens": 10675,
+      "gsd_suw_tokens": 585
+    },
+    {
+      "pos": "連体詞",
+      "word_count": 9,
+      "cejc_mapped_lemma_tokens": 5331,
+      "gsd_suw_tokens": 556
+    }
+  ]
+}

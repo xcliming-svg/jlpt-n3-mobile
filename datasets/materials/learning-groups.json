@@ -1,0 +1,5369 @@
+[
+  {
+    "group_id": "N5:conversation-response",
+    "first_appearance_group_order": 1,
+    "word_ids": [
+      "N5:52",
+      "N5:9",
+      "N5:153",
+      "N5:92",
+      "N5:477",
+      "N5:109"
+    ]
+  },
+  {
+    "group_id": "N5:travel-sightseeing",
+    "first_appearance_group_order": 2,
+    "word_ids": [
+      "N5:177",
+      "N5:105"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:助詞",
+    "first_appearance_group_order": 3,
+    "word_ids": [
+      "N5:442",
+      "N5:239"
+    ]
+  },
+  {
+    "group_id": "N5:travel-luck",
+    "first_appearance_group_order": 4,
+    "word_ids": [
+      "N5:138",
+      "N5:10",
+      "N5:588"
+    ]
+  },
+  {
+    "group_id": "N5:conversation-introduction",
+    "first_appearance_group_order": 5,
+    "word_ids": [
+      "N5:4",
+      "N5:3",
+      "N5:97",
+      "N5:63",
+      "N5:11",
+      "N5:487"
+    ]
+  },
+  {
+    "group_id": "N5:travel-motion",
+    "first_appearance_group_order": 6,
+    "word_ids": [
+      "N5:169",
+      "N5:580",
+      "N5:581",
+      "N5:453",
+      "N5:501",
+      "N5:372",
+      "N5:7",
+      "N5:228"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:動詞",
+    "first_appearance_group_order": 7,
+    "word_ids": [
+      "N5:130",
+      "N5:94",
+      "N5:185",
+      "N5:439",
+      "N5:452",
+      "N5:297",
+      "N5:404",
+      "N5:139",
+      "N5:396",
+      "N5:560",
+      "N5:478",
+      "N5:86",
+      "N5:573",
+      "N5:635",
+      "N5:142",
+      "N5:45",
+      "N5:53",
+      "N5:303",
+      "N5:157",
+      "N5:287",
+      "N5:33",
+      "N5:195",
+      "N5:93",
+      "N5:269",
+      "N5:327",
+      "N5:288",
+      "N5:44",
+      "N5:459",
+      "N5:556",
+      "N5:309",
+      "N5:393",
+      "N5:403",
+      "N5:367",
+      "N5:520",
+      "N5:314",
+      "N5:285",
+      "N5:168",
+      "N5:234",
+      "N5:51",
+      "N5:382",
+      "N5:414",
+      "N5:498",
+      "N5:449",
+      "N5:476",
+      "N5:608",
+      "N5:510",
+      "N5:491",
+      "N5:544",
+      "N5:431",
+      "N5:621",
+      "N5:395",
+      "N5:565",
+      "N5:542",
+      "N5:522",
+      "N5:466",
+      "N5:622",
+      "N5:568",
+      "N5:639",
+      "N5:341",
+      "N5:488",
+      "N5:380"
+    ]
+  },
+  {
+    "group_id": "N5:movement-pair",
+    "first_appearance_group_order": 8,
+    "word_ids": [
+      "N5:298",
+      "N5:346",
+      "N5:465",
+      "N5:296",
+      "N5:574"
+    ]
+  },
+  {
+    "group_id": "N5:organization-runtime",
+    "first_appearance_group_order": 9,
+    "word_ids": [
+      "N5:266",
+      "N5:89",
+      "N5:598"
+    ]
+  },
+  {
+    "group_id": "N5:employment-runtime",
+    "first_appearance_group_order": 10,
+    "word_ids": [
+      "N5:28"
+    ]
+  },
+  {
+    "group_id": "N5:actions-general",
+    "first_appearance_group_order": 11,
+    "word_ids": [
+      "N5:2",
+      "N5:117"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:名詞",
+    "first_appearance_group_order": 12,
+    "word_ids": [
+      "N5:20",
+      "N5:69",
+      "N5:156",
+      "N5:155",
+      "N5:273",
+      "N5:253",
+      "N5:214",
+      "N5:215",
+      "N5:78",
+      "N5:74",
+      "N5:246",
+      "N5:245",
+      "N5:319",
+      "N5:320",
+      "N5:247",
+      "N5:433",
+      "N5:194",
+      "N5:175",
+      "N5:207",
+      "N5:206",
+      "N5:43",
+      "N5:244",
+      "N5:243",
+      "N5:242",
+      "N5:66",
+      "N5:364",
+      "N5:328",
+      "N5:133",
+      "N5:35",
+      "N5:307",
+      "N5:108",
+      "N5:300",
+      "N5:203",
+      "N5:270",
+      "N5:279",
+      "N5:230",
+      "N5:84",
+      "N5:71",
+      "N5:365",
+      "N5:385",
+      "N5:250",
+      "N5:116",
+      "N5:40",
+      "N5:483",
+      "N5:223",
+      "N5:225",
+      "N5:507",
+      "N5:34",
+      "N5:186",
+      "N5:333",
+      "N5:126",
+      "N5:42",
+      "N5:283",
+      "N5:444",
+      "N5:342",
+      "N5:124",
+      "N5:516",
+      "N5:329",
+      "N5:623",
+      "N5:80",
+      "N5:525",
+      "N5:199",
+      "N5:60",
+      "N5:151",
+      "N5:91",
+      "N5:137",
+      "N5:98",
+      "N5:146",
+      "N5:321",
+      "N5:58",
+      "N5:172",
+      "N5:144",
+      "N5:125",
+      "N5:427",
+      "N5:278",
+      "N5:134",
+      "N5:164",
+      "N5:73",
+      "N5:338",
+      "N5:99",
+      "N5:184",
+      "N5:147",
+      "N5:508",
+      "N5:258",
+      "N5:586",
+      "N5:402",
+      "N5:504",
+      "N5:81",
+      "N5:451",
+      "N5:290",
+      "N5:222",
+      "N5:152",
+      "N5:445",
+      "N5:211",
+      "N5:381",
+      "N5:517",
+      "N5:407",
+      "N5:122",
+      "N5:265",
+      "N5:262",
+      "N5:401",
+      "N5:511",
+      "N5:666",
+      "N5:111",
+      "N5:468",
+      "N5:426",
+      "N5:500",
+      "N5:154",
+      "N5:547",
+      "N5:221",
+      "N5:409",
+      "N5:624",
+      "N5:410",
+      "N5:76",
+      "N5:179",
+      "N5:281",
+      "N5:306",
+      "N5:406",
+      "N5:301",
+      "N5:248",
+      "N5:423",
+      "N5:628",
+      "N5:337",
+      "N5:236",
+      "N5:305",
+      "N5:347",
+      "N5:388",
+      "N5:330",
+      "N5:264",
+      "N5:280",
+      "N5:631",
+      "N5:96",
+      "N5:467",
+      "N5:361",
+      "N5:534",
+      "N5:555",
+      "N5:377",
+      "N5:188",
+      "N5:625",
+      "N5:212",
+      "N5:572",
+      "N5:358",
+      "N5:294",
+      "N5:254",
+      "N5:485",
+      "N5:213",
+      "N5:456",
+      "N5:523",
+      "N5:455",
+      "N5:531",
+      "N5:597",
+      "N5:428",
+      "N5:112",
+      "N5:503",
+      "N5:575",
+      "N5:626",
+      "N5:326",
+      "N5:654",
+      "N5:443",
+      "N5:398",
+      "N5:415",
+      "N5:193",
+      "N5:593",
+      "N5:29",
+      "N5:512",
+      "N5:430",
+      "N5:378",
+      "N5:408",
+      "N5:644",
+      "N5:524",
+      "N5:616",
+      "N5:651",
+      "N5:582",
+      "N5:376",
+      "N5:587",
+      "N5:350",
+      "N5:552",
+      "N5:618",
+      "N5:494",
+      "N5:532",
+      "N5:562",
+      "N5:469",
+      "N5:634",
+      "N5:375",
+      "N5:569",
+      "N5:538",
+      "N5:650",
+      "N5:636",
+      "N5:617",
+      "N5:533",
+      "N5:605",
+      "N5:619",
+      "N5:484",
+      "N5:647",
+      "N5:513",
+      "N5:664",
+      "N5:637",
+      "N5:660"
+    ]
+  },
+  {
+    "group_id": "N5:food-kitchen",
+    "first_appearance_group_order": 13,
+    "word_ids": [
+      "N5:226",
+      "N5:379",
+      "N5:461"
+    ]
+  },
+  {
+    "group_id": "N5:relationship-love",
+    "first_appearance_group_order": 14,
+    "word_ids": [
+      "N5:67",
+      "N5:224"
+    ]
+  },
+  {
+    "group_id": "N5:shop-service",
+    "first_appearance_group_order": 15,
+    "word_ids": [
+      "N5:362"
+    ]
+  },
+  {
+    "group_id": "N5:conversation-address",
+    "first_appearance_group_order": 16,
+    "word_ids": [
+      "N5:22"
+    ]
+  },
+  {
+    "group_id": "N5:conversation-chat-scene",
+    "first_appearance_group_order": 17,
+    "word_ids": [
+      "N5:46",
+      "N5:209",
+      "N5:8",
+      "N5:291"
+    ]
+  },
+  {
+    "group_id": "N5:history-future",
+    "first_appearance_group_order": 18,
+    "word_ids": [
+      "N5:135"
+    ]
+  },
+  {
+    "group_id": "N5:talk-impression",
+    "first_appearance_group_order": 19,
+    "word_ids": [
+      "N5:31",
+      "N5:56",
+      "N5:567",
+      "N5:457",
+      "N5:421"
+    ]
+  },
+  {
+    "group_id": "N5:schedule-days",
+    "first_appearance_group_order": 20,
+    "word_ids": [
+      "N5:54",
+      "N5:119",
+      "N5:629",
+      "N5:136",
+      "N5:251",
+      "N5:652",
+      "N5:304",
+      "N5:315",
+      "N5:371",
+      "N5:422",
+      "N5:293",
+      "N5:374",
+      "N5:277",
+      "N5:642",
+      "N5:564",
+      "N5:509",
+      "N5:546",
+      "N5:656",
+      "N5:667",
+      "N5:671",
+      "N5:674",
+      "N5:675",
+      "N5:668",
+      "N5:669",
+      "N5:661",
+      "N5:237",
+      "N5:584",
+      "N5:612",
+      "N5:357",
+      "N5:486",
+      "N5:13",
+      "N5:630",
+      "N5:566"
+    ]
+  },
+  {
+    "group_id": "N5:calendar-years",
+    "first_appearance_group_order": 21,
+    "word_ids": [
+      "N5:47",
+      "N5:413",
+      "N5:176",
+      "N5:110",
+      "N5:334",
+      "N5:158",
+      "N5:646",
+      "N5:397",
+      "N5:627"
+    ]
+  },
+  {
+    "group_id": "N5:food-container",
+    "first_appearance_group_order": 22,
+    "word_ids": [
+      "N5:368"
+    ]
+  },
+  {
+    "group_id": "N5:society-progress",
+    "first_appearance_group_order": 23,
+    "word_ids": [
+      "N5:227",
+      "N5:106",
+      "N5:267"
+    ]
+  },
+  {
+    "group_id": "N5:time-progress",
+    "first_appearance_group_order": 24,
+    "word_ids": [
+      "N5:217",
+      "N5:24",
+      "N5:355"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:代名詞",
+    "first_appearance_group_order": 25,
+    "word_ids": [
+      "N5:174",
+      "N5:101",
+      "N5:100",
+      "N5:308",
+      "N5:48",
+      "N5:458",
+      "N5:12"
+    ]
+  },
+  {
+    "group_id": "N5:timing-events",
+    "first_appearance_group_order": 26,
+    "word_ids": [
+      "N5:123",
+      "N5:416"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:num",
+    "first_appearance_group_order": 27,
+    "word_ids": [
+      "N5:663",
+      "N5:670",
+      "N5:615",
+      "N5:529",
+      "N5:489",
+      "N5:558",
+      "N5:121"
+    ]
+  },
+  {
+    "group_id": "N5:study-school",
+    "first_appearance_group_order": 28,
+    "word_ids": [
+      "N5:41",
+      "N5:61"
+    ]
+  },
+  {
+    "group_id": "N5:transport-directions",
+    "first_appearance_group_order": 29,
+    "word_ids": [
+      "N5:233",
+      "N5:131",
+      "N5:167",
+      "N5:23",
+      "N5:229",
+      "N5:553",
+      "N5:554",
+      "N5:208",
+      "N5:240",
+      "N5:261"
+    ]
+  },
+  {
+    "group_id": "N5:sports-score",
+    "first_appearance_group_order": 30,
+    "word_ids": [
+      "N5:50"
+    ]
+  },
+  {
+    "group_id": "N5:degree-types",
+    "first_appearance_group_order": 31,
+    "word_ids": [
+      "N5:49",
+      "N5:370",
+      "N5:65",
+      "N5:95",
+      "N5:30",
+      "N5:530",
+      "N5:551"
+    ]
+  },
+  {
+    "group_id": "N5:academic-paper",
+    "first_appearance_group_order": 32,
+    "word_ids": [
+      "N5:191"
+    ]
+  },
+  {
+    "group_id": "N5:life-stages",
+    "first_appearance_group_order": 33,
+    "word_ids": [
+      "N5:55",
+      "N5:325",
+      "N5:318",
+      "N5:340",
+      "N5:672"
+    ]
+  },
+  {
+    "group_id": "N5:memory-night",
+    "first_appearance_group_order": 34,
+    "word_ids": [
+      "N5:114",
+      "N5:366",
+      "N5:549",
+      "N5:550",
+      "N5:450",
+      "N5:609",
+      "N5:412"
+    ]
+  },
+  {
+    "group_id": "N5:quantity-allocation",
+    "first_appearance_group_order": 35,
+    "word_ids": [
+      "N5:77",
+      "N5:424",
+      "N5:149"
+    ]
+  },
+  {
+    "group_id": "N5:prefix-size",
+    "first_appearance_group_order": 36,
+    "word_ids": [
+      "N5:210",
+      "N5:143",
+      "N5:645",
+      "N5:641"
+    ]
+  },
+  {
+    "group_id": "N5:comparison-qualities",
+    "first_appearance_group_order": 37,
+    "word_ids": [
+      "N5:411",
+      "N5:360",
+      "N5:632"
+    ]
+  },
+  {
+    "group_id": "N5:health-visit",
+    "first_appearance_group_order": 38,
+    "word_ids": [
+      "N5:170"
+    ]
+  },
+  {
+    "group_id": "N5:nature-animals",
+    "first_appearance_group_order": 39,
+    "word_ids": [
+      "N5:197",
+      "N5:190",
+      "N5:589"
+    ]
+  },
+  {
+    "group_id": "N5:communication",
+    "first_appearance_group_order": 40,
+    "word_ids": [
+      "N5:150",
+      "N5:129"
+    ]
+  },
+  {
+    "group_id": "N5:nature-land",
+    "first_appearance_group_order": 41,
+    "word_ids": [
+      "N5:232",
+      "N5:180"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:形容詞",
+    "first_appearance_group_order": 42,
+    "word_ids": [
+      "N5:440",
+      "N5:541",
+      "N5:257",
+      "N5:474",
+      "N5:387",
+      "N5:464",
+      "N5:518",
+      "N5:514",
+      "N5:419",
+      "N5:141",
+      "N5:521",
+      "N5:633",
+      "N5:311",
+      "N5:434",
+      "N5:390",
+      "N5:561",
+      "N5:274",
+      "N5:317",
+      "N5:601",
+      "N5:604",
+      "N5:493",
+      "N5:178",
+      "N5:536",
+      "N5:187",
+      "N5:400",
+      "N5:196",
+      "N5:369",
+      "N5:392",
+      "N5:526",
+      "N5:614",
+      "N5:606",
+      "N5:613",
+      "N5:339",
+      "N5:496",
+      "N5:576",
+      "N5:559",
+      "N5:571",
+      "N5:528",
+      "N5:332",
+      "N5:460",
+      "N5:594",
+      "N5:515",
+      "N5:539",
+      "N5:595",
+      "N5:189",
+      "N5:665"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:連体詞",
+    "first_appearance_group_order": 43,
+    "word_ids": [
+      "N5:275",
+      "N5:159"
+    ]
+  },
+  {
+    "group_id": "N5:business",
+    "first_appearance_group_order": 44,
+    "word_ids": [
+      "N5:72"
+    ]
+  },
+  {
+    "group_id": "N5:home-actions",
+    "first_appearance_group_order": 45,
+    "word_ids": [
+      "N5:128",
+      "N5:473",
+      "N5:602",
+      "N5:499"
+    ]
+  },
+  {
+    "group_id": "N5:home-neighborhood",
+    "first_appearance_group_order": 46,
+    "word_ids": [
+      "N5:17",
+      "N5:497"
+    ]
+  },
+  {
+    "group_id": "N5:transport-train",
+    "first_appearance_group_order": 47,
+    "word_ids": [
+      "N5:160",
+      "N5:171"
+    ]
+  },
+  {
+    "group_id": "N5:weather",
+    "first_appearance_group_order": 48,
+    "word_ids": [
+      "N5:220",
+      "N5:557",
+      "N5:418",
+      "N5:592"
+    ]
+  },
+  {
+    "group_id": "N5:shopping",
+    "first_appearance_group_order": 49,
+    "word_ids": [
+      "N5:15"
+    ]
+  },
+  {
+    "group_id": "N5:manufacturing",
+    "first_appearance_group_order": 50,
+    "word_ids": [
+      "N5:59"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:n",
+    "first_appearance_group_order": 51,
+    "word_ids": [
+      "N5:657",
+      "N5:599",
+      "N5:600",
+      "N5:545",
+      "N5:648",
+      "N5:335",
+      "N5:673",
+      "N5:658",
+      "N5:343",
+      "N5:438",
+      "N5:238",
+      "N5:611",
+      "N5:506",
+      "N5:475",
+      "N5:638",
+      "N5:537",
+      "N5:425",
+      "N5:204",
+      "N5:200",
+      "N5:324",
+      "N5:436",
+      "N5:677"
+    ]
+  },
+  {
+    "group_id": "N5:food-farming",
+    "first_appearance_group_order": 52,
+    "word_ids": [
+      "N5:336"
+    ]
+  },
+  {
+    "group_id": "N5:community-people",
+    "first_appearance_group_order": 53,
+    "word_ids": [
+      "N5:64",
+      "N5:192",
+      "N5:219",
+      "N5:495",
+      "N5:620"
+    ]
+  },
+  {
+    "group_id": "N5:community",
+    "first_appearance_group_order": 54,
+    "word_ids": [
+      "N5:62",
+      "N5:447"
+    ]
+  },
+  {
+    "group_id": "N5:problem-runtime",
+    "first_appearance_group_order": 55,
+    "word_ids": [
+      "N5:6",
+      "N5:181"
+    ]
+  },
+  {
+    "group_id": "N5:transport-road",
+    "first_appearance_group_order": 56,
+    "word_ids": [
+      "N5:27",
+      "N5:166"
+    ]
+  },
+  {
+    "group_id": "N5:health-accident",
+    "first_appearance_group_order": 57,
+    "word_ids": [
+      "N5:352",
+      "N5:202"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:形状詞",
+    "first_appearance_group_order": 58,
+    "word_ids": [
+      "N5:21",
+      "N5:218",
+      "N5:316",
+      "N5:198",
+      "N5:323",
+      "N5:313",
+      "N5:548",
+      "N5:643"
+    ]
+  },
+  {
+    "group_id": "N5:condition-expressions",
+    "first_appearance_group_order": 59,
+    "word_ids": [
+      "N5:255",
+      "N5:16",
+      "N5:353",
+      "N5:252",
+      "N5:90",
+      "N5:5",
+      "N5:446"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-books",
+    "first_appearance_group_order": 60,
+    "word_ids": [
+      "N5:127",
+      "N5:26"
+    ]
+  },
+  {
+    "group_id": "N5:study-language",
+    "first_appearance_group_order": 61,
+    "word_ids": [
+      "N5:70",
+      "N5:57",
+      "N5:75",
+      "N5:535",
+      "N5:435",
+      "N5:470"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-music",
+    "first_appearance_group_order": 62,
+    "word_ids": [
+      "N5:472",
+      "N5:79"
+    ]
+  },
+  {
+    "group_id": "N5:relationships-feelings",
+    "first_appearance_group_order": 63,
+    "word_ids": [
+      "N5:312"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-art",
+    "first_appearance_group_order": 64,
+    "word_ids": [
+      "N5:163",
+      "N5:462",
+      "N5:354"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:pn",
+    "first_appearance_group_order": 65,
+    "word_ids": [
+      "N5:383",
+      "N5:102"
+    ]
+  },
+  {
+    "group_id": "N5:drinks",
+    "first_appearance_group_order": 66,
+    "word_ids": [
+      "N5:492",
+      "N5:344",
+      "N5:603",
+      "N5:540",
+      "N5:543",
+      "N5:570",
+      "N5:563"
+    ]
+  },
+  {
+    "group_id": "N5:meal-home",
+    "first_appearance_group_order": 67,
+    "word_ids": [
+      "N5:607",
+      "N5:578",
+      "N5:649",
+      "N5:322",
+      "N5:610"
+    ]
+  },
+  {
+    "group_id": "N5:conversation-certainty",
+    "first_appearance_group_order": 68,
+    "word_ids": [
+      "N5:417"
+    ]
+  },
+  {
+    "group_id": "N5:quantity-composition",
+    "first_appearance_group_order": 69,
+    "word_ids": [
+      "N5:295"
+    ]
+  },
+  {
+    "group_id": "N5:travel-arrival",
+    "first_appearance_group_order": 70,
+    "word_ids": [
+      "N5:241"
+    ]
+  },
+  {
+    "group_id": "N5:academics-learning",
+    "first_appearance_group_order": 71,
+    "word_ids": [
+      "N5:82"
+    ]
+  },
+  {
+    "group_id": "N5:family",
+    "first_appearance_group_order": 72,
+    "word_ids": [
+      "N5:83",
+      "N5:201",
+      "N5:359",
+      "N5:259",
+      "N5:299"
+    ]
+  },
+  {
+    "group_id": "N5:health-body",
+    "first_appearance_group_order": 73,
+    "word_ids": [
+      "N5:162",
+      "N5:272",
+      "N5:519"
+    ]
+  },
+  {
+    "group_id": "N5:meeting-decision",
+    "first_appearance_group_order": 74,
+    "word_ids": [
+      "N5:448",
+      "N5:118",
+      "N5:348",
+      "N5:104"
+    ]
+  },
+  {
+    "group_id": "N5:event-presentation",
+    "first_appearance_group_order": 75,
+    "word_ids": [
+      "N5:140"
+    ]
+  },
+  {
+    "group_id": "N5:home-life",
+    "first_appearance_group_order": 76,
+    "word_ids": [
+      "N5:249",
+      "N5:292",
+      "N5:405"
+    ]
+  },
+  {
+    "group_id": "N5:history-conflict",
+    "first_appearance_group_order": 77,
+    "word_ids": [
+      "N5:68"
+    ]
+  },
+  {
+    "group_id": "N5:travel-overseas",
+    "first_appearance_group_order": 78,
+    "word_ids": [
+      "N5:115",
+      "N5:235",
+      "N5:183"
+    ]
+  },
+  {
+    "group_id": "N5:native-origin",
+    "first_appearance_group_order": 79,
+    "word_ids": [
+      "N5:132"
+    ]
+  },
+  {
+    "group_id": "N5:health-prevention",
+    "first_appearance_group_order": 80,
+    "word_ids": [
+      "N5:161"
+    ]
+  },
+  {
+    "group_id": "N5:nature-life",
+    "first_appearance_group_order": 81,
+    "word_ids": [
+      "N5:454",
+      "N5:145",
+      "N5:231"
+    ]
+  },
+  {
+    "group_id": "N5:hobbies-fun",
+    "first_appearance_group_order": 82,
+    "word_ids": [
+      "N5:345",
+      "N5:437"
+    ]
+  },
+  {
+    "group_id": "N5:events-and-signup",
+    "first_appearance_group_order": 83,
+    "word_ids": [
+      "N5:260",
+      "N5:32",
+      "N5:432"
+    ]
+  },
+  {
+    "group_id": "N5:nature-landscape",
+    "first_appearance_group_order": 84,
+    "word_ids": [
+      "N5:384",
+      "N5:471"
+    ]
+  },
+  {
+    "group_id": "N5:conversation-request-scene",
+    "first_appearance_group_order": 85,
+    "word_ids": [
+      "N5:490",
+      "N5:173"
+    ]
+  },
+  {
+    "group_id": "N5:study-goal",
+    "first_appearance_group_order": 86,
+    "word_ids": [
+      "N5:263",
+      "N5:527"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-games",
+    "first_appearance_group_order": 87,
+    "word_ids": [
+      "N5:19",
+      "N5:386"
+    ]
+  },
+  {
+    "group_id": "N5:job-salary",
+    "first_appearance_group_order": 88,
+    "word_ids": [
+      "N5:282",
+      "N5:420"
+    ]
+  },
+  {
+    "group_id": "N5:accident",
+    "first_appearance_group_order": 89,
+    "word_ids": [
+      "N5:331"
+    ]
+  },
+  {
+    "group_id": "N5:relationships",
+    "first_appearance_group_order": 90,
+    "word_ids": [
+      "N5:120"
+    ]
+  },
+  {
+    "group_id": "N5:permissions-explanation",
+    "first_appearance_group_order": 91,
+    "word_ids": [
+      "N5:182",
+      "N5:356",
+      "N5:25"
+    ]
+  },
+  {
+    "group_id": "N5:frequency-continuity",
+    "first_appearance_group_order": 92,
+    "word_ids": [
+      "N5:39",
+      "N5:286",
+      "N5:349",
+      "N5:38"
+    ]
+  },
+  {
+    "group_id": "N5:food-nutrition",
+    "first_appearance_group_order": 93,
+    "word_ids": [
+      "N5:389",
+      "N5:596"
+    ]
+  },
+  {
+    "group_id": "N5:finance-bank",
+    "first_appearance_group_order": 94,
+    "word_ids": [
+      "N5:85",
+      "N5:310"
+    ]
+  },
+  {
+    "group_id": "N5:work-outcome-runtime",
+    "first_appearance_group_order": 95,
+    "word_ids": [
+      "N5:480",
+      "N5:391"
+    ]
+  },
+  {
+    "group_id": "N5:stage-culture",
+    "first_appearance_group_order": 96,
+    "word_ids": [
+      "N5:394"
+    ]
+  },
+  {
+    "group_id": "N5:texts-interpretation",
+    "first_appearance_group_order": 97,
+    "word_ids": [
+      "N5:268"
+    ]
+  },
+  {
+    "group_id": "N5:space-position",
+    "first_appearance_group_order": 98,
+    "word_ids": [
+      "N5:289"
+    ]
+  },
+  {
+    "group_id": "N5:shopping-fashion",
+    "first_appearance_group_order": 99,
+    "word_ids": [
+      "N5:479",
+      "N5:276",
+      "N5:441",
+      "N5:640"
+    ]
+  },
+  {
+    "group_id": "N5:execution-plan",
+    "first_appearance_group_order": 100,
+    "word_ids": [
+      "N5:363"
+    ]
+  },
+  {
+    "group_id": "N5:clothing",
+    "first_appearance_group_order": 101,
+    "word_ids": [
+      "N5:205",
+      "N5:505",
+      "N5:590",
+      "N5:659"
+    ]
+  },
+  {
+    "group_id": "N5:law",
+    "first_appearance_group_order": 102,
+    "word_ids": [
+      "N5:655"
+    ]
+  },
+  {
+    "group_id": "N5:emotion-stress",
+    "first_appearance_group_order": 103,
+    "word_ids": [
+      "N5:107"
+    ]
+  },
+  {
+    "group_id": "N5:daily-routine",
+    "first_appearance_group_order": 104,
+    "word_ids": [
+      "N5:256"
+    ]
+  },
+  {
+    "group_id": "N5:appearance",
+    "first_appearance_group_order": 105,
+    "word_ids": [
+      "N5:113"
+    ]
+  },
+  {
+    "group_id": "N5:home-maintenance",
+    "first_appearance_group_order": 106,
+    "word_ids": [
+      "N5:87"
+    ]
+  },
+  {
+    "group_id": "N5:nature-water",
+    "first_appearance_group_order": 107,
+    "word_ids": [
+      "N5:165",
+      "N5:591"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:副詞",
+    "first_appearance_group_order": 108,
+    "word_ids": [
+      "N5:1",
+      "N5:37",
+      "N5:302",
+      "N5:351",
+      "N5:373",
+      "N5:585"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:v5r",
+    "first_appearance_group_order": 109,
+    "word_ids": [
+      "N5:284",
+      "N5:216"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:unknown",
+    "first_appearance_group_order": 110,
+    "word_ids": [
+      "N5:676",
+      "N5:662",
+      "N5:577"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-stage",
+    "first_appearance_group_order": 111,
+    "word_ids": [
+      "N5:103",
+      "N5:502"
+    ]
+  },
+  {
+    "group_id": "N5:school-classroom",
+    "first_appearance_group_order": 112,
+    "word_ids": [
+      "N5:271"
+    ]
+  },
+  {
+    "group_id": "N5:connection-pair",
+    "first_appearance_group_order": 113,
+    "word_ids": [
+      "N5:463"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:adv",
+    "first_appearance_group_order": 114,
+    "word_ids": [
+      "N5:399"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-movement",
+    "first_appearance_group_order": 115,
+    "word_ids": [
+      "N5:579"
+    ]
+  },
+  {
+    "group_id": "N5:hobby-sport",
+    "first_appearance_group_order": 116,
+    "word_ids": [
+      "N5:653"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:感動詞",
+    "first_appearance_group_order": 117,
+    "word_ids": [
+      "N5:148",
+      "N5:14",
+      "N5:18"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:int",
+    "first_appearance_group_order": 118,
+    "word_ids": [
+      "N5:482"
+    ]
+  },
+  {
+    "group_id": "N5:office-roles",
+    "first_appearance_group_order": 119,
+    "word_ids": [
+      "N5:429"
+    ]
+  },
+  {
+    "group_id": "N5:home-objects",
+    "first_appearance_group_order": 120,
+    "word_ids": [
+      "N5:481"
+    ]
+  },
+  {
+    "group_id": "N5:change-trends",
+    "first_appearance_group_order": 121,
+    "word_ids": [
+      "N5:583"
+    ]
+  },
+  {
+    "group_id": "N5:unassigned:adj-pn",
+    "first_appearance_group_order": 122,
+    "word_ids": [
+      "N5:36"
+    ]
+  },
+  {
+    "group_id": "N5:timing-repeated-action",
+    "first_appearance_group_order": 123,
+    "word_ids": [
+      "N5:88"
+    ]
+  },
+  {
+    "group_id": "N4:study-school",
+    "first_appearance_group_order": 124,
+    "word_ids": [
+      "N4:99",
+      "N4:566",
+      "N4:409"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:動詞",
+    "first_appearance_group_order": 125,
+    "word_ids": [
+      "N4:186",
+      "N4:423",
+      "N4:318",
+      "N4:65",
+      "N4:45",
+      "N4:147",
+      "N4:276",
+      "N4:27",
+      "N4:295",
+      "N4:219",
+      "N4:15",
+      "N4:182",
+      "N4:31",
+      "N4:277",
+      "N4:381",
+      "N4:195",
+      "N4:374",
+      "N4:397",
+      "N4:367",
+      "N4:43",
+      "N4:425",
+      "N4:373",
+      "N4:389",
+      "N4:520",
+      "N4:533",
+      "N4:457",
+      "N4:588",
+      "N4:597",
+      "N4:589",
+      "N4:263",
+      "N4:303",
+      "N4:172",
+      "N4:282",
+      "N4:497",
+      "N4:286",
+      "N4:287",
+      "N4:296",
+      "N4:489",
+      "N4:212",
+      "N4:560",
+      "N4:102",
+      "N4:231",
+      "N4:80",
+      "N4:385",
+      "N4:232",
+      "N4:294",
+      "N4:177",
+      "N4:536",
+      "N4:85",
+      "N4:230",
+      "N4:410",
+      "N4:435",
+      "N4:415",
+      "N4:384",
+      "N4:439",
+      "N4:548",
+      "N4:140",
+      "N4:568",
+      "N4:284",
+      "N4:488",
+      "N4:550",
+      "N4:378",
+      "N4:325",
+      "N4:4",
+      "N4:278",
+      "N4:490",
+      "N4:40",
+      "N4:531",
+      "N4:445",
+      "N4:483",
+      "N4:477",
+      "N4:414",
+      "N4:590",
+      "N4:593",
+      "N4:499",
+      "N4:339",
+      "N4:37",
+      "N4:355",
+      "N4:617",
+      "N4:575",
+      "N4:429",
+      "N4:574",
+      "N4:453",
+      "N4:227",
+      "N4:506",
+      "N4:512",
+      "N4:587",
+      "N4:514",
+      "N4:345",
+      "N4:467",
+      "N4:541",
+      "N4:441",
+      "N4:5",
+      "N4:368",
+      "N4:563",
+      "N4:559",
+      "N4:333",
+      "N4:622"
+    ]
+  },
+  {
+    "group_id": "N4:transport-directions",
+    "first_appearance_group_order": 126,
+    "word_ids": [
+      "N4:352",
+      "N4:336",
+      "N4:52",
+      "N4:298",
+      "N4:251",
+      "N4:285"
+    ]
+  },
+  {
+    "group_id": "N4:emotional-mental",
+    "first_appearance_group_order": 127,
+    "word_ids": [
+      "N4:7",
+      "N4:26",
+      "N4:265"
+    ]
+  },
+  {
+    "group_id": "N4:impression-senses",
+    "first_appearance_group_order": 128,
+    "word_ids": [
+      "N4:61",
+      "N4:124"
+    ]
+  },
+  {
+    "group_id": "N4:emotion-stress",
+    "first_appearance_group_order": 129,
+    "word_ids": [
+      "N4:105",
+      "N4:76",
+      "N4:510"
+    ]
+  },
+  {
+    "group_id": "N4:movement-pair",
+    "first_appearance_group_order": 130,
+    "word_ids": [
+      "N4:213",
+      "N4:466"
+    ]
+  },
+  {
+    "group_id": "N4:time-progress",
+    "first_appearance_group_order": 131,
+    "word_ids": [
+      "N4:264",
+      "N4:253"
+    ]
+  },
+  {
+    "group_id": "N4:daily-routine",
+    "first_appearance_group_order": 132,
+    "word_ids": [
+      "N4:33",
+      "N4:558",
+      "N4:121",
+      "N4:443",
+      "N4:494",
+      "N4:376",
+      "N4:342",
+      "N4:233",
+      "N4:383"
+    ]
+  },
+  {
+    "group_id": "N4:history-future",
+    "first_appearance_group_order": 133,
+    "word_ids": [
+      "N4:63",
+      "N4:56",
+      "N4:100",
+      "N4:370"
+    ]
+  },
+  {
+    "group_id": "N4:relationships",
+    "first_appearance_group_order": 134,
+    "word_ids": [
+      "N4:51"
+    ]
+  },
+  {
+    "group_id": "N4:society",
+    "first_appearance_group_order": 135,
+    "word_ids": [
+      "N4:88",
+      "N4:20"
+    ]
+  },
+  {
+    "group_id": "N4:actions-general",
+    "first_appearance_group_order": 136,
+    "word_ids": [
+      "N4:330",
+      "N4:187"
+    ]
+  },
+  {
+    "group_id": "N4:travel-luck",
+    "first_appearance_group_order": 137,
+    "word_ids": [
+      "N4:338",
+      "N4:279"
+    ]
+  },
+  {
+    "group_id": "N4:timing-events",
+    "first_appearance_group_order": 138,
+    "word_ids": [
+      "N4:226",
+      "N4:248"
+    ]
+  },
+  {
+    "group_id": "N4:hobby-games",
+    "first_appearance_group_order": 139,
+    "word_ids": [
+      "N4:160",
+      "N4:340"
+    ]
+  },
+  {
+    "group_id": "N4:clothing",
+    "first_appearance_group_order": 140,
+    "word_ids": [
+      "N4:175"
+    ]
+  },
+  {
+    "group_id": "N4:execution-plan",
+    "first_appearance_group_order": 141,
+    "word_ids": [
+      "N4:108",
+      "N4:310",
+      "N4:14",
+      "N4:191",
+      "N4:250"
+    ]
+  },
+  {
+    "group_id": "N4:events-and-signup",
+    "first_appearance_group_order": 142,
+    "word_ids": [
+      "N4:10",
+      "N4:395"
+    ]
+  },
+  {
+    "group_id": "N4:nature-animals",
+    "first_appearance_group_order": 143,
+    "word_ids": [
+      "N4:346",
+      "N4:584"
+    ]
+  },
+  {
+    "group_id": "N4:meeting-decision",
+    "first_appearance_group_order": 144,
+    "word_ids": [
+      "N4:93",
+      "N4:62"
+    ]
+  },
+  {
+    "group_id": "N4:manufacturing",
+    "first_appearance_group_order": 145,
+    "word_ids": [
+      "N4:113",
+      "N4:163",
+      "N4:123",
+      "N4:391"
+    ]
+  },
+  {
+    "group_id": "N4:society-progress",
+    "first_appearance_group_order": 146,
+    "word_ids": [
+      "N4:335"
+    ]
+  },
+  {
+    "group_id": "N4:relationships-life",
+    "first_appearance_group_order": 147,
+    "word_ids": [
+      "N4:25"
+    ]
+  },
+  {
+    "group_id": "N4:home-life",
+    "first_appearance_group_order": 148,
+    "word_ids": [
+      "N4:77"
+    ]
+  },
+  {
+    "group_id": "N4:community-people",
+    "first_appearance_group_order": 149,
+    "word_ids": [
+      "N4:30",
+      "N4:312"
+    ]
+  },
+  {
+    "group_id": "N4:conversation-introduction",
+    "first_appearance_group_order": 150,
+    "word_ids": [
+      "N4:225",
+      "N4:503",
+      "N4:112",
+      "N4:542",
+      "N4:555",
+      "N4:585",
+      "N4:87"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:名詞",
+    "first_appearance_group_order": 151,
+    "word_ids": [
+      "N4:208",
+      "N4:305",
+      "N4:57",
+      "N4:8",
+      "N4:122",
+      "N4:272",
+      "N4:59",
+      "N4:244",
+      "N4:198",
+      "N4:280",
+      "N4:107",
+      "N4:484",
+      "N4:578",
+      "N4:72",
+      "N4:21",
+      "N4:508",
+      "N4:92",
+      "N4:155",
+      "N4:344",
+      "N4:392",
+      "N4:361",
+      "N4:369",
+      "N4:192",
+      "N4:53",
+      "N4:162",
+      "N4:200",
+      "N4:127",
+      "N4:136",
+      "N4:216",
+      "N4:565",
+      "N4:49",
+      "N4:73",
+      "N4:98",
+      "N4:341",
+      "N4:228",
+      "N4:170",
+      "N4:326",
+      "N4:242",
+      "N4:48",
+      "N4:437",
+      "N4:144",
+      "N4:148",
+      "N4:106",
+      "N4:556",
+      "N4:297",
+      "N4:131",
+      "N4:64",
+      "N4:145",
+      "N4:247",
+      "N4:331",
+      "N4:337",
+      "N4:377",
+      "N4:463",
+      "N4:407",
+      "N4:309",
+      "N4:524",
+      "N4:300",
+      "N4:442",
+      "N4:314",
+      "N4:366",
+      "N4:70",
+      "N4:167",
+      "N4:55",
+      "N4:89",
+      "N4:292",
+      "N4:190",
+      "N4:306",
+      "N4:166",
+      "N4:235",
+      "N4:197",
+      "N4:240",
+      "N4:171",
+      "N4:401",
+      "N4:151",
+      "N4:350",
+      "N4:153",
+      "N4:485",
+      "N4:408",
+      "N4:50",
+      "N4:316",
+      "N4:515",
+      "N4:210",
+      "N4:290",
+      "N4:393",
+      "N4:135",
+      "N4:103",
+      "N4:237",
+      "N4:454",
+      "N4:239",
+      "N4:343",
+      "N4:299",
+      "N4:281",
+      "N4:357",
+      "N4:328",
+      "N4:83",
+      "N4:329",
+      "N4:400",
+      "N4:487",
+      "N4:202",
+      "N4:579",
+      "N4:238",
+      "N4:354",
+      "N4:150",
+      "N4:262",
+      "N4:261",
+      "N4:241",
+      "N4:255",
+      "N4:229",
+      "N4:522",
+      "N4:222",
+      "N4:179",
+      "N4:313",
+      "N4:360",
+      "N4:461",
+      "N4:405",
+      "N4:420",
+      "N4:189",
+      "N4:544",
+      "N4:211",
+      "N4:363",
+      "N4:315",
+      "N4:101",
+      "N4:600",
+      "N4:394",
+      "N4:440",
+      "N4:500",
+      "N4:518",
+      "N4:451",
+      "N4:206",
+      "N4:301",
+      "N4:501",
+      "N4:606",
+      "N4:161",
+      "N4:612",
+      "N4:618",
+      "N4:266",
+      "N4:527",
+      "N4:482",
+      "N4:614",
+      "N4:513",
+      "N4:464",
+      "N4:16",
+      "N4:268",
+      "N4:561",
+      "N4:491",
+      "N4:468",
+      "N4:356",
+      "N4:479",
+      "N4:387",
+      "N4:447",
+      "N4:359",
+      "N4:221",
+      "N4:205",
+      "N4:570",
+      "N4:603",
+      "N4:137",
+      "N4:388",
+      "N4:525",
+      "N4:267",
+      "N4:142",
+      "N4:431",
+      "N4:495",
+      "N4:545",
+      "N4:619",
+      "N4:289",
+      "N4:493",
+      "N4:547",
+      "N4:594",
+      "N4:511",
+      "N4:611",
+      "N4:517",
+      "N4:475",
+      "N4:504",
+      "N4:615",
+      "N4:539",
+      "N4:624",
+      "N4:456",
+      "N4:452",
+      "N4:573",
+      "N4:534",
+      "N4:427",
+      "N4:526",
+      "N4:628",
+      "N4:601",
+      "N4:591",
+      "N4:432",
+      "N4:625",
+      "N4:607",
+      "N4:399",
+      "N4:627"
+    ]
+  },
+  {
+    "group_id": "N4:frequency-continuity",
+    "first_appearance_group_order": 152,
+    "word_ids": [
+      "N4:288",
+      "N4:67",
+      "N4:535"
+    ]
+  },
+  {
+    "group_id": "N4:permissions-explanation",
+    "first_appearance_group_order": 153,
+    "word_ids": [
+      "N4:201",
+      "N4:596",
+      "N4:22"
+    ]
+  },
+  {
+    "group_id": "N4:accident",
+    "first_appearance_group_order": 154,
+    "word_ids": [
+      "N4:472",
+      "N4:379",
+      "N4:413",
+      "N4:75",
+      "N4:406",
+      "N4:351"
+    ]
+  },
+  {
+    "group_id": "N4:nature-light",
+    "first_appearance_group_order": 155,
+    "word_ids": [
+      "N4:557",
+      "N4:126",
+      "N4:283",
+      "N4:543"
+    ]
+  },
+  {
+    "group_id": "N4:appearance",
+    "first_appearance_group_order": 156,
+    "word_ids": [
+      "N4:188",
+      "N4:111",
+      "N4:245"
+    ]
+  },
+  {
+    "group_id": "N4:condition-expressions",
+    "first_appearance_group_order": 157,
+    "word_ids": [
+      "N4:66",
+      "N4:449",
+      "N4:141",
+      "N4:23",
+      "N4:224",
+      "N4:492",
+      "N4:35",
+      "N4:621"
+    ]
+  },
+  {
+    "group_id": "N4:prefix-size",
+    "first_appearance_group_order": 158,
+    "word_ids": [
+      "N4:269",
+      "N4:436",
+      "N4:86"
+    ]
+  },
+  {
+    "group_id": "N4:home-neighborhood",
+    "first_appearance_group_order": 159,
+    "word_ids": [
+      "N4:82",
+      "N4:505",
+      "N4:115",
+      "N4:152",
+      "N4:134",
+      "N4:616"
+    ]
+  },
+  {
+    "group_id": "N4:work-outcome-runtime",
+    "first_appearance_group_order": 160,
+    "word_ids": [
+      "N4:68"
+    ]
+  },
+  {
+    "group_id": "N4:hobby-sport",
+    "first_appearance_group_order": 161,
+    "word_ids": [
+      "N4:42",
+      "N4:304"
+    ]
+  },
+  {
+    "group_id": "N4:science-environment",
+    "first_appearance_group_order": 162,
+    "word_ids": [
+      "N4:169"
+    ]
+  },
+  {
+    "group_id": "N4:problem-runtime",
+    "first_appearance_group_order": 163,
+    "word_ids": [
+      "N4:320",
+      "N4:364"
+    ]
+  },
+  {
+    "group_id": "N4:home-actions",
+    "first_appearance_group_order": 164,
+    "word_ids": [
+      "N4:207",
+      "N4:523",
+      "N4:581"
+    ]
+  },
+  {
+    "group_id": "N4:communication",
+    "first_appearance_group_order": 165,
+    "word_ids": [
+      "N4:173",
+      "N4:273",
+      "N4:13"
+    ]
+  },
+  {
+    "group_id": "N4:number-metrics",
+    "first_appearance_group_order": 166,
+    "word_ids": [
+      "N4:380"
+    ]
+  },
+  {
+    "group_id": "N4:history-monarchy",
+    "first_appearance_group_order": 167,
+    "word_ids": [
+      "N4:146"
+    ]
+  },
+  {
+    "group_id": "N4:conversation-chat-scene",
+    "first_appearance_group_order": 168,
+    "word_ids": [
+      "N4:271",
+      "N4:455",
+      "N4:551"
+    ]
+  },
+  {
+    "group_id": "N4:shopping",
+    "first_appearance_group_order": 169,
+    "word_ids": [
+      "N4:199",
+      "N4:274",
+      "N4:470",
+      "N4:604"
+    ]
+  },
+  {
+    "group_id": "N4:relationship-love",
+    "first_appearance_group_order": 170,
+    "word_ids": [
+      "N4:404",
+      "N4:184",
+      "N4:577",
+      "N4:582"
+    ]
+  },
+  {
+    "group_id": "N4:travel-route",
+    "first_appearance_group_order": 171,
+    "word_ids": [
+      "N4:362",
+      "N4:422"
+    ]
+  },
+  {
+    "group_id": "N4:report-materials",
+    "first_appearance_group_order": 172,
+    "word_ids": [
+      "N4:249",
+      "N4:371"
+    ]
+  },
+  {
+    "group_id": "N4:sudden-events",
+    "first_appearance_group_order": 173,
+    "word_ids": [
+      "N4:168",
+      "N4:458"
+    ]
+  },
+  {
+    "group_id": "N4:comparison-qualities",
+    "first_appearance_group_order": 174,
+    "word_ids": [
+      "N4:138",
+      "N4:84"
+    ]
+  },
+  {
+    "group_id": "N4:transport-train",
+    "first_appearance_group_order": 175,
+    "word_ids": [
+      "N4:95",
+      "N4:96",
+      "N4:157",
+      "N4:554",
+      "N4:529"
+    ]
+  },
+  {
+    "group_id": "N4:employment-runtime",
+    "first_appearance_group_order": 176,
+    "word_ids": [
+      "N4:214"
+    ]
+  },
+  {
+    "group_id": "N4:meal-home",
+    "first_appearance_group_order": 177,
+    "word_ids": [
+      "N4:104"
+    ]
+  },
+  {
+    "group_id": "N4:health-emergency",
+    "first_appearance_group_order": 178,
+    "word_ids": [
+      "N4:311",
+      "N4:114",
+      "N4:74"
+    ]
+  },
+  {
+    "group_id": "N4:change-trends",
+    "first_appearance_group_order": 179,
+    "word_ids": [
+      "N4:402"
+    ]
+  },
+  {
+    "group_id": "N4:family",
+    "first_appearance_group_order": 180,
+    "word_ids": [
+      "N4:90",
+      "N4:91",
+      "N4:125",
+      "N4:58",
+      "N4:580",
+      "N4:81"
+    ]
+  },
+  {
+    "group_id": "N4:community",
+    "first_appearance_group_order": 181,
+    "word_ids": [
+      "N4:180"
+    ]
+  },
+  {
+    "group_id": "N4:sports-score",
+    "first_appearance_group_order": 182,
+    "word_ids": [
+      "N4:36"
+    ]
+  },
+  {
+    "group_id": "N4:hobby-movement",
+    "first_appearance_group_order": 183,
+    "word_ids": [
+      "N4:353",
+      "N4:608",
+      "N4:119",
+      "N4:39"
+    ]
+  },
+  {
+    "group_id": "N4:methods-compare",
+    "first_appearance_group_order": 184,
+    "word_ids": [
+      "N4:246",
+      "N4:193"
+    ]
+  },
+  {
+    "group_id": "N4:health-visit",
+    "first_appearance_group_order": 185,
+    "word_ids": [
+      "N4:317",
+      "N4:334",
+      "N4:382",
+      "N4:433"
+    ]
+  },
+  {
+    "group_id": "N4:conversation-discussion",
+    "first_appearance_group_order": 186,
+    "word_ids": [
+      "N4:34",
+      "N4:462"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:n",
+    "first_appearance_group_order": 187,
+    "word_ids": [
+      "N4:546",
+      "N4:302",
+      "N4:478",
+      "N4:630",
+      "N4:349",
+      "N4:293",
+      "N4:631",
+      "N4:481",
+      "N4:386",
+      "N4:307",
+      "N4:540",
+      "N4:448",
+      "N4:552",
+      "N4:496",
+      "N4:365",
+      "N4:521",
+      "N4:502",
+      "N4:530",
+      "N4:471",
+      "N4:602",
+      "N4:572"
+    ]
+  },
+  {
+    "group_id": "N4:history-conflict",
+    "first_appearance_group_order": 188,
+    "word_ids": [
+      "N4:69"
+    ]
+  },
+  {
+    "group_id": "N4:degree-types",
+    "first_appearance_group_order": 189,
+    "word_ids": [
+      "N4:450",
+      "N4:54",
+      "N4:41",
+      "N4:438",
+      "N4:259",
+      "N4:18",
+      "N4:412"
+    ]
+  },
+  {
+    "group_id": "N4:shopping-fashion",
+    "first_appearance_group_order": 190,
+    "word_ids": [
+      "N4:258",
+      "N4:118",
+      "N4:595",
+      "N4:257"
+    ]
+  },
+  {
+    "group_id": "N4:discussion-choice",
+    "first_appearance_group_order": 191,
+    "word_ids": [
+      "N4:9",
+      "N4:509",
+      "N4:183"
+    ]
+  },
+  {
+    "group_id": "N4:conversation-response",
+    "first_appearance_group_order": 192,
+    "word_ids": [
+      "N4:130",
+      "N4:6",
+      "N4:176"
+    ]
+  },
+  {
+    "group_id": "N4:shop-service",
+    "first_appearance_group_order": 193,
+    "word_ids": [
+      "N4:196",
+      "N4:424",
+      "N4:164"
+    ]
+  },
+  {
+    "group_id": "N4:hobbies-fun",
+    "first_appearance_group_order": 194,
+    "word_ids": [
+      "N4:47",
+      "N4:586"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:代名詞",
+    "first_appearance_group_order": 195,
+    "word_ids": [
+      "N4:44",
+      "N4:1",
+      "N4:2",
+      "N4:117"
+    ]
+  },
+  {
+    "group_id": "N4:law-crime",
+    "first_appearance_group_order": 196,
+    "word_ids": [
+      "N4:469",
+      "N4:19"
+    ]
+  },
+  {
+    "group_id": "N4:nature-plant",
+    "first_appearance_group_order": 197,
+    "word_ids": [
+      "N4:110",
+      "N4:538"
+    ]
+  },
+  {
+    "group_id": "N4:law",
+    "first_appearance_group_order": 198,
+    "word_ids": [
+      "N4:38",
+      "N4:159"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:形容詞",
+    "first_appearance_group_order": 199,
+    "word_ids": [
+      "N4:486",
+      "N4:79",
+      "N4:275",
+      "N4:532",
+      "N4:419",
+      "N4:17",
+      "N4:390",
+      "N4:29",
+      "N4:465",
+      "N4:498",
+      "N4:411",
+      "N4:32",
+      "N4:181",
+      "N4:610"
+    ]
+  },
+  {
+    "group_id": "N4:opinions-social",
+    "first_appearance_group_order": 200,
+    "word_ids": [
+      "N4:120"
+    ]
+  },
+  {
+    "group_id": "N4:contract-runtime",
+    "first_appearance_group_order": 201,
+    "word_ids": [
+      "N4:236",
+      "N4:97"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:副詞",
+    "first_appearance_group_order": 202,
+    "word_ids": [
+      "N4:347",
+      "N4:260",
+      "N4:476",
+      "N4:519",
+      "N4:218",
+      "N4:215",
+      "N4:324"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:adv",
+    "first_appearance_group_order": 203,
+    "word_ids": [
+      "N4:348",
+      "N4:156",
+      "N4:626"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:adj-na",
+    "first_appearance_group_order": 204,
+    "word_ids": [
+      "N4:78"
+    ]
+  },
+  {
+    "group_id": "N4:hobby-music",
+    "first_appearance_group_order": 205,
+    "word_ids": [
+      "N4:459",
+      "N4:71"
+    ]
+  },
+  {
+    "group_id": "N4:emotion",
+    "first_appearance_group_order": 206,
+    "word_ids": [
+      "N4:203",
+      "N4:178"
+    ]
+  },
+  {
+    "group_id": "N4:nature-landscape",
+    "first_appearance_group_order": 207,
+    "word_ids": [
+      "N4:256"
+    ]
+  },
+  {
+    "group_id": "N4:space-position",
+    "first_appearance_group_order": 208,
+    "word_ids": [
+      "N4:332",
+      "N4:372"
+    ]
+  },
+  {
+    "group_id": "N4:science-space",
+    "first_appearance_group_order": 209,
+    "word_ids": [
+      "N4:128",
+      "N4:576",
+      "N4:12"
+    ]
+  },
+  {
+    "group_id": "N4:life-stages",
+    "first_appearance_group_order": 210,
+    "word_ids": [
+      "N4:3",
+      "N4:592"
+    ]
+  },
+  {
+    "group_id": "N4:authority",
+    "first_appearance_group_order": 211,
+    "word_ids": [
+      "N4:60",
+      "N4:11",
+      "N4:323"
+    ]
+  },
+  {
+    "group_id": "N4:transport-road",
+    "first_appearance_group_order": 212,
+    "word_ids": [
+      "N4:109",
+      "N4:569"
+    ]
+  },
+  {
+    "group_id": "N4:memory-night",
+    "first_appearance_group_order": 213,
+    "word_ids": [
+      "N4:254",
+      "N4:220",
+      "N4:398",
+      "N4:322",
+      "N4:321"
+    ]
+  },
+  {
+    "group_id": "N4:travel-overseas",
+    "first_appearance_group_order": 214,
+    "word_ids": [
+      "N4:416",
+      "N4:507",
+      "N4:480"
+    ]
+  },
+  {
+    "group_id": "N4:quantity-scope",
+    "first_appearance_group_order": 215,
+    "word_ids": [
+      "N4:598"
+    ]
+  },
+  {
+    "group_id": "N4:evaluation-improvement",
+    "first_appearance_group_order": 216,
+    "word_ids": [
+      "N4:403"
+    ]
+  },
+  {
+    "group_id": "N4:talk-impression",
+    "first_appearance_group_order": 217,
+    "word_ids": [
+      "N4:223",
+      "N4:139"
+    ]
+  },
+  {
+    "group_id": "N4:nature-life",
+    "first_appearance_group_order": 218,
+    "word_ids": [
+      "N4:252",
+      "N4:116"
+    ]
+  },
+  {
+    "group_id": "N4:academic-paper",
+    "first_appearance_group_order": 219,
+    "word_ids": [
+      "N4:234"
+    ]
+  },
+  {
+    "group_id": "N4:timing-repeated-action",
+    "first_appearance_group_order": 220,
+    "word_ids": [
+      "N4:396",
+      "N4:143",
+      "N4:24"
+    ]
+  },
+  {
+    "group_id": "N4:schedule-days",
+    "first_appearance_group_order": 221,
+    "word_ids": [
+      "N4:308",
+      "N4:428",
+      "N4:94",
+      "N4:629",
+      "N4:133"
+    ]
+  },
+  {
+    "group_id": "N4:conversation-request-scene",
+    "first_appearance_group_order": 222,
+    "word_ids": [
+      "N4:174",
+      "N4:571",
+      "N4:358"
+    ]
+  },
+  {
+    "group_id": "N4:government",
+    "first_appearance_group_order": 223,
+    "word_ids": [
+      "N4:204"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:形状詞",
+    "first_appearance_group_order": 224,
+    "word_ids": [
+      "N4:154",
+      "N4:434",
+      "N4:158",
+      "N4:421",
+      "N4:270"
+    ]
+  },
+  {
+    "group_id": "N4:health-accident",
+    "first_appearance_group_order": 225,
+    "word_ids": [
+      "N4:194"
+    ]
+  },
+  {
+    "group_id": "N4:texts-interpretation",
+    "first_appearance_group_order": 226,
+    "word_ids": [
+      "N4:549"
+    ]
+  },
+  {
+    "group_id": "N4:conversation-certainty",
+    "first_appearance_group_order": 227,
+    "word_ids": [
+      "N4:149"
+    ]
+  },
+  {
+    "group_id": "N4:culture",
+    "first_appearance_group_order": 228,
+    "word_ids": [
+      "N4:609"
+    ]
+  },
+  {
+    "group_id": "N4:office-roles",
+    "first_appearance_group_order": 229,
+    "word_ids": [
+      "N4:129"
+    ]
+  },
+  {
+    "group_id": "N4:health-body-signs",
+    "first_appearance_group_order": 230,
+    "word_ids": [
+      "N4:605"
+    ]
+  },
+  {
+    "group_id": "N4:native-origin",
+    "first_appearance_group_order": 231,
+    "word_ids": [
+      "N4:209",
+      "N4:528"
+    ]
+  },
+  {
+    "group_id": "N4:food-nutrition",
+    "first_appearance_group_order": 232,
+    "word_ids": [
+      "N4:417",
+      "N4:132",
+      "N4:473"
+    ]
+  },
+  {
+    "group_id": "N4:travel-sightseeing",
+    "first_appearance_group_order": 233,
+    "word_ids": [
+      "N4:430",
+      "N4:583",
+      "N4:319",
+      "N4:632"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:感動詞",
+    "first_appearance_group_order": 234,
+    "word_ids": [
+      "N4:291"
+    ]
+  },
+  {
+    "group_id": "N4:business",
+    "first_appearance_group_order": 235,
+    "word_ids": [
+      "N4:418"
+    ]
+  },
+  {
+    "group_id": "N4:travel-arrival",
+    "first_appearance_group_order": 236,
+    "word_ids": [
+      "N4:599",
+      "N4:426"
+    ]
+  },
+  {
+    "group_id": "N4:nature-land",
+    "first_appearance_group_order": 237,
+    "word_ids": [
+      "N4:327"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:unknown",
+    "first_appearance_group_order": 238,
+    "word_ids": [
+      "N4:165",
+      "N4:613"
+    ]
+  },
+  {
+    "group_id": "N4:study-language",
+    "first_appearance_group_order": 239,
+    "word_ids": [
+      "N4:444",
+      "N4:553"
+    ]
+  },
+  {
+    "group_id": "N4:nature-water",
+    "first_appearance_group_order": 240,
+    "word_ids": [
+      "N4:537"
+    ]
+  },
+  {
+    "group_id": "N4:food-kitchen",
+    "first_appearance_group_order": 241,
+    "word_ids": [
+      "N4:562"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:pn",
+    "first_appearance_group_order": 242,
+    "word_ids": [
+      "N4:46"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:adj-no",
+    "first_appearance_group_order": 243,
+    "word_ids": [
+      "N4:375"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:v1",
+    "first_appearance_group_order": 244,
+    "word_ids": [
+      "N4:28"
+    ]
+  },
+  {
+    "group_id": "N4:emotion-resolve",
+    "first_appearance_group_order": 245,
+    "word_ids": [
+      "N4:564"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:exp",
+    "first_appearance_group_order": 246,
+    "word_ids": [
+      "N4:446",
+      "N4:623"
+    ]
+  },
+  {
+    "group_id": "N4:weather",
+    "first_appearance_group_order": 247,
+    "word_ids": [
+      "N4:516"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:v5s",
+    "first_appearance_group_order": 248,
+    "word_ids": [
+      "N4:620"
+    ]
+  },
+  {
+    "group_id": "N4:hobby-stage",
+    "first_appearance_group_order": 249,
+    "word_ids": [
+      "N4:217",
+      "N4:474"
+    ]
+  },
+  {
+    "group_id": "N4:work-attitude-runtime",
+    "first_appearance_group_order": 250,
+    "word_ids": [
+      "N4:567"
+    ]
+  },
+  {
+    "group_id": "N4:health-prevention",
+    "first_appearance_group_order": 251,
+    "word_ids": [
+      "N4:185"
+    ]
+  },
+  {
+    "group_id": "N4:stage-culture",
+    "first_appearance_group_order": 252,
+    "word_ids": [
+      "N4:243"
+    ]
+  },
+  {
+    "group_id": "N4:unassigned:v5r",
+    "first_appearance_group_order": 253,
+    "word_ids": [
+      "N4:460"
+    ]
+  },
+  {
+    "group_id": "N3:impression-senses",
+    "first_appearance_group_order": 254,
+    "word_ids": [
+      "N3:236",
+      "N3:793",
+      "N3:1084",
+      "N3:661",
+      "N3:95",
+      "N3:460",
+      "N3:852",
+      "N3:833",
+      "N3:399",
+      "N3:1381"
+    ]
+  },
+  {
+    "group_id": "N3:problem-runtime",
+    "first_appearance_group_order": 255,
+    "word_ids": [
+      "N3:143",
+      "N3:355",
+      "N3:179",
+      "N3:549",
+      "N3:726",
+      "N3:589",
+      "N3:219",
+      "N3:81",
+      "N3:571",
+      "N3:18",
+      "N3:541",
+      "N3:202",
+      "N3:543",
+      "N3:557",
+      "N3:1419"
+    ]
+  },
+  {
+    "group_id": "N3:meeting-decision",
+    "first_appearance_group_order": 256,
+    "word_ids": [
+      "N3:42",
+      "N3:211",
+      "N3:129",
+      "N3:83",
+      "N3:372",
+      "N3:147",
+      "N3:146",
+      "N3:88",
+      "N3:307",
+      "N3:524",
+      "N3:280",
+      "N3:411",
+      "N3:709",
+      "N3:487",
+      "N3:898"
+    ]
+  },
+  {
+    "group_id": "N3:finance-bank",
+    "first_appearance_group_order": 257,
+    "word_ids": [
+      "N3:6",
+      "N3:940",
+      "N3:896",
+      "N3:386",
+      "N3:530",
+      "N3:1455",
+      "N3:855",
+      "N3:1522",
+      "N3:364",
+      "N3:1343",
+      "N3:1361",
+      "N3:1608"
+    ]
+  },
+  {
+    "group_id": "N3:emotion-resolve",
+    "first_appearance_group_order": 258,
+    "word_ids": [
+      "N3:831",
+      "N3:552",
+      "N3:704",
+      "N3:933",
+      "N3:250",
+      "N3:783",
+      "N3:1111",
+      "N3:539",
+      "N3:1064",
+      "N3:234",
+      "N3:835",
+      "N3:1571"
+    ]
+  },
+  {
+    "group_id": "N3:relationships-conflict",
+    "first_appearance_group_order": 259,
+    "word_ids": [
+      "N3:706",
+      "N3:437",
+      "N3:458",
+      "N3:711",
+      "N3:1266",
+      "N3:186",
+      "N3:69",
+      "N3:198",
+      "N3:703",
+      "N3:1396",
+      "N3:1048"
+    ]
+  },
+  {
+    "group_id": "N3:movement-pair",
+    "first_appearance_group_order": 260,
+    "word_ids": [
+      "N3:1127",
+      "N3:1316",
+      "N3:1262",
+      "N3:286",
+      "N3:1392",
+      "N3:252",
+      "N3:628",
+      "N3:618",
+      "N3:1014",
+      "N3:1360",
+      "N3:1393",
+      "N3:598"
+    ]
+  },
+  {
+    "group_id": "N3:accident",
+    "first_appearance_group_order": 261,
+    "word_ids": [
+      "N3:343",
+      "N3:591",
+      "N3:408",
+      "N3:1029",
+      "N3:227",
+      "N3:1222",
+      "N3:537",
+      "N3:1427",
+      "N3:7",
+      "N3:955",
+      "N3:17"
+    ]
+  },
+  {
+    "group_id": "N3:health-accident",
+    "first_appearance_group_order": 262,
+    "word_ids": [
+      "N3:1110",
+      "N3:934",
+      "N3:310",
+      "N3:971",
+      "N3:254",
+      "N3:66",
+      "N3:1596"
+    ]
+  },
+  {
+    "group_id": "N3:drinks",
+    "first_appearance_group_order": 263,
+    "word_ids": [
+      "N3:195",
+      "N3:312",
+      "N3:713",
+      "N3:802",
+      "N3:243",
+      "N3:72",
+      "N3:74",
+      "N3:1346",
+      "N3:756",
+      "N3:1490"
+    ]
+  },
+  {
+    "group_id": "N3:meal-home",
+    "first_appearance_group_order": 264,
+    "word_ids": [
+      "N3:1141",
+      "N3:289",
+      "N3:1046",
+      "N3:1457",
+      "N3:677",
+      "N3:736",
+      "N3:928",
+      "N3:1194",
+      "N3:1320",
+      "N3:1093",
+      "N3:245",
+      "N3:1231",
+      "N3:1230"
+    ]
+  },
+  {
+    "group_id": "N3:food-kitchen",
+    "first_appearance_group_order": 265,
+    "word_ids": [
+      "N3:1297",
+      "N3:285",
+      "N3:1271",
+      "N3:1323",
+      "N3:40",
+      "N3:1435",
+      "N3:1317",
+      "N3:1081",
+      "N3:49"
+    ]
+  },
+  {
+    "group_id": "N3:study-school",
+    "first_appearance_group_order": 266,
+    "word_ids": [
+      "N3:863",
+      "N3:1334",
+      "N3:1425",
+      "N3:1155",
+      "N3:126",
+      "N3:1219",
+      "N3:423",
+      "N3:811",
+      "N3:752",
+      "N3:1420",
+      "N3:733",
+      "N3:1452"
+    ]
+  },
+  {
+    "group_id": "N3:change-trends",
+    "first_appearance_group_order": 267,
+    "word_ids": [
+      "N3:1058",
+      "N3:1312",
+      "N3:1286",
+      "N3:1398",
+      "N3:1589",
+      "N3:455",
+      "N3:181",
+      "N3:1352",
+      "N3:741",
+      "N3:643",
+      "N3:251",
+      "N3:981"
+    ]
+  },
+  {
+    "group_id": "N3:quantity-allocation",
+    "first_appearance_group_order": 268,
+    "word_ids": [
+      "N3:144",
+      "N3:25",
+      "N3:428",
+      "N3:155",
+      "N3:15",
+      "N3:777",
+      "N3:525",
+      "N3:663",
+      "N3:1618",
+      "N3:94",
+      "N3:46"
+    ]
+  },
+  {
+    "group_id": "N3:food-container",
+    "first_appearance_group_order": 269,
+    "word_ids": [
+      "N3:370",
+      "N3:997",
+      "N3:1044",
+      "N3:1245",
+      "N3:1326",
+      "N3:1333",
+      "N3:1478",
+      "N3:1615",
+      "N3:1582",
+      "N3:1443"
+    ]
+  },
+  {
+    "group_id": "N3:community",
+    "first_appearance_group_order": 270,
+    "word_ids": [
+      "N3:156",
+      "N3:279",
+      "N3:856",
+      "N3:104",
+      "N3:721",
+      "N3:276",
+      "N3:667",
+      "N3:476",
+      "N3:339",
+      "N3:1453",
+      "N3:100",
+      "N3:782",
+      "N3:626",
+      "N3:957"
+    ]
+  },
+  {
+    "group_id": "N3:execution-plan",
+    "first_appearance_group_order": 271,
+    "word_ids": [
+      "N3:270",
+      "N3:1373",
+      "N3:505",
+      "N3:786",
+      "N3:314",
+      "N3:1304",
+      "N3:1370",
+      "N3:745",
+      "N3:565",
+      "N3:296",
+      "N3:850",
+      "N3:1409"
+    ]
+  },
+  {
+    "group_id": "N3:work-outcome-runtime",
+    "first_appearance_group_order": 272,
+    "word_ids": [
+      "N3:309",
+      "N3:1648",
+      "N3:184",
+      "N3:44",
+      "N3:278",
+      "N3:45",
+      "N3:168",
+      "N3:680",
+      "N3:630",
+      "N3:682",
+      "N3:1555",
+      "N3:1158",
+      "N3:84"
+    ]
+  },
+  {
+    "group_id": "N3:schedule-days",
+    "first_appearance_group_order": 273,
+    "word_ids": [
+      "N3:282",
+      "N3:442",
+      "N3:367",
+      "N3:714",
+      "N3:1356",
+      "N3:478",
+      "N3:369",
+      "N3:1401",
+      "N3:1247",
+      "N3:333",
+      "N3:336",
+      "N3:68",
+      "N3:4",
+      "N3:106",
+      "N3:1371",
+      "N3:568",
+      "N3:422",
+      "N3:1325",
+      "N3:588",
+      "N3:98"
+    ]
+  },
+  {
+    "group_id": "N3:timing-events",
+    "first_appearance_group_order": 274,
+    "word_ids": [
+      "N3:396",
+      "N3:10",
+      "N3:295",
+      "N3:720",
+      "N3:952",
+      "N3:183",
+      "N3:1562",
+      "N3:1097",
+      "N3:1584",
+      "N3:632",
+      "N3:888",
+      "N3:39"
+    ]
+  },
+  {
+    "group_id": "N3:study-language",
+    "first_appearance_group_order": 275,
+    "word_ids": [
+      "N3:671",
+      "N3:798",
+      "N3:311",
+      "N3:426",
+      "N3:751",
+      "N3:662",
+      "N3:1418",
+      "N3:1521",
+      "N3:1613",
+      "N3:1348",
+      "N3:1459",
+      "N3:1607",
+      "N3:63"
+    ]
+  },
+  {
+    "group_id": "N3:study-research",
+    "first_appearance_group_order": 276,
+    "word_ids": [
+      "N3:480",
+      "N3:1378",
+      "N3:178",
+      "N3:1150",
+      "N3:1402",
+      "N3:323",
+      "N3:927",
+      "N3:621",
+      "N3:425",
+      "N3:851"
+    ]
+  },
+  {
+    "group_id": "N3:community-people",
+    "first_appearance_group_order": 277,
+    "word_ids": [
+      "N3:738",
+      "N3:125",
+      "N3:375",
+      "N3:302",
+      "N3:352",
+      "N3:490",
+      "N3:523",
+      "N3:966",
+      "N3:1041",
+      "N3:967",
+      "N3:760"
+    ]
+  },
+  {
+    "group_id": "N3:life-stages",
+    "first_appearance_group_order": 278,
+    "word_ids": [
+      "N3:109",
+      "N3:1091",
+      "N3:224",
+      "N3:1202",
+      "N3:35",
+      "N3:165",
+      "N3:601",
+      "N3:1070",
+      "N3:171",
+      "N3:694",
+      "N3:1499",
+      "N3:191",
+      "N3:1578"
+    ]
+  },
+  {
+    "group_id": "N3:discussion-choice",
+    "first_appearance_group_order": 279,
+    "word_ids": [
+      "N3:28",
+      "N3:187",
+      "N3:1173",
+      "N3:2",
+      "N3:13",
+      "N3:1540",
+      "N3:12",
+      "N3:291",
+      "N3:1024",
+      "N3:241",
+      "N3:1045",
+      "N3:395",
+      "N3:99",
+      "N3:230"
+    ]
+  },
+  {
+    "group_id": "N3:permissions-explanation",
+    "first_appearance_group_order": 280,
+    "word_ids": [
+      "N3:902",
+      "N3:48",
+      "N3:1486",
+      "N3:750",
+      "N3:1421",
+      "N3:1345",
+      "N3:391",
+      "N3:1605",
+      "N3:617",
+      "N3:22",
+      "N3:29"
+    ]
+  },
+  {
+    "group_id": "N3:nature-water",
+    "first_appearance_group_order": 281,
+    "word_ids": [
+      "N3:1403",
+      "N3:840",
+      "N3:636",
+      "N3:1235",
+      "N3:1313",
+      "N3:1448",
+      "N3:1424",
+      "N3:734",
+      "N3:1463",
+      "N3:707",
+      "N3:1354",
+      "N3:1581"
+    ]
+  },
+  {
+    "group_id": "N3:job-salary",
+    "first_appearance_group_order": 282,
+    "word_ids": [
+      "N3:941",
+      "N3:657",
+      "N3:1102",
+      "N3:1130",
+      "N3:558",
+      "N3:259",
+      "N3:1288",
+      "N3:1248",
+      "N3:606",
+      "N3:1331",
+      "N3:1101",
+      "N3:1243",
+      "N3:1506"
+    ]
+  },
+  {
+    "group_id": "N3:shop-service",
+    "first_appearance_group_order": 283,
+    "word_ids": [
+      "N3:1083",
+      "N3:649",
+      "N3:522",
+      "N3:182",
+      "N3:728",
+      "N3:271",
+      "N3:515",
+      "N3:819",
+      "N3:1281",
+      "N3:1514",
+      "N3:762",
+      "N3:763",
+      "N3:1630"
+    ]
+  },
+  {
+    "group_id": "N3:nature-landscape",
+    "first_appearance_group_order": 284,
+    "word_ids": [
+      "N3:23",
+      "N3:268",
+      "N3:880",
+      "N3:903",
+      "N3:1436",
+      "N3:634",
+      "N3:62",
+      "N3:627"
+    ]
+  },
+  {
+    "group_id": "N3:travel-route",
+    "first_appearance_group_order": 285,
+    "word_ids": [
+      "N3:528",
+      "N3:1413",
+      "N3:231",
+      "N3:502",
+      "N3:1164",
+      "N3:1256",
+      "N3:1389",
+      "N3:1384"
+    ]
+  },
+  {
+    "group_id": "N3:connection-pair",
+    "first_appearance_group_order": 286,
+    "word_ids": [
+      "N3:712",
+      "N3:679",
+      "N3:843",
+      "N3:620",
+      "N3:1292",
+      "N3:1560",
+      "N3:1609",
+      "N3:223",
+      "N3:1603",
+      "N3:1263",
+      "N3:1612",
+      "N3:1617"
+    ]
+  },
+  {
+    "group_id": "N3:actions-general",
+    "first_appearance_group_order": 287,
+    "word_ids": [
+      "N3:1131",
+      "N3:516",
+      "N3:610",
+      "N3:670",
+      "N3:797",
+      "N3:30",
+      "N3:702"
+    ]
+  },
+  {
+    "group_id": "N3:manufacturing",
+    "first_appearance_group_order": 288,
+    "word_ids": [
+      "N3:331",
+      "N3:546",
+      "N3:542",
+      "N3:470",
+      "N3:170",
+      "N3:200",
+      "N3:1025",
+      "N3:1034",
+      "N3:305",
+      "N3:660",
+      "N3:1298",
+      "N3:1137",
+      "N3:1038",
+      "N3:145",
+      "N3:1291"
+    ]
+  },
+  {
+    "group_id": "N3:food-nutrition",
+    "first_appearance_group_order": 289,
+    "word_ids": [
+      "N3:936",
+      "N3:53",
+      "N3:868",
+      "N3:908",
+      "N3:1100",
+      "N3:1267",
+      "N3:725",
+      "N3:590",
+      "N3:1008",
+      "N3:1321",
+      "N3:256",
+      "N3:1250",
+      "N3:258"
+    ]
+  },
+  {
+    "group_id": "N3:food-farming",
+    "first_appearance_group_order": 290,
+    "word_ids": [
+      "N3:592",
+      "N3:1067",
+      "N3:1169",
+      "N3:1109",
+      "N3:781",
+      "N3:1293",
+      "N3:1649",
+      "N3:1004",
+      "N3:1338",
+      "N3:1054",
+      "N3:1363",
+      "N3:1505",
+      "N3:1485"
+    ]
+  },
+  {
+    "group_id": "N3:evidence-check",
+    "first_appearance_group_order": 291,
+    "word_ids": [
+      "N3:57",
+      "N3:269",
+      "N3:124",
+      "N3:320",
+      "N3:520",
+      "N3:953",
+      "N3:815",
+      "N3:686",
+      "N3:1138",
+      "N3:1546",
+      "N3:1355"
+    ]
+  },
+  {
+    "group_id": "N3:degree-types",
+    "first_appearance_group_order": 292,
+    "word_ids": [
+      "N3:159",
+      "N3:1104",
+      "N3:453",
+      "N3:1119",
+      "N3:1272",
+      "N3:1142",
+      "N3:841",
+      "N3:418",
+      "N3:1107",
+      "N3:52",
+      "N3:1121",
+      "N3:56",
+      "N3:1632",
+      "N3:1423",
+      "N3:1629",
+      "N3:1537",
+      "N3:993",
+      "N3:1015",
+      "N3:407",
+      "N3:50",
+      "N3:1529",
+      "N3:1227",
+      "N3:1594"
+    ]
+  },
+  {
+    "group_id": "N3:methods-compare",
+    "first_appearance_group_order": 293,
+    "word_ids": [
+      "N3:61",
+      "N3:507",
+      "N3:297",
+      "N3:775",
+      "N3:909"
+    ]
+  },
+  {
+    "group_id": "N3:comparison-qualities",
+    "first_appearance_group_order": 294,
+    "word_ids": [
+      "N3:117",
+      "N3:930",
+      "N3:324",
+      "N3:1303",
+      "N3:1574",
+      "N3:560",
+      "N3:1287",
+      "N3:517"
+    ]
+  },
+  {
+    "group_id": "N3:quantity-scope",
+    "first_appearance_group_order": 295,
+    "word_ids": [
+      "N3:1126",
+      "N3:564",
+      "N3:887",
+      "N3:1430",
+      "N3:743",
+      "N3:1255",
+      "N3:701",
+      "N3:24",
+      "N3:1375",
+      "N3:1639"
+    ]
+  },
+  {
+    "group_id": "N3:prefix-size",
+    "first_appearance_group_order": 296,
+    "word_ids": [
+      "N3:911",
+      "N3:89",
+      "N3:361",
+      "N3:404",
+      "N3:27",
+      "N3:614",
+      "N3:166",
+      "N3:1635",
+      "N3:439",
+      "N3:910",
+      "N3:32"
+    ]
+  },
+  {
+    "group_id": "N3:talk-impression",
+    "first_appearance_group_order": 297,
+    "word_ids": [
+      "N3:436",
+      "N3:1071",
+      "N3:1400",
+      "N3:1295",
+      "N3:169",
+      "N3:107",
+      "N3:1621",
+      "N3:1305",
+      "N3:1447",
+      "N3:406",
+      "N3:1643",
+      "N3:551",
+      "N3:47",
+      "N3:14"
+    ]
+  },
+  {
+    "group_id": "N3:native-origin",
+    "first_appearance_group_order": 298,
+    "word_ids": [
+      "N3:749",
+      "N3:748",
+      "N3:767",
+      "N3:92",
+      "N3:642",
+      "N3:387",
+      "N3:1220",
+      "N3:151",
+      "N3:301",
+      "N3:613"
+    ]
+  },
+  {
+    "group_id": "N3:transport-directions",
+    "first_appearance_group_order": 299,
+    "word_ids": [
+      "N3:303",
+      "N3:929",
+      "N3:906",
+      "N3:1276",
+      "N3:1460",
+      "N3:1213",
+      "N3:1269",
+      "N3:1005",
+      "N3:1172",
+      "N3:828",
+      "N3:739",
+      "N3:1428"
+    ]
+  },
+  {
+    "group_id": "N3:travel-overseas",
+    "first_appearance_group_order": 300,
+    "word_ids": [
+      "N3:189",
+      "N3:466",
+      "N3:91",
+      "N3:330",
+      "N3:812",
+      "N3:1474",
+      "N3:1261",
+      "N3:199",
+      "N3:1590",
+      "N3:218",
+      "N3:633",
+      "N3:1283"
+    ]
+  },
+  {
+    "group_id": "N3:history-future",
+    "first_appearance_group_order": 301,
+    "word_ids": [
+      "N3:86",
+      "N3:373",
+      "N3:1458",
+      "N3:185",
+      "N3:730",
+      "N3:342",
+      "N3:1585",
+      "N3:1200",
+      "N3:498",
+      "N3:1092"
+    ]
+  },
+  {
+    "group_id": "N3:sudden-events",
+    "first_appearance_group_order": 302,
+    "word_ids": [
+      "N3:346",
+      "N3:1238",
+      "N3:1163",
+      "N3:544",
+      "N3:188",
+      "N3:26",
+      "N3:220",
+      "N3:1159"
+    ]
+  },
+  {
+    "group_id": "N3:timing-repeated-action",
+    "first_appearance_group_order": 303,
+    "word_ids": [
+      "N3:127",
+      "N3:803",
+      "N3:823",
+      "N3:1327",
+      "N3:1344",
+      "N3:73",
+      "N3:1215",
+      "N3:1544"
+    ]
+  },
+  {
+    "group_id": "N3:memory-night",
+    "first_appearance_group_order": 304,
+    "word_ids": [
+      "N3:737",
+      "N3:761",
+      "N3:1031",
+      "N3:110",
+      "N3:1597",
+      "N3:70",
+      "N3:654",
+      "N3:1479",
+      "N3:1480",
+      "N3:36",
+      "N3:884",
+      "N3:65"
+    ]
+  },
+  {
+    "group_id": "N3:government",
+    "first_appearance_group_order": 305,
+    "word_ids": [
+      "N3:666",
+      "N3:672",
+      "N3:475",
+      "N3:150",
+      "N3:149",
+      "N3:135",
+      "N3:795",
+      "N3:747",
+      "N3:292",
+      "N3:294",
+      "N3:78",
+      "N3:518"
+    ]
+  },
+  {
+    "group_id": "N3:study-goal",
+    "first_appearance_group_order": 306,
+    "word_ids": [
+      "N3:382",
+      "N3:96",
+      "N3:298",
+      "N3:580",
+      "N3:235",
+      "N3:43",
+      "N3:572",
+      "N3:290",
+      "N3:162",
+      "N3:800",
+      "N3:658",
+      "N3:1364"
+    ]
+  },
+  {
+    "group_id": "N3:events-and-signup",
+    "first_appearance_group_order": 307,
+    "word_ids": [
+      "N3:77",
+      "N3:1300",
+      "N3:1277",
+      "N3:173",
+      "N3:526",
+      "N3:209",
+      "N3:848",
+      "N3:1179",
+      "N3:1547",
+      "N3:1512",
+      "N3:600"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-sport",
+    "first_appearance_group_order": 308,
+    "word_ids": [
+      "N3:354",
+      "N3:97",
+      "N3:464",
+      "N3:371",
+      "N3:275",
+      "N3:393",
+      "N3:1278",
+      "N3:60",
+      "N3:208",
+      "N3:1314",
+      "N3:1507",
+      "N3:1377",
+      "N3:1510"
+    ]
+  },
+  {
+    "group_id": "N3:relationships",
+    "first_appearance_group_order": 309,
+    "word_ids": [
+      "N3:193",
+      "N3:206",
+      "N3:379",
+      "N3:115",
+      "N3:804",
+      "N3:1113",
+      "N3:1322",
+      "N3:866",
+      "N3:1023",
+      "N3:1252",
+      "N3:1476",
+      "N3:1021"
+    ]
+  },
+  {
+    "group_id": "N3:relationship-love",
+    "first_appearance_group_order": 310,
+    "word_ids": [
+      "N3:244",
+      "N3:977",
+      "N3:472",
+      "N3:488",
+      "N3:1189",
+      "N3:1434",
+      "N3:825",
+      "N3:1050",
+      "N3:1170",
+      "N3:1188",
+      "N3:421",
+      "N3:776"
+    ]
+  },
+  {
+    "group_id": "N3:relationships-life",
+    "first_appearance_group_order": 311,
+    "word_ids": [
+      "N3:116",
+      "N3:363",
+      "N3:574",
+      "N3:54",
+      "N3:308",
+      "N3:1114",
+      "N3:1282",
+      "N3:473",
+      "N3:397",
+      "N3:837",
+      "N3:983"
+    ]
+  },
+  {
+    "group_id": "N3:family",
+    "first_appearance_group_order": 312,
+    "word_ids": [
+      "N3:118",
+      "N3:119",
+      "N3:905",
+      "N3:390",
+      "N3:1489",
+      "N3:655",
+      "N3:1098",
+      "N3:1552",
+      "N3:937",
+      "N3:1066",
+      "N3:616",
+      "N3:440"
+    ]
+  },
+  {
+    "group_id": "N3:communication",
+    "first_appearance_group_order": 313,
+    "word_ids": [
+      "N3:228",
+      "N3:481",
+      "N3:51",
+      "N3:924",
+      "N3:204",
+      "N3:805",
+      "N3:1187",
+      "N3:1468"
+    ]
+  },
+  {
+    "group_id": "N3:society",
+    "first_appearance_group_order": 314,
+    "word_ids": [
+      "N3:818",
+      "N3:816",
+      "N3:175",
+      "N3:283",
+      "N3:133",
+      "N3:1068",
+      "N3:108",
+      "N3:131",
+      "N3:935",
+      "N3:1053",
+      "N3:874",
+      "N3:1497"
+    ]
+  },
+  {
+    "group_id": "N3:culture",
+    "first_appearance_group_order": 315,
+    "word_ids": [
+      "N3:864",
+      "N3:719",
+      "N3:105",
+      "N3:540",
+      "N3:1259",
+      "N3:1076",
+      "N3:1239",
+      "N3:638",
+      "N3:1471",
+      "N3:1351",
+      "N3:90"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-art",
+    "first_appearance_group_order": 316,
+    "word_ids": [
+      "N3:216",
+      "N3:215",
+      "N3:267",
+      "N3:1151",
+      "N3:264",
+      "N3:1124",
+      "N3:448",
+      "N3:321",
+      "N3:820",
+      "N3:1383",
+      "N3:1085"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-stage",
+    "first_appearance_group_order": 317,
+    "word_ids": [
+      "N3:573",
+      "N3:944",
+      "N3:306",
+      "N3:461",
+      "N3:569",
+      "N3:624",
+      "N3:647",
+      "N3:1264",
+      "N3:1302",
+      "N3:1374",
+      "N3:1372",
+      "N3:1090"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-books",
+    "first_appearance_group_order": 318,
+    "word_ids": [
+      "N3:401",
+      "N3:446",
+      "N3:429",
+      "N3:293",
+      "N3:830",
+      "N3:566",
+      "N3:260",
+      "N3:985",
+      "N3:1412",
+      "N3:1199",
+      "N3:486",
+      "N3:362"
+    ]
+  },
+  {
+    "group_id": "N3:stage-culture",
+    "first_appearance_group_order": 319,
+    "word_ids": [
+      "N3:93",
+      "N3:1362",
+      "N3:980",
+      "N3:645",
+      "N3:1152",
+      "N3:412",
+      "N3:1260",
+      "N3:1433",
+      "N3:1515",
+      "N3:1520"
+    ]
+  },
+  {
+    "group_id": "N3:health-body",
+    "first_appearance_group_order": 320,
+    "word_ids": [
+      "N3:962",
+      "N3:400",
+      "N3:122",
+      "N3:1509",
+      "N3:1332",
+      "N3:471",
+      "N3:604",
+      "N3:419",
+      "N3:596",
+      "N3:1306",
+      "N3:1216",
+      "N3:755"
+    ]
+  },
+  {
+    "group_id": "N3:health-visit",
+    "first_appearance_group_order": 321,
+    "word_ids": [
+      "N3:138",
+      "N3:465",
+      "N3:152",
+      "N3:1003",
+      "N3:447",
+      "N3:457",
+      "N3:562",
+      "N3:148",
+      "N3:112",
+      "N3:1201",
+      "N3:1429",
+      "N3:969",
+      "N3:1548"
+    ]
+  },
+  {
+    "group_id": "N3:nature-life",
+    "first_appearance_group_order": 322,
+    "word_ids": [
+      "N3:1195",
+      "N3:1500",
+      "N3:988",
+      "N3:1339",
+      "N3:1153",
+      "N3:1175",
+      "N3:1289",
+      "N3:1358",
+      "N3:1257",
+      "N3:1533"
+    ]
+  },
+  {
+    "group_id": "N3:academics-subjects",
+    "first_appearance_group_order": 323,
+    "word_ids": [
+      "N3:615",
+      "N3:881",
+      "N3:947",
+      "N3:365",
+      "N3:467",
+      "N3:368",
+      "N3:555",
+      "N3:612",
+      "N3:945",
+      "N3:609",
+      "N3:1051",
+      "N3:563"
+    ]
+  },
+  {
+    "group_id": "N3:school-classroom",
+    "first_appearance_group_order": 324,
+    "word_ids": [
+      "N3:1484",
+      "N3:1148",
+      "N3:1541",
+      "N3:1432",
+      "N3:402",
+      "N3:1236",
+      "N3:1466",
+      "N3:1089",
+      "N3:1143",
+      "N3:1550"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-address",
+    "first_appearance_group_order": 325,
+    "word_ids": [
+      "N3:137",
+      "N3:990",
+      "N3:1575",
+      "N3:163",
+      "N3:697"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-introduction",
+    "first_appearance_group_order": 326,
+    "word_ids": [
+      "N3:8",
+      "N3:358",
+      "N3:678",
+      "N3:38",
+      "N3:87",
+      "N3:128",
+      "N3:1",
+      "N3:1475",
+      "N3:954",
+      "N3:347",
+      "N3:594",
+      "N3:727",
+      "N3:1186",
+      "N3:409",
+      "N3:67",
+      "N3:623",
+      "N3:1651",
+      "N3:771",
+      "N3:1527",
+      "N3:221"
+    ]
+  },
+  {
+    "group_id": "N3:work-burdens-runtime",
+    "first_appearance_group_order": 327,
+    "word_ids": [
+      "N3:578",
+      "N3:1477",
+      "N3:1504",
+      "N3:550",
+      "N3:205",
+      "N3:847",
+      "N3:1032",
+      "N3:417",
+      "N3:659",
+      "N3:883",
+      "N3:1414"
+    ]
+  },
+  {
+    "group_id": "N3:office-roles",
+    "first_appearance_group_order": 328,
+    "word_ids": [
+      "N3:142",
+      "N3:785",
+      "N3:192",
+      "N3:337",
+      "N3:59",
+      "N3:392",
+      "N3:340",
+      "N3:1379",
+      "N3:410",
+      "N3:901"
+    ]
+  },
+  {
+    "group_id": "N3:report-materials",
+    "first_appearance_group_order": 329,
+    "word_ids": [
+      "N3:385",
+      "N3:153",
+      "N3:154",
+      "N3:405",
+      "N3:964",
+      "N3:272",
+      "N3:1406",
+      "N3:774",
+      "N3:807",
+      "N3:1570"
+    ]
+  },
+  {
+    "group_id": "N3:organization-runtime",
+    "first_appearance_group_order": 330,
+    "word_ids": [
+      "N3:140",
+      "N3:1340",
+      "N3:394",
+      "N3:907",
+      "N3:338",
+      "N3:918",
+      "N3:514",
+      "N3:1096",
+      "N3:1315",
+      "N3:1407"
+    ]
+  },
+  {
+    "group_id": "N3:shopping",
+    "first_appearance_group_order": 331,
+    "word_ids": [
+      "N3:180",
+      "N3:1652",
+      "N3:1197",
+      "N3:456",
+      "N3:388",
+      "N3:265",
+      "N3:85",
+      "N3:329",
+      "N3:716",
+      "N3:360",
+      "N3:71",
+      "N3:284",
+      "N3:1042",
+      "N3:384",
+      "N3:794",
+      "N3:577",
+      "N3:567",
+      "N3:1040"
+    ]
+  },
+  {
+    "group_id": "N3:shopping-materials",
+    "first_appearance_group_order": 332,
+    "word_ids": [
+      "N3:970",
+      "N3:5",
+      "N3:497",
+      "N3:779",
+      "N3:1482",
+      "N3:1140",
+      "N3:1296",
+      "N3:1557",
+      "N3:1624",
+      "N3:1579",
+      "N3:1444"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-response",
+    "first_appearance_group_order": 333,
+    "word_ids": [
+      "N3:21",
+      "N3:201",
+      "N3:548",
+      "N3:160",
+      "N3:161",
+      "N3:608",
+      "N3:1442",
+      "N3:210",
+      "N3:20",
+      "N3:766"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-chat-scene",
+    "first_appearance_group_order": 334,
+    "word_ids": [
+      "N3:879",
+      "N3:513",
+      "N3:688",
+      "N3:1204",
+      "N3:644",
+      "N3:357",
+      "N3:875",
+      "N3:1082",
+      "N3:64",
+      "N3:605"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-discussion",
+    "first_appearance_group_order": 335,
+    "word_ids": [
+      "N3:41",
+      "N3:951",
+      "N3:120",
+      "N3:261",
+      "N3:207",
+      "N3:462",
+      "N3:1128",
+      "N3:495",
+      "N3:121",
+      "N3:262",
+      "N3:561",
+      "N3:698"
+    ]
+  },
+  {
+    "group_id": "N3:religion",
+    "first_appearance_group_order": 336,
+    "word_ids": [
+      "N3:389",
+      "N3:1382",
+      "N3:313",
+      "N3:1156",
+      "N3:1454",
+      "N3:1431",
+      "N3:1634"
+    ]
+  },
+  {
+    "group_id": "N3:history-conflict",
+    "first_appearance_group_order": 337,
+    "word_ids": [
+      "N3:685",
+      "N3:1002",
+      "N3:695",
+      "N3:917",
+      "N3:806",
+      "N3:332",
+      "N3:978",
+      "N3:700",
+      "N3:304",
+      "N3:482",
+      "N3:865",
+      "N3:469",
+      "N3:808",
+      "N3:449",
+      "N3:435",
+      "N3:1554",
+      "N3:479"
+    ]
+  },
+  {
+    "group_id": "N3:society-progress",
+    "first_appearance_group_order": 338,
+    "word_ids": [
+      "N3:134",
+      "N3:226",
+      "N3:974",
+      "N3:1532",
+      "N3:919",
+      "N3:474",
+      "N3:640",
+      "N3:1174",
+      "N3:920",
+      "N3:1556"
+    ]
+  },
+  {
+    "group_id": "N3:home-actions",
+    "first_appearance_group_order": 339,
+    "word_ids": [
+      "N3:1599",
+      "N3:584",
+      "N3:1125",
+      "N3:253",
+      "N3:1112",
+      "N3:1311",
+      "N3:263",
+      "N3:1380",
+      "N3:1561",
+      "N3:859",
+      "N3:773"
+    ]
+  },
+  {
+    "group_id": "N3:appearance",
+    "first_appearance_group_order": 340,
+    "word_ids": [
+      "N3:1206",
+      "N3:1349",
+      "N3:1350",
+      "N3:103",
+      "N3:1022",
+      "N3:860",
+      "N3:963",
+      "N3:1353",
+      "N3:586",
+      "N3:1087"
+    ]
+  },
+  {
+    "group_id": "N3:clothing",
+    "first_appearance_group_order": 341,
+    "word_ids": [
+      "N3:1451",
+      "N3:1146",
+      "N3:1020",
+      "N3:1072",
+      "N3:1399",
+      "N3:1623",
+      "N3:1600",
+      "N3:635",
+      "N3:1094",
+      "N3:76",
+      "N3:894",
+      "N3:1492",
+      "N3:1226"
+    ]
+  },
+  {
+    "group_id": "N3:emotion-stress",
+    "first_appearance_group_order": 342,
+    "word_ids": [
+      "N3:1536",
+      "N3:246",
+      "N3:925",
+      "N3:376",
+      "N3:1391",
+      "N3:1324",
+      "N3:508",
+      "N3:1115",
+      "N3:836",
+      "N3:534",
+      "N3:485",
+      "N3:1508",
+      "N3:607"
+    ]
+  },
+  {
+    "group_id": "N3:relationship-trust",
+    "first_appearance_group_order": 343,
+    "word_ids": [
+      "N3:319",
+      "N3:318",
+      "N3:913",
+      "N3:916",
+      "N3:956",
+      "N3:1176",
+      "N3:1077",
+      "N3:1192",
+      "N3:867",
+      "N3:1258",
+      "N3:1047",
+      "N3:1390"
+    ]
+  },
+  {
+    "group_id": "N3:emotional-mental",
+    "first_appearance_group_order": 344,
+    "word_ids": [
+      "N3:328",
+      "N3:1057",
+      "N3:809",
+      "N3:651",
+      "N3:327",
+      "N3:1181",
+      "N3:1299",
+      "N3:1009",
+      "N3:1336",
+      "N3:1524"
+    ]
+  },
+  {
+    "group_id": "N3:relationships-feelings",
+    "first_appearance_group_order": 345,
+    "word_ids": [
+      "N3:984",
+      "N3:1437",
+      "N3:676",
+      "N3:687",
+      "N3:583",
+      "N3:1470",
+      "N3:1422",
+      "N3:1619",
+      "N3:1598"
+    ]
+  },
+  {
+    "group_id": "N3:nature-land",
+    "first_appearance_group_order": 346,
+    "word_ids": [
+      "N3:315",
+      "N3:174",
+      "N3:75",
+      "N3:141",
+      "N3:1133",
+      "N3:1410",
+      "N3:1449",
+      "N3:1149",
+      "N3:1049",
+      "N3:1595",
+      "N3:987",
+      "N3:1253"
+    ]
+  },
+  {
+    "group_id": "N3:science-environment",
+    "first_appearance_group_order": 347,
+    "word_ids": [
+      "N3:1074",
+      "N3:1065",
+      "N3:157",
+      "N3:690",
+      "N3:1063",
+      "N3:377",
+      "N3:664",
+      "N3:1275",
+      "N3:1395",
+      "N3:511",
+      "N3:769"
+    ]
+  },
+  {
+    "group_id": "N3:number-metrics",
+    "first_appearance_group_order": 348,
+    "word_ids": [
+      "N3:900",
+      "N3:639",
+      "N3:111",
+      "N3:37",
+      "N3:1106",
+      "N3:9",
+      "N3:629",
+      "N3:986",
+      "N3:1310",
+      "N3:862",
+      "N3:299",
+      "N3:242",
+      "N3:1647"
+    ]
+  },
+  {
+    "group_id": "N3:condition-expressions",
+    "first_appearance_group_order": 349,
+    "word_ids": [
+      "N3:196",
+      "N3:1129",
+      "N3:1147",
+      "N3:483",
+      "N3:506",
+      "N3:873",
+      "N3:556",
+      "N3:575",
+      "N3:1573",
+      "N3:445",
+      "N3:968",
+      "N3:1062",
+      "N3:582",
+      "N3:213",
+      "N3:212",
+      "N3:547",
+      "N3:757",
+      "N3:885",
+      "N3:222",
+      "N3:1017"
+    ]
+  },
+  {
+    "group_id": "N3:quantity-composition",
+    "first_appearance_group_order": 350,
+    "word_ids": [
+      "N3:796",
+      "N3:846",
+      "N3:1154",
+      "N3:1234",
+      "N3:1177",
+      "N3:1646",
+      "N3:432"
+    ]
+  },
+  {
+    "group_id": "N3:evaluation-improvement",
+    "first_appearance_group_order": 351,
+    "word_ids": [
+      "N3:383",
+      "N3:139",
+      "N3:744",
+      "N3:938",
+      "N3:238",
+      "N3:710",
+      "N3:1625",
+      "N3:946",
+      "N3:853",
+      "N3:665",
+      "N3:1212",
+      "N3:1144"
+    ]
+  },
+  {
+    "group_id": "N3:travel-sightseeing",
+    "first_appearance_group_order": 352,
+    "word_ids": [
+      "N3:316",
+      "N3:1319",
+      "N3:1055",
+      "N3:1165",
+      "N3:1244",
+      "N3:1145",
+      "N3:1171",
+      "N3:597",
+      "N3:366",
+      "N3:1010",
+      "N3:1369",
+      "N3:424"
+    ]
+  },
+  {
+    "group_id": "N3:travel-luck",
+    "first_appearance_group_order": 353,
+    "word_ids": [
+      "N3:877",
+      "N3:1035",
+      "N3:923",
+      "N3:1246",
+      "N3:878",
+      "N3:1030",
+      "N3:1132",
+      "N3:1270",
+      "N3:1073"
+    ]
+  },
+  {
+    "group_id": "N3:travel-motion",
+    "first_appearance_group_order": 354,
+    "word_ids": [
+      "N3:858",
+      "N3:1265",
+      "N3:699",
+      "N3:1237",
+      "N3:1117",
+      "N3:1183",
+      "N3:288",
+      "N3:1210",
+      "N3:1628",
+      "N3:1078"
+    ]
+  },
+  {
+    "group_id": "N3:travel-arrival",
+    "first_appearance_group_order": 355,
+    "word_ids": [
+      "N3:915",
+      "N3:1439",
+      "N3:611",
+      "N3:799",
+      "N3:999",
+      "N3:1036",
+      "N3:1602",
+      "N3:1553",
+      "N3:532",
+      "N3:998",
+      "N3:1495"
+    ]
+  },
+  {
+    "group_id": "N3:health-body-signs",
+    "first_appearance_group_order": 356,
+    "word_ids": [
+      "N3:1217",
+      "N3:452",
+      "N3:239",
+      "N3:753",
+      "N3:1404",
+      "N3:870",
+      "N3:1450",
+      "N3:322",
+      "N3:1018",
+      "N3:249"
+    ]
+  },
+  {
+    "group_id": "N3:health-emergency",
+    "first_appearance_group_order": 357,
+    "word_ids": [
+      "N3:114",
+      "N3:943",
+      "N3:1001",
+      "N3:1438",
+      "N3:656",
+      "N3:1059",
+      "N3:1307",
+      "N3:788",
+      "N3:463",
+      "N3:1417",
+      "N3:995",
+      "N3:1052",
+      "N3:1309",
+      "N3:961"
+    ]
+  },
+  {
+    "group_id": "N3:law-crime",
+    "first_appearance_group_order": 358,
+    "word_ids": [
+      "N3:454",
+      "N3:80",
+      "N3:1387",
+      "N3:778",
+      "N3:420",
+      "N3:450",
+      "N3:1135",
+      "N3:822",
+      "N3:381",
+      "N3:554",
+      "N3:1408",
+      "N3:821"
+    ]
+  },
+  {
+    "group_id": "N3:history-monarchy",
+    "first_appearance_group_order": 359,
+    "word_ids": [
+      "N3:1120",
+      "N3:493",
+      "N3:1037",
+      "N3:1273",
+      "N3:1517",
+      "N3:434",
+      "N3:931",
+      "N3:1011",
+      "N3:1019",
+      "N3:1518"
+    ]
+  },
+  {
+    "group_id": "N3:opinions-social",
+    "first_appearance_group_order": 360,
+    "word_ids": [
+      "N3:529",
+      "N3:158",
+      "N3:914",
+      "N3:248",
+      "N3:872",
+      "N3:380",
+      "N3:871",
+      "N3:791"
+    ]
+  },
+  {
+    "group_id": "N3:law",
+    "first_appearance_group_order": 361,
+    "word_ids": [
+      "N3:229",
+      "N3:398",
+      "N3:989",
+      "N3:341",
+      "N3:1242",
+      "N3:413",
+      "N3:326",
+      "N3:325",
+      "N3:353",
+      "N3:300",
+      "N3:780",
+      "N3:1416"
+    ]
+  },
+  {
+    "group_id": "N3:contract-runtime",
+    "first_appearance_group_order": 362,
+    "word_ids": [
+      "N3:1604",
+      "N3:1033",
+      "N3:266",
+      "N3:826",
+      "N3:1123",
+      "N3:857",
+      "N3:459",
+      "N3:693",
+      "N3:1626"
+    ]
+  },
+  {
+    "group_id": "N3:work-attitude-runtime",
+    "first_appearance_group_order": 363,
+    "word_ids": [
+      "N3:58",
+      "N3:1496",
+      "N3:240",
+      "N3:758",
+      "N3:764",
+      "N3:824",
+      "N3:1569",
+      "N3:892",
+      "N3:1280",
+      "N3:696"
+    ]
+  },
+  {
+    "group_id": "N3:employment-runtime",
+    "first_appearance_group_order": 364,
+    "word_ids": [
+      "N3:570",
+      "N3:650",
+      "N3:742",
+      "N3:553",
+      "N3:287",
+      "N3:484",
+      "N3:559",
+      "N3:1193",
+      "N3:691",
+      "N3:1209",
+      "N3:1564",
+      "N3:912",
+      "N3:19"
+    ]
+  },
+  {
+    "group_id": "N3:daily-routine",
+    "first_appearance_group_order": 365,
+    "word_ids": [
+      "N3:1385",
+      "N3:1285",
+      "N3:536",
+      "N3:832",
+      "N3:904",
+      "N3:754",
+      "N3:801",
+      "N3:443",
+      "N3:444",
+      "N3:1108",
+      "N3:1318",
+      "N3:1587",
+      "N3:890"
+    ]
+  },
+  {
+    "group_id": "N3:home-neighborhood",
+    "first_appearance_group_order": 366,
+    "word_ids": [
+      "N3:729",
+      "N3:669",
+      "N3:652",
+      "N3:535",
+      "N3:1469",
+      "N3:1530",
+      "N3:653",
+      "N3:1640",
+      "N3:1308",
+      "N3:1088",
+      "N3:1240",
+      "N3:102"
+    ]
+  },
+  {
+    "group_id": "N3:technology",
+    "first_appearance_group_order": 367,
+    "word_ids": [
+      "N3:519",
+      "N3:1357",
+      "N3:950",
+      "N3:1290",
+      "N3:787",
+      "N3:992",
+      "N3:1456"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-certainty",
+    "first_appearance_group_order": 368,
+    "word_ids": [
+      "N3:136",
+      "N3:746",
+      "N3:637",
+      "N3:345",
+      "N3:79",
+      "N3:770",
+      "N3:975",
+      "N3:34"
+    ]
+  },
+  {
+    "group_id": "N3:frequency-continuity",
+    "first_appearance_group_order": 369,
+    "word_ids": [
+      "N3:257",
+      "N3:976",
+      "N3:374",
+      "N3:668",
+      "N3:1099",
+      "N3:1464",
+      "N3:214",
+      "N3:1650",
+      "N3:1328",
+      "N3:101"
+    ]
+  },
+  {
+    "group_id": "N3:time-progress",
+    "first_appearance_group_order": 370,
+    "word_ids": [
+      "N3:834",
+      "N3:167",
+      "N3:1577",
+      "N3:359",
+      "N3:1491",
+      "N3:1588",
+      "N3:414"
+    ]
+  },
+  {
+    "group_id": "N3:transport-road",
+    "first_appearance_group_order": 371,
+    "word_ids": [
+      "N3:876",
+      "N3:123",
+      "N3:722",
+      "N3:979",
+      "N3:932",
+      "N3:1016",
+      "N3:1012",
+      "N3:603",
+      "N3:1488",
+      "N3:416",
+      "N3:1526",
+      "N3:1614"
+    ]
+  },
+  {
+    "group_id": "N3:transport-train",
+    "first_appearance_group_order": 372,
+    "word_ids": [
+      "N3:790",
+      "N3:190",
+      "N3:1534",
+      "N3:1241",
+      "N3:839",
+      "N3:356",
+      "N3:1558",
+      "N3:500",
+      "N3:531",
+      "N3:1301",
+      "N3:882",
+      "N3:477",
+      "N3:1440"
+    ]
+  },
+  {
+    "group_id": "N3:hobbies-fun",
+    "first_appearance_group_order": 373,
+    "word_ids": [
+      "N3:1191",
+      "N3:1467",
+      "N3:844",
+      "N3:1572",
+      "N3:1167",
+      "N3:1415",
+      "N3:1631"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-games",
+    "first_appearance_group_order": 374,
+    "word_ids": [
+      "N3:1105",
+      "N3:1567",
+      "N3:599",
+      "N3:489",
+      "N3:1347",
+      "N3:82",
+      "N3:237",
+      "N3:1461",
+      "N3:1593",
+      "N3:891",
+      "N3:1079",
+      "N3:765"
+    ]
+  },
+  {
+    "group_id": "N3:space-position",
+    "first_appearance_group_order": 375,
+    "word_ids": [
+      "N3:948",
+      "N3:427",
+      "N3:829",
+      "N3:869",
+      "N3:1279",
+      "N3:1182",
+      "N3:3",
+      "N3:1611",
+      "N3:893",
+      "N3:849",
+      "N3:1069",
+      "N3:1330",
+      "N3:16"
+    ]
+  },
+  {
+    "group_id": "N3:weather",
+    "first_appearance_group_order": 376,
+    "word_ids": [
+      "N3:581",
+      "N3:942",
+      "N3:715",
+      "N3:958",
+      "N3:705",
+      "N3:1606",
+      "N3:1139",
+      "N3:1465",
+      "N3:1039",
+      "N3:1516",
+      "N3:1601"
+    ]
+  },
+  {
+    "group_id": "N3:health-prevention",
+    "first_appearance_group_order": 377,
+    "word_ids": [
+      "N3:939",
+      "N3:451",
+      "N3:545",
+      "N3:759",
+      "N3:1134",
+      "N3:619",
+      "N3:768",
+      "N3:1539",
+      "N3:1274",
+      "N3:838",
+      "N3:960",
+      "N3:1645",
+      "N3:1644"
+    ]
+  },
+  {
+    "group_id": "N3:conversation-request-scene",
+    "first_appearance_group_order": 378,
+    "word_ids": [
+      "N3:503",
+      "N3:197",
+      "N3:55",
+      "N3:132",
+      "N3:1061",
+      "N3:813",
+      "N3:430",
+      "N3:674",
+      "N3:784",
+      "N3:675",
+      "N3:708",
+      "N3:1472",
+      "N3:814",
+      "N3:1388",
+      "N3:33",
+      "N3:897"
+    ]
+  },
+  {
+    "group_id": "N3:texts-interpretation",
+    "first_appearance_group_order": 379,
+    "word_ids": [
+      "N3:1462",
+      "N3:176",
+      "N3:1397",
+      "N3:1576",
+      "N3:1565",
+      "N3:1329",
+      "N3:631",
+      "N3:1080"
+    ]
+  },
+  {
+    "group_id": "N3:business",
+    "first_appearance_group_order": 380,
+    "word_ids": [
+      "N3:277",
+      "N3:177",
+      "N3:334",
+      "N3:1178",
+      "N3:521",
+      "N3:576",
+      "N3:378",
+      "N3:684",
+      "N3:510",
+      "N3:1043",
+      "N3:441",
+      "N3:827",
+      "N3:1445"
+    ]
+  },
+  {
+    "group_id": "N3:academics-learning",
+    "first_appearance_group_order": 381,
+    "word_ids": [
+      "N3:113",
+      "N3:273",
+      "N3:492",
+      "N3:1196",
+      "N3:1205",
+      "N3:1386",
+      "N3:1007",
+      "N3:1483",
+      "N3:1224",
+      "N3:1511"
+    ]
+  },
+  {
+    "group_id": "N3:academic-paper",
+    "first_appearance_group_order": 382,
+    "word_ids": [
+      "N3:689",
+      "N3:1501",
+      "N3:1006",
+      "N3:1633",
+      "N3:1473",
+      "N3:1405",
+      "N3:1592",
+      "N3:538",
+      "N3:31",
+      "N3:1523",
+      "N3:1249",
+      "N3:1513"
+    ]
+  },
+  {
+    "group_id": "N3:management-runtime",
+    "first_appearance_group_order": 383,
+    "word_ids": [
+      "N3:335",
+      "N3:512",
+      "N3:1251",
+      "N3:1026",
+      "N3:692",
+      "N3:527",
+      "N3:533",
+      "N3:965",
+      "N3:789"
+    ]
+  },
+  {
+    "group_id": "N3:emotion",
+    "first_appearance_group_order": 384,
+    "word_ids": [
+      "N3:681",
+      "N3:602",
+      "N3:731",
+      "N3:491",
+      "N3:724",
+      "N3:496",
+      "N3:641",
+      "N3:1494",
+      "N3:203",
+      "N3:1185",
+      "N3:585",
+      "N3:1542"
+    ]
+  },
+  {
+    "group_id": "N3:personal-traits",
+    "first_appearance_group_order": 385,
+    "word_ids": [
+      "N3:344",
+      "N3:1056",
+      "N3:1359",
+      "N3:232",
+      "N3:1580",
+      "N3:579",
+      "N3:415",
+      "N3:973",
+      "N3:1525",
+      "N3:1341",
+      "N3:1535",
+      "N3:1225",
+      "N3:1367",
+      "N3:1376"
+    ]
+  },
+  {
+    "group_id": "N3:authority",
+    "first_appearance_group_order": 386,
+    "word_ids": [
+      "N3:735",
+      "N3:1254",
+      "N3:1586",
+      "N3:926",
+      "N3:1559",
+      "N3:972",
+      "N3:1162",
+      "N3:1528"
+    ]
+  },
+  {
+    "group_id": "N3:event-presentation",
+    "first_appearance_group_order": 387,
+    "word_ids": [
+      "N3:350",
+      "N3:740",
+      "N3:351",
+      "N3:233",
+      "N3:274",
+      "N3:1180",
+      "N3:504",
+      "N3:349"
+    ]
+  },
+  {
+    "group_id": "N3:home-objects",
+    "first_appearance_group_order": 388,
+    "word_ids": [
+      "N3:172",
+      "N3:1531",
+      "N3:1198",
+      "N3:1157",
+      "N3:1294",
+      "N3:1637",
+      "N3:1211",
+      "N3:1591",
+      "N3:1184",
+      "N3:1620"
+    ]
+  },
+  {
+    "group_id": "N3:home-life",
+    "first_appearance_group_order": 389,
+    "word_ids": [
+      "N3:922",
+      "N3:683",
+      "N3:861",
+      "N3:1233",
+      "N3:468",
+      "N3:842",
+      "N3:1116",
+      "N3:1060",
+      "N3:1446",
+      "N3:1519",
+      "N3:1161",
+      "N3:433"
+    ]
+  },
+  {
+    "group_id": "N3:nature-plant",
+    "first_appearance_group_order": 390,
+    "word_ids": [
+      "N3:494",
+      "N3:225",
+      "N3:1365",
+      "N3:1638",
+      "N3:587",
+      "N3:1487",
+      "N3:1366",
+      "N3:982",
+      "N3:1168",
+      "N3:1394",
+      "N3:1502"
+    ]
+  },
+  {
+    "group_id": "N3:nature-animals",
+    "first_appearance_group_order": 391,
+    "word_ids": [
+      "N3:130",
+      "N3:164",
+      "N3:723",
+      "N3:1190",
+      "N3:1481",
+      "N3:1221",
+      "N3:1028",
+      "N3:1208",
+      "N3:1166",
+      "N3:1118",
+      "N3:1337",
+      "N3:1000",
+      "N3:1160",
+      "N3:622"
+    ]
+  },
+  {
+    "group_id": "N3:sports-score",
+    "first_appearance_group_order": 392,
+    "word_ids": [
+      "N3:1214",
+      "N3:1207",
+      "N3:732",
+      "N3:1342",
+      "N3:1284",
+      "N3:994",
+      "N3:1583",
+      "N3:1616",
+      "N3:1627"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-music",
+    "first_appearance_group_order": 393,
+    "word_ids": [
+      "N3:1136",
+      "N3:509",
+      "N3:949",
+      "N3:593",
+      "N3:317",
+      "N3:1103",
+      "N3:1229",
+      "N3:1566",
+      "N3:255",
+      "N3:1543",
+      "N3:1636",
+      "N3:772"
+    ]
+  },
+  {
+    "group_id": "N3:hobby-movement",
+    "first_appearance_group_order": 394,
+    "word_ids": [
+      "N3:792",
+      "N3:673",
+      "N3:646",
+      "N3:431",
+      "N3:1368",
+      "N3:217",
+      "N3:1545",
+      "N3:1441",
+      "N3:886"
+    ]
+  },
+  {
+    "group_id": "N3:calendar-years",
+    "first_appearance_group_order": 395,
+    "word_ids": [
+      "N3:281",
+      "N3:1568",
+      "N3:1642",
+      "N3:499",
+      "N3:11"
+    ]
+  },
+  {
+    "group_id": "N3:shopping-fashion",
+    "first_appearance_group_order": 396,
+    "word_ids": [
+      "N3:845",
+      "N3:1027",
+      "N3:1610",
+      "N3:1538",
+      "N3:1223",
+      "N3:717",
+      "N3:1203",
+      "N3:1493",
+      "N3:1503",
+      "N3:595",
+      "N3:899",
+      "N3:1013"
+    ]
+  },
+  {
+    "group_id": "N3:home-maintenance",
+    "first_appearance_group_order": 397,
+    "word_ids": [
+      "N3:348",
+      "N3:501",
+      "N3:1228",
+      "N3:1335",
+      "N3:1411",
+      "N3:1498",
+      "N3:889",
+      "N3:1549",
+      "N3:895"
+    ]
+  },
+  {
+    "group_id": "N3:science-space",
+    "first_appearance_group_order": 398,
+    "word_ids": [
+      "N3:194",
+      "N3:854",
+      "N3:1086",
+      "N3:810",
+      "N3:648",
+      "N3:1426",
+      "N3:247",
+      "N3:921",
+      "N3:438",
+      "N3:1563",
+      "N3:1551"
+    ]
+  },
+  {
+    "group_id": "N3:nature-light",
+    "first_appearance_group_order": 399,
+    "word_ids": [
+      "N3:1122",
+      "N3:996",
+      "N3:1218",
+      "N3:1075",
+      "N3:718",
+      "N3:1622",
+      "N3:1268"
+    ]
+  },
+  {
+    "group_id": "N3:observation-actions",
+    "first_appearance_group_order": 400,
+    "word_ids": [
+      "N3:991",
+      "N3:959",
+      "N3:403",
+      "N3:1095",
+      "N3:1641",
+      "N3:1232"
+    ]
+  },
+  {
+    "group_id": "N3:law-protection",
+    "first_appearance_group_order": 401,
+    "word_ids": [
+      "N3:625",
+      "N3:817"
+    ]
+  }
+]

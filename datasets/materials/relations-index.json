@@ -1,0 +1,246 @@
+{
+  "existing_pair_shards": [
+    "../scores/pairs-001.tsv",
+    "../scores/pairs-002.tsv",
+    "../scores/pairs-003.tsv",
+    "../scores/pairs-004.tsv",
+    "../scores/pairs-005.tsv",
+    "../scores/pairs-006.tsv",
+    "../scores/pairs-007.tsv",
+    "../scores/pairs-008.tsv",
+    "../scores/pairs-009.tsv",
+    "../scores/pairs-010.tsv",
+    "../scores/pairs-011.tsv",
+    "../scores/pairs-012.tsv",
+    "../scores/pairs-013.tsv",
+    "../scores/pairs-014.tsv",
+    "../scores/pairs-015.tsv",
+    "../scores/pairs-016.tsv"
+  ],
+  "existing_pair_counts": {
+    "semantic": 124716,
+    "gsd_collocation": 96238,
+    "shared_kanji": 11959,
+    "transitivity": 56
+  },
+  "supplemental_counts": {
+    "transitivity_correspondence": 56,
+    "jmdict_see_also": 196,
+    "jmdict_antonym": 33,
+    "shared_jmdict_entry": 11,
+    "compound_component_candidate": 706,
+    "homophone": 241,
+    "homograph": 50,
+    "similar_orthography_candidate": 14349,
+    "learning_prerequisite_candidate": 164
+  },
+  "orientation": "undirected relations canonical ID order, directed types a->b; JMdict see-also not necessarily synonyms",
+  "gsd_pos_dependency_counts": {
+    "名詞|接頭辞": {
+      "pair_count": 92,
+      "dependency_edge_count": 280
+    },
+    "動詞|接頭辞": {
+      "pair_count": 22,
+      "dependency_edge_count": 61
+    },
+    "接尾辞|接頭辞": {
+      "pair_count": 1,
+      "dependency_edge_count": 3
+    },
+    "形容詞|接頭辞": {
+      "pair_count": 3,
+      "dependency_edge_count": 3
+    },
+    "形状詞|接頭辞": {
+      "pair_count": 3,
+      "dependency_edge_count": 10
+    },
+    "名詞|形状詞": {
+      "pair_count": 324,
+      "dependency_edge_count": 378
+    },
+    "動詞|形状詞": {
+      "pair_count": 189,
+      "dependency_edge_count": 276
+    },
+    "形状詞|形状詞": {
+      "pair_count": 5,
+      "dependency_edge_count": 5
+    },
+    "副詞|形状詞": {
+      "pair_count": 30,
+      "dependency_edge_count": 41
+    },
+    "形状詞|接尾辞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    },
+    "形容詞|形状詞": {
+      "pair_count": 31,
+      "dependency_edge_count": 43
+    },
+    "形状詞|連体詞": {
+      "pair_count": 3,
+      "dependency_edge_count": 25
+    },
+    "名詞|名詞": {
+      "pair_count": 4846,
+      "dependency_edge_count": 6545
+    },
+    "動詞|名詞": {
+      "pair_count": 4476,
+      "dependency_edge_count": 5554
+    },
+    "代名詞|名詞": {
+      "pair_count": 121,
+      "dependency_edge_count": 151
+    },
+    "助詞|名詞": {
+      "pair_count": 160,
+      "dependency_edge_count": 182
+    },
+    "副詞|名詞": {
+      "pair_count": 257,
+      "dependency_edge_count": 301
+    },
+    "名詞|形容詞": {
+      "pair_count": 580,
+      "dependency_edge_count": 786
+    },
+    "名詞|連体詞": {
+      "pair_count": 165,
+      "dependency_edge_count": 279
+    },
+    "名詞|接続詞": {
+      "pair_count": 38,
+      "dependency_edge_count": 43
+    },
+    "動詞|動詞": {
+      "pair_count": 801,
+      "dependency_edge_count": 974
+    },
+    "動詞|形容詞": {
+      "pair_count": 222,
+      "dependency_edge_count": 282
+    },
+    "副詞|動詞": {
+      "pair_count": 355,
+      "dependency_edge_count": 466
+    },
+    "動詞|接続詞": {
+      "pair_count": 59,
+      "dependency_edge_count": 74
+    },
+    "形状詞|接続詞": {
+      "pair_count": 3,
+      "dependency_edge_count": 3
+    },
+    "副詞|形容詞": {
+      "pair_count": 94,
+      "dependency_edge_count": 132
+    },
+    "名詞|接尾辞": {
+      "pair_count": 42,
+      "dependency_edge_count": 46
+    },
+    "代名詞|動詞": {
+      "pair_count": 134,
+      "dependency_edge_count": 164
+    },
+    "代名詞|副詞": {
+      "pair_count": 6,
+      "dependency_edge_count": 6
+    },
+    "助詞|動詞": {
+      "pair_count": 44,
+      "dependency_edge_count": 57
+    },
+    "動詞|接尾辞": {
+      "pair_count": 36,
+      "dependency_edge_count": 43
+    },
+    "形容詞|形容詞": {
+      "pair_count": 42,
+      "dependency_edge_count": 49
+    },
+    "代名詞|接尾辞": {
+      "pair_count": 2,
+      "dependency_edge_count": 2
+    },
+    "接尾辞|連体詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 4
+    },
+    "副詞|接尾辞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    },
+    "副詞|副詞": {
+      "pair_count": 7,
+      "dependency_edge_count": 9
+    },
+    "形容詞|接続詞": {
+      "pair_count": 10,
+      "dependency_edge_count": 13
+    },
+    "動詞|連体詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    },
+    "副詞|助詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    },
+    "助詞|形容詞": {
+      "pair_count": 9,
+      "dependency_edge_count": 11
+    },
+    "副詞|連体詞": {
+      "pair_count": 3,
+      "dependency_edge_count": 3
+    },
+    "代名詞|代名詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    },
+    "助詞|接尾辞": {
+      "pair_count": 2,
+      "dependency_edge_count": 2
+    },
+    "代名詞|形状詞": {
+      "pair_count": 2,
+      "dependency_edge_count": 2
+    },
+    "代名詞|形容詞": {
+      "pair_count": 11,
+      "dependency_edge_count": 11
+    },
+    "動詞|感動詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 2
+    },
+    "副詞|接続詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    },
+    "形容詞|連体詞": {
+      "pair_count": 3,
+      "dependency_edge_count": 3
+    },
+    "代名詞|助詞": {
+      "pair_count": 3,
+      "dependency_edge_count": 7
+    },
+    "助詞|連体詞": {
+      "pair_count": 1,
+      "dependency_edge_count": 1
+    }
+  },
+  "unavailable": [
+    "certified synonym/hypernym/hyponym taxonomy",
+    "true conversation collocation",
+    "measured learner confusion",
+    "morphologically verified exhaustive derived/compound family"
+  ]
+}
