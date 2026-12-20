@@ -3,7 +3,7 @@
   "execution_id": "n3-focus-phase-001",
   "requested_count": 100,
   "original_requested_count": 500,
-  "baseline_sentence_count": 770,
+  "baseline_sentence_count": 0,
   "baseline_focus_sentence_count": 0,
   "validated_added_count": 100,
   "last_completed_slot_id": 100,
@@ -109,14 +109,15 @@
     99,
     100
   ],
-  "last_sentence_id": 870,
+  "last_sentence_id": 100,
   "next_slot_id": 101,
   "next_target": {
     "slot": 101,
-    "continuation": "next execution begins at 101; retain slots 99 and 100 as reviews"
+    "sentence_id": 101,
+    "continuation": "next execution begins at slot and sentence 101; retain slots 99 and 100 as reviews"
   },
   "complete": true,
-  "last_saved_at": "2026-12-20T11:30:23.928Z",
+  "last_saved_at": "2026-12-20T11:38:03.109Z",
   "validation": {
     "structural": "pass",
     "duplicate_exact_normalized": 0,
@@ -125,10 +126,11 @@
     "with_exact_N4_N5_support": 100,
     "with_direct_candidate_link": 23,
     "editorial_language_review": "performed by author; no independent native-speaker certification",
-    "baseline_project_checks": "PASS (Exit 0) after sentence addition",
+    "baseline_project_checks": "PASS (Exit 0) after independent numbering correction",
     "readback_exact": true,
     "existing_authored_preserved": true,
-    "structure_verified_count": 100
+    "structure_verified_count": 100,
+    "numbering_reset": "100 records; sentence_index equals learning_slot_id; no other record fields changed; old and new corpora have distinct namespaces"
   },
   "failures_and_review": {
     "unresolved_structural_failures": [],
@@ -167,5 +169,9 @@
     "editorially_adjusted_sentence_count": 34,
     "support_supplemented_sentence_count": 8
   },
-  "policy": "User explicitly requested restart at N3-focus slot 1; legacy corpus remains unchanged, new corpus uses consecutive sentence_index starting 771 and original legacy numeric token IDs."
+  "policy": "User requested independent N3-focus restart at sentence 1 and slot 1. Legacy corpus (770 sentences) remains unchanged. Sentence IDs are curriculum-local; numeric token IDs and target_learning_indexes retain the legacy vocabulary index mapping, while target_n3_indexes identify new learning order.",
+  "curriculum_id": "n3-focus",
+  "sentence_id_scope": "independent n3-focus curriculum; legacy and n3-focus IDs are separate namespaces",
+  "legacy_sentence_count": 770,
+  "next_sentence_id": 101
 }
