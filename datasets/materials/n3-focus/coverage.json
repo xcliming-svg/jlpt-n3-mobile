@@ -1,0 +1,275 @@
+{
+  "counts": {
+    "source_words": 2961,
+    "source_levels": {
+      "N3": 1652,
+      "N4": 632,
+      "N5": 677
+    },
+    "adjusted_levels": {
+      "N3": 1647,
+      "N5": 682,
+      "N4": 632
+    },
+    "roles": {
+      "core_target": 1647,
+      "support": 1314
+    },
+    "support_levels": {
+      "N5": 682,
+      "N4": 632
+    },
+    "grammar_levels": {
+      "N5": 81,
+      "N4": 98,
+      "N3": 101
+    },
+    "pair_rows": 235014,
+    "source_pairs": 225832,
+    "supplemental_relation_rows": 15806,
+    "slots": 1649,
+    "placements": 4941
+  },
+  "frequency": {
+    "maxima": {
+      "cejc": 115108,
+      "subtitles": 61249,
+      "web": 4261995,
+      "wikipedia": 141656,
+      "gsd": 2643
+    },
+    "editorial_priors": {
+      "n3_fit": 10000,
+      "cejc": 3227,
+      "subtitles": 5326,
+      "web": 5828,
+      "wikipedia": 4559,
+      "gsd": 2639,
+      "grammar_range": 5932
+    },
+    "component_states": {
+      "n3_fit": {
+        "editorial_assignment": 2961
+      },
+      "cejc": {
+        "observed": 2607,
+        "insufficient": 354
+      },
+      "subtitles": {
+        "missing": 1857,
+        "observed": 1104
+      },
+      "web": {
+        "missing": 405,
+        "observed": 2556
+      },
+      "wikipedia": {
+        "missing": 744,
+        "observed": 2217
+      },
+      "gsd": {
+        "observed": 2359,
+        "insufficient": 527,
+        "observed_zero": 75
+      },
+      "grammar_range": {
+        "insufficient": 235,
+        "editorial_proxy": 2726
+      }
+    },
+    "pair_component_states": {
+      "semantic": {
+        "positive_evidence": 124716,
+        "observed_or_algorithmic_zero": 110298
+      },
+      "cooccurrence": {
+        "positive_evidence": 96238,
+        "insufficient": 44224,
+        "observed_or_algorithmic_zero": 94552
+      },
+      "dependency": {
+        "observed_or_algorithmic_zero": 176568,
+        "positive_evidence": 14222,
+        "insufficient": 44224
+      },
+      "antonym": {
+        "missing_or_unverified": 234981,
+        "positive_evidence": 33
+      },
+      "cross_reference": {
+        "missing_or_unverified": 234855,
+        "positive_evidence": 159
+      },
+      "transitivity": {
+        "not_applicable": 199962,
+        "missing_or_unverified": 34996,
+        "positive_evidence": 56
+      },
+      "compound": {
+        "missing_or_unverified": 234308,
+        "positive_evidence": 706
+      },
+      "kanji": {
+        "observed_or_algorithmic_zero": 165677,
+        "not_applicable": 57378,
+        "positive_evidence": 11959
+      },
+      "confusion": {
+        "missing_or_unverified": 220437,
+        "positive_evidence": 14577
+      }
+    }
+  },
+  "support": {
+    "targets": 1647,
+    "with_any_word": 1647,
+    "with_direct_word_relation": 1633,
+    "with_group_context_fallback": 45,
+    "with_N4": 1633,
+    "with_N5": 1632,
+    "with_any_grammar": 1616,
+    "with_N4_N5_grammar": 1616,
+    "linked_unique_support": 1244,
+    "linked_unique_grammar": 52,
+    "grammar_pool_unique": 275,
+    "unlinked_support_ids": [
+      "N4:5",
+      "N4:266",
+      "N4:316",
+      "N4:368",
+      "N4:427",
+      "N4:432",
+      "N4:471",
+      "N4:502",
+      "N4:521",
+      "N4:532",
+      "N4:534",
+      "N4:572",
+      "N4:573",
+      "N4:591",
+      "N4:597",
+      "N4:601",
+      "N4:607",
+      "N4:620",
+      "N4:623",
+      "N4:625",
+      "N4:627",
+      "N4:628",
+      "N5:101",
+      "N5:223",
+      "N5:243",
+      "N5:244",
+      "N5:251",
+      "N5:254",
+      "N5:258",
+      "N5:301",
+      "N5:320",
+      "N5:377",
+      "N5:385",
+      "N5:388",
+      "N5:399",
+      "N5:408",
+      "N5:433",
+      "N5:455",
+      "N5:489",
+      "N5:506",
+      "N5:513",
+      "N5:524",
+      "N5:529",
+      "N5:545",
+      "N5:549",
+      "N5:555",
+      "N5:558",
+      "N5:562",
+      "N5:577",
+      "N5:584",
+      "N5:587",
+      "N5:594",
+      "N5:599",
+      "N5:611",
+      "N5:612",
+      "N5:615",
+      "N5:636",
+      "N5:637",
+      "N5:647",
+      "N5:648",
+      "N5:660",
+      "N5:662",
+      "N5:663",
+      "N5:664",
+      "N5:666",
+      "N5:670",
+      "N5:671",
+      "N5:674",
+      "N5:675",
+      "N5:677"
+    ],
+    "no_word_support_ids": [],
+    "no_grammar_candidate_ids": [
+      "N3:1",
+      "N3:749",
+      "N3:404",
+      "N3:910",
+      "N3:631",
+      "N3:27",
+      "N3:1621",
+      "N3:107",
+      "N3:221",
+      "N3:1527",
+      "N3:39",
+      "N3:161",
+      "N3:20",
+      "N3:750",
+      "N3:1349",
+      "N3:215",
+      "N3:16",
+      "N3:1330",
+      "N3:897",
+      "N3:345",
+      "N3:436",
+      "N3:14",
+      "N3:1088",
+      "N3:776",
+      "N3:477",
+      "N3:281",
+      "N3:1147",
+      "N3:94",
+      "N3:1643",
+      "N3:210",
+      "N3:1642"
+    ],
+    "no_lower_grammar_ids": [
+      "N3:1",
+      "N3:749",
+      "N3:404",
+      "N3:910",
+      "N3:631",
+      "N3:27",
+      "N3:1621",
+      "N3:107",
+      "N3:221",
+      "N3:1527",
+      "N3:39",
+      "N3:161",
+      "N3:20",
+      "N3:750",
+      "N3:1349",
+      "N3:215",
+      "N3:16",
+      "N3:1330",
+      "N3:897",
+      "N3:345",
+      "N3:436",
+      "N3:14",
+      "N3:1088",
+      "N3:776",
+      "N3:477",
+      "N3:281",
+      "N3:1147",
+      "N3:94",
+      "N3:1643",
+      "N3:210",
+      "N3:1642"
+    ]
+  }
+}

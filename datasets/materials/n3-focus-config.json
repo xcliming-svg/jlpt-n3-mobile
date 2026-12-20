@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "scale": 10000,
+  "classification": {
+    "method": "retain source level conservatively; five exact OpenJLPT N5 matches that are elementary greetings/formulae become N5 support. Nonofficial, not JLPT certified. Other disagreements are review flags, not automatic promotions/demotions.",
+    "demotions": {
+      "N3:38": "ありがとう",
+      "N3:67": "すみません",
+      "N3:623": "ごめんなさい",
+      "N3:771": "こんにちは",
+      "N3:1230": "いただきます"
+    }
+  },
+  "priority_weights": {
+    "n3_fit": 20,
+    "cejc": 30,
+    "subtitles": 15,
+    "web": 15,
+    "wikipedia": 10,
+    "gsd": 5,
+    "grammar_range": 5
+  },
+  "frequency_normalization": "log1p(source-specific raw count)/log1p(source-specific maximum among observed records) * 10000; do not pool corpora. Missing/uncertain values remain null; use same-corpus observed median only in editorial ordering estimate (not observed score); record interval and coverage. GSD zero when no mapped tokens is uncertain, not a verified zero.",
+  "grammar_range": "POS-based candidate range, editorial proxy (not measured actual grammatical usage). Known POS with compatible patterns uses matched pattern count divided by maximum across eligible POS profiles; no applicable parsed category = unassessed, not zero. Equal treatment in sensitivity variant.",
+  "pair_weights": {
+    "semantic": 30,
+    "cooccurrence": 15,
+    "dependency": 15,
+    "antonym": 9,
+    "cross_reference": 5,
+    "transitivity": 9,
+    "compound": 7,
+    "kanji": 5,
+    "confusion": 5
+  },
+  "pair_score": "Weighted confirmed/heuristic positive support out of full budget, never a word importance score. No frequency component. Unknown components remain null; absence contributes no evidenced support, not a measured zero. Synonym taxonomy, verified derivation, learner error rate, direct grammar compatibility unavailable; see separate candidate links.",
+  "order": {
+    "priority": 0.7,
+    "previous_pair": 0.22,
+    "second_previous_pair": 0.08,
+    "same_semantic_group_bonus": 150,
+    "max_support_per_level": 4,
+    "max_grammar_per_level": 4,
+    "group_context_fallback": true
+  },
+  "sensitivity": [
+    {
+      "name": "conversation_heavy",
+      "weights": {
+        "n3_fit": 20,
+        "cejc": 45,
+        "subtitles": 20,
+        "web": 5,
+        "wikipedia": 5,
+        "gsd": 5,
+        "grammar_range": 0
+      },
+      "order": {
+        "priority": 0.8,
+        "previous_pair": 0.15,
+        "second_previous_pair": 0.05,
+        "same_semantic_group_bonus": 100
+      }
+    },
+    {
+      "name": "general_frequency_heavy",
+      "weights": {
+        "n3_fit": 20,
+        "cejc": 20,
+        "subtitles": 10,
+        "web": 25,
+        "wikipedia": 15,
+        "gsd": 10,
+        "grammar_range": 0
+      },
+      "order": {
+        "priority": 0.8,
+        "previous_pair": 0.15,
+        "second_previous_pair": 0.05,
+        "same_semantic_group_bonus": 100
+      }
+    },
+    {
+      "name": "relations_heavy",
+      "weights": {
+        "n3_fit": 20,
+        "cejc": 30,
+        "subtitles": 15,
+        "web": 15,
+        "wikipedia": 10,
+        "gsd": 5,
+        "grammar_range": 5
+      },
+      "order": {
+        "priority": 0.55,
+        "previous_pair": 0.3,
+        "second_previous_pair": 0.15,
+        "same_semantic_group_bonus": 200
+      }
+    }
+  ],
+  "priority_regularization": {
+    "frequency_keys": [
+      "cejc",
+      "subtitles",
+      "web",
+      "wikipedia",
+      "gsd"
+    ],
+    "full_effect_coverage": 0.7,
+    "method": "For ordering estimate only: multiply weighted observed frequency deviation from same-source medians by min(1, observed frequency weight/(0.7*total frequency weight)); shrink positive AND negative extremes toward observed medians, not a coverage-point penalty. Raw and normalized observations unchanged; missing-only interval remains separate."
+  }
+}
