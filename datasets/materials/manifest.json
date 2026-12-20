@@ -54,7 +54,7 @@
     "datasets/materials/source-evidence/sources.json": "392fdee0bac6c450b790937510ee3d4c04145aefee60baac2b2d1aecfec2c874",
     "datasets/materials/config.json": "62b7e50238bde12b2c214bb938abad5549d62a0a3ec79a5ef3a4f13488aea2c9",
     "datasets/materials/conjugation-rules.cjs": "d3eb0348db17d79b87b2fb410b4880d82eb7c7803cbc67cc780f8764c0d2c72b",
-    "datasets/materials/build-materials.cjs": "ddf15ca27fd9a053e42de2c2eb58fbe76c14896c2ab2111a735cf5a1facc63e0"
+    "datasets/materials/build-materials.cjs": "75b811ae1397a31f54e883203a817616ccebd8ddcafbe2a0d86e8aed174367f2"
   },
   "source_evidence": "source-evidence/sources.json",
   "generated_sha256": {
@@ -75,7 +75,8 @@
     "learning-slots.json": "da7b96dcee89e400bcf805a6b791ebe2d6240bf9aa900b1dfc0736c0151b7455",
     "learning-order-mapping.jsonl": "0be019a3e31bd02aa0dd379e5ab043e595c27ec28b96790192be6c3f7b2b4499",
     "coverage.json": "ad6b3846d9dc334ddc7a4fefe0568a94b340300af8c2feeb8ae57467e1350eda",
-    "unresolved.json": "9ca447eaf53b31c14db46e19dcb9627efff2d5608b6c406e32d4cda2a31e6df1"
+    "unresolved.json": "9ca447eaf53b31c14db46e19dcb9627efff2d5608b6c406e32d4cda2a31e6df1",
+    "generation-readiness.json": "6424ec5bdcfc7a63e046200560140b35f1e7393a1599c33bd00fbb783876b6ac"
   },
   "counts": {
     "words": 2961,
