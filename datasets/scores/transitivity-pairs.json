@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "source": "Editorial selection of clear related transitive/intransitive senses from existing vocabulary; cross-reference Jim Breen, Japanese Verbs - Transitive and Intransitive Pairs (2005), https://www.edrdg.org/~jwb/mondir/ti_list.html; not an exhaustive verb dictionary or independent linguistic certification.",
+  "pairs": [
+    {
+      "transitive": "N3:219",
+      "transitive_word": "解く",
+      "transitive_reading": "とく",
+      "intransitive": "N3:589",
+      "intransitive_word": "解ける",
+      "intransitive_reading": "とける",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:560",
+      "transitive_word": "届ける",
+      "transitive_reading": "とどける",
+      "intransitive": "N3:228",
+      "intransitive_word": "届く",
+      "intransitive_reading": "とどく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:231",
+      "transitive_word": "通す",
+      "transitive_reading": "とおす",
+      "intransitive": "N4:352",
+      "intransitive_word": "通る",
+      "intransitive_reading": "とおる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:252",
+      "transitive_word": "向ける",
+      "transitive_reading": "むける",
+      "intransitive": "N3:628",
+      "intransitive_word": "向く",
+      "intransitive_reading": "むく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1392",
+      "transitive_word": "離す",
+      "transitive_reading": "はなす",
+      "intransitive": "N3:286",
+      "intransitive_word": "離れる",
+      "intransitive_reading": "はなれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:309",
+      "transitive_word": "終える",
+      "transitive_reading": "おえる",
+      "intransitive": "N5:217",
+      "intransitive_word": "終わる",
+      "intransitive_reading": "おわる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:370",
+      "transitive_word": "残す",
+      "transitive_reading": "のこす",
+      "intransitive": "N4:336",
+      "intransitive_word": "残る",
+      "intransitive_reading": "のこる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:303",
+      "transitive_word": "切る",
+      "transitive_reading": "きる",
+      "intransitive": "N3:408",
+      "intransitive_word": "切れる",
+      "intransitive_reading": "きれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:706",
+      "transitive_word": "隠す",
+      "transitive_reading": "かくす",
+      "intransitive": "N3:437",
+      "intransitive_word": "隠れる",
+      "intransitive_reading": "かくれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:295",
+      "transitive_word": "起こす",
+      "transitive_reading": "おこす",
+      "intransitive": "N3:549",
+      "intransitive_word": "起こる",
+      "intransitive_reading": "おこる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:295",
+      "transitive_word": "起こす",
+      "transitive_reading": "おこす",
+      "intransitive": "N5:346",
+      "intransitive_word": "起きる",
+      "intransitive_reading": "おきる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:598",
+      "transitive_word": "降ろす",
+      "transitive_reading": "おろす",
+      "intransitive": "N5:404",
+      "intransitive_word": "降りる",
+      "intransitive_reading": "おりる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:618",
+      "transitive_word": "抜く",
+      "transitive_reading": "ぬく",
+      "intransitive": "N3:1014",
+      "intransitive_word": "抜ける",
+      "intransitive_reading": "ぬける",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:712",
+      "transitive_word": "合わせる",
+      "transitive_reading": "あわせる",
+      "intransitive": "N4:175",
+      "intransitive_word": "合う",
+      "intransitive_reading": "あう",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:840",
+      "transitive_word": "流す",
+      "transitive_reading": "ながす",
+      "intransitive": "N3:1403",
+      "intransitive_word": "流れる",
+      "intransitive_reading": "ながれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:858",
+      "transitive_word": "乗せる",
+      "transitive_reading": "のせる",
+      "intransitive": "N5:297",
+      "intransitive_word": "乗る",
+      "intransitive_reading": "のる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:934",
+      "transitive_word": "当てる",
+      "transitive_reading": "あてる",
+      "intransitive": "N3:1110",
+      "intransitive_word": "当たる",
+      "intransitive_reading": "あたる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1029",
+      "transitive_word": "割る",
+      "transitive_reading": "わる",
+      "intransitive": "N4:457",
+      "intransitive_word": "割れる",
+      "intransitive_reading": "われる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1312",
+      "transitive_word": "減らす",
+      "transitive_reading": "へらす",
+      "intransitive": "N3:1058",
+      "intransitive_word": "減る",
+      "intransitive_reading": "へる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:346",
+      "transitive_word": "育てる",
+      "transitive_reading": "そだてる",
+      "intransitive": "N3:1070",
+      "intransitive_word": "育つ",
+      "intransitive_reading": "そだつ",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:362",
+      "transitive_word": "売る",
+      "transitive_reading": "うる",
+      "intransitive": "N3:1083",
+      "intransitive_word": "売れる",
+      "intransitive_reading": "うれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:473",
+      "transitive_word": "閉める",
+      "transitive_reading": "しめる",
+      "intransitive": "N5:602",
+      "intransitive_word": "閉まる",
+      "intransitive_reading": "しまる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1126",
+      "transitive_word": "加える",
+      "transitive_reading": "くわえる",
+      "intransitive": "N3:1362",
+      "intransitive_word": "加わる",
+      "intransitive_reading": "くわわる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1127",
+      "transitive_word": "動かす",
+      "transitive_reading": "うごかす",
+      "intransitive": "N4:213",
+      "intransitive_word": "動く",
+      "intransitive_reading": "うごく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1131",
+      "transitive_word": "回す",
+      "transitive_reading": "まわす",
+      "intransitive": "N4:489",
+      "intransitive_word": "回る",
+      "intransitive_reading": "まわる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:10",
+      "transitive_word": "止める",
+      "transitive_reading": "とめる",
+      "intransitive": "N5:439",
+      "intransitive_word": "止まる",
+      "intransitive_reading": "とまる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1484",
+      "transitive_word": "飛ばす",
+      "transitive_reading": "とばす",
+      "intransitive": "N5:453",
+      "intransitive_word": "飛ぶ",
+      "intransitive_reading": "とぶ",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1262",
+      "transitive_word": "戻す",
+      "transitive_reading": "もどす",
+      "intransitive": "N4:276",
+      "intransitive_word": "戻る",
+      "intransitive_reading": "もどる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1385",
+      "transitive_word": "覚ます",
+      "transitive_reading": "さます",
+      "intransitive": "N3:1285",
+      "intransitive_word": "覚める",
+      "intransitive_reading": "さめる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1286",
+      "transitive_word": "伸ばす",
+      "transitive_reading": "のばす",
+      "intransitive": "N3:1398",
+      "intransitive_word": "伸びる",
+      "intransitive_reading": "のびる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1316",
+      "transitive_word": "移す",
+      "transitive_reading": "うつす",
+      "intransitive": "N4:589",
+      "intransitive_word": "移る",
+      "intransitive_reading": "うつる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:27",
+      "transitive_word": "立てる",
+      "transitive_reading": "たてる",
+      "intransitive": "N5:298",
+      "intransitive_word": "立つ",
+      "intransitive_reading": "たつ",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1373",
+      "transitive_word": "進める",
+      "transitive_reading": "すすめる",
+      "intransitive": "N4:335",
+      "intransitive_word": "進む",
+      "intransitive_reading": "すすむ",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:469",
+      "transitive_word": "捕まえる",
+      "transitive_reading": "つかまえる",
+      "intransitive": "N3:1387",
+      "intransitive_word": "捕まる",
+      "intransitive_reading": "つかまる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1599",
+      "transitive_word": "倒す",
+      "transitive_reading": "たおす",
+      "intransitive": "N4:379",
+      "intransitive_word": "倒れる",
+      "intransitive_reading": "たおれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N3:1648",
+      "transitive_word": "済ませる",
+      "transitive_reading": "すませる",
+      "intransitive": "N4:264",
+      "intransitive_word": "済む",
+      "intransitive_reading": "すむ",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:86",
+      "transitive_word": "付ける",
+      "transitive_reading": "つける",
+      "intransitive": "N4:15",
+      "intransitive_word": "付く",
+      "intransitive_reading": "つく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:31",
+      "transitive_word": "続ける",
+      "transitive_reading": "つづける",
+      "intransitive": "N4:182",
+      "intransitive_word": "続く",
+      "intransitive_reading": "つづく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:330",
+      "transitive_word": "変える",
+      "transitive_reading": "かえる",
+      "intransitive": "N4:65",
+      "intransitive_word": "変わる",
+      "intransitive_reading": "かわる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:150",
+      "transitive_word": "開ける",
+      "transitive_reading": "あける",
+      "intransitive": "N5:232",
+      "intransitive_word": "開く",
+      "intransitive_reading": "あく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:263",
+      "transitive_word": "見つける",
+      "transitive_reading": "みつける",
+      "intransitive": "N4:303",
+      "intransitive_word": "見つかる",
+      "intransitive_reading": "みつかる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:186",
+      "transitive_word": "始める",
+      "transitive_reading": "はじめる",
+      "intransitive": "N5:452",
+      "intransitive_word": "始まる",
+      "intransitive_reading": "はじまる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:374",
+      "transitive_word": "落とす",
+      "transitive_reading": "おとす",
+      "intransitive": "N4:195",
+      "intransitive_word": "落ちる",
+      "intransitive_reading": "おちる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:352",
+      "transitive_word": "無くす",
+      "transitive_reading": "なくす",
+      "intransitive": "N4:219",
+      "intransitive_word": "無くなる",
+      "intransitive_reading": "なくなる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:277",
+      "transitive_word": "決める",
+      "transitive_reading": "きめる",
+      "intransitive": "N4:381",
+      "intransitive_word": "決まる",
+      "intransitive_reading": "きまる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:318",
+      "transitive_word": "集める",
+      "transitive_reading": "あつめる",
+      "intransitive": "N4:423",
+      "intransitive_word": "集まる",
+      "intransitive_reading": "あつまる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:367",
+      "transitive_word": "焼く",
+      "transitive_reading": "やく",
+      "intransitive": "N4:557",
+      "intransitive_word": "焼ける",
+      "intransitive_reading": "やける",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:425",
+      "transitive_word": "直す",
+      "transitive_reading": "なおす",
+      "intransitive": "N4:373",
+      "intransitive_word": "直る",
+      "intransitive_reading": "なおる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:413",
+      "transitive_word": "壊す",
+      "transitive_reading": "こわす",
+      "intransitive": "N4:389",
+      "intransitive_word": "壊れる",
+      "intransitive_reading": "こわれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:397",
+      "transitive_word": "下げる",
+      "transitive_reading": "さげる",
+      "intransitive": "N4:472",
+      "intransitive_word": "下がる",
+      "intransitive_reading": "さがる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:533",
+      "transitive_word": "折る",
+      "transitive_reading": "おる",
+      "intransitive": "N4:520",
+      "intransitive_word": "折れる",
+      "intransitive_reading": "おれる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N4:597",
+      "transitive_word": "沸かす",
+      "transitive_reading": "わかす",
+      "intransitive": "N4:588",
+      "intransitive_word": "沸く",
+      "intransitive_reading": "わく",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:94",
+      "transitive_word": "入れる",
+      "transitive_reading": "いれる",
+      "intransitive": "N5:227",
+      "intransitive_word": "入る",
+      "intransitive_reading": "はいる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:130",
+      "transitive_word": "出す",
+      "transitive_reading": "だす",
+      "intransitive": "N5:169",
+      "intransitive_word": "出る",
+      "intransitive_reading": "でる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:478",
+      "transitive_word": "消す",
+      "transitive_reading": "けす",
+      "intransitive": "N5:560",
+      "intransitive_word": "消える",
+      "intransitive_reading": "きえる",
+      "status": "editorial_selected_related_sense"
+    },
+    {
+      "transitive": "N5:635",
+      "transitive_word": "並べる",
+      "transitive_reading": "ならべる",
+      "intransitive": "N5:573",
+      "intransitive_word": "並ぶ",
+      "intransitive_reading": "ならぶ",
+      "status": "editorial_selected_related_sense"
+    }
+  ]
+}

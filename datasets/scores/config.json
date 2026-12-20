@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "score_scale": 10000,
+  "pair_weights": {
+    "semantic": 40,
+    "collocation": 25,
+    "transitivity": 15,
+    "shared_kanji": 10,
+    "frequency": 10
+  },
+  "word_weights": {
+    "semantic": 35,
+    "collocation": 25,
+    "transitivity": 15,
+    "shared_kanji": 5,
+    "frequency": 15,
+    "character_exposure": 5
+  },
+  "shard_max_chars": 650000
+}

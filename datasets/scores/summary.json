@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "word_count": 2961,
+  "all_possible_pairs": 4382280,
+  "stored_pairs": 225832,
+  "implicit_zero_relation_pairs": 4156448,
+  "semantic_positive_pairs": 124716,
+  "collocation_positive_pairs": 96238,
+  "shared_kanji_positive_pairs": 11959,
+  "curated_transitivity_pairs": 56,
+  "word_frequency_covered": 2607,
+  "word_gsd_covered": 2434,
+  "word_transitivity_covered": 111,
+  "levels": [
+    {
+      "level": "N3",
+      "words": 1652,
+      "frequency_available": 1473,
+      "gsd_attested": 1375,
+      "transitivity_linked": 43
+    },
+    {
+      "level": "N4",
+      "words": 632,
+      "frequency_available": 562,
+      "gsd_attested": 522,
+      "transitivity_linked": 44
+    },
+    {
+      "level": "N5",
+      "words": 677,
+      "frequency_available": 572,
+      "gsd_attested": 537,
+      "transitivity_linked": 24
+    }
+  ],
+  "pair_shards": [
+    {
+      "filename": "pairs-001.tsv",
+      "rows": 15807,
+      "chars": 649972
+    },
+    {
+      "filename": "pairs-002.tsv",
+      "rows": 15255,
+      "chars": 649991
+    },
+    {
+      "filename": "pairs-003.tsv",
+      "rows": 14804,
+      "chars": 649953
+    },
+    {
+      "filename": "pairs-004.tsv",
+      "rows": 14776,
+      "chars": 649959
+    },
+    {
+      "filename": "pairs-005.tsv",
+      "rows": 14764,
+      "chars": 649979
+    },
+    {
+      "filename": "pairs-006.tsv",
+      "rows": 14740,
+      "chars": 649988
+    },
+    {
+      "filename": "pairs-007.tsv",
+      "rows": 14741,
+      "chars": 649968
+    },
+    {
+      "filename": "pairs-008.tsv",
+      "rows": 14711,
+      "chars": 649995
+    },
+    {
+      "filename": "pairs-009.tsv",
+      "rows": 14803,
+      "chars": 649987
+    },
+    {
+      "filename": "pairs-010.tsv",
+      "rows": 14757,
+      "chars": 649974
+    },
+    {
+      "filename": "pairs-011.tsv",
+      "rows": 14526,
+      "chars": 649997
+    },
+    {
+      "filename": "pairs-012.tsv",
+      "rows": 14289,
+      "chars": 649977
+    },
+    {
+      "filename": "pairs-013.tsv",
+      "rows": 14916,
+      "chars": 649962
+    },
+    {
+      "filename": "pairs-014.tsv",
+      "rows": 15909,
+      "chars": 649973
+    },
+    {
+      "filename": "pairs-015.tsv",
+      "rows": 15925,
+      "chars": 649968
+    },
+    {
+      "filename": "pairs-016.tsv",
+      "rows": 1109,
+      "chars": 47032
+    }
+  ],
+  "word_files": [
+    {
+      "filename": "words-N3-001.jsonl",
+      "rows": 500
+    },
+    {
+      "filename": "words-N3-002.jsonl",
+      "rows": 500
+    },
+    {
+      "filename": "words-N3-003.jsonl",
+      "rows": 500
+    },
+    {
+      "filename": "words-N3-004.jsonl",
+      "rows": 152
+    },
+    {
+      "filename": "words-N4-001.jsonl",
+      "rows": 500
+    },
+    {
+      "filename": "words-N4-002.jsonl",
+      "rows": 132
+    },
+    {
+      "filename": "words-N5-001.jsonl",
+      "rows": 500
+    },
+    {
+      "filename": "words-N5-002.jsonl",
+      "rows": 177
+    }
+  ],
+  "hanja_symbols": 1297,
+  "hanja_characters": 1296,
+  "hanja_dictionary_type_support_covered": 1275,
+  "hanja_cejc_lemma_character_nonzero": 1294,
+  "hanja_korean_token_reading_frequency_covered": 0,
+  "gsd_corpus_sentences": 8100,
+  "gsd_corpus_tokens": 193654,
+  "gsd_observed_pairs": 96238,
+  "gsd_observed_dependency_pairs": 14222,
+  "libhangul_raw_blob_sha": "0ce2f8617808696cc077ea4aa40c6971827f9fbf",
+  "libhangul_aligned_distinct_compounds": 238047,
+  "original_checkpoint": "5fdf29440ac6fb661edbae35cfa6a9f7eb87f9c4",
+  "unchanged": "existing data.js and lesson sequence untouched by this independent dataset"
+}
